@@ -38,7 +38,10 @@ jobs:
         with:
           submodules: recursive
       - name: Install Lua and luacheck
-        run: sudo apt-get update && sudo apt-get install -y lua5.1 luacheck
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y lua5.1 luarocks
+          sudo luarocks --lua-version=5.1 install luacheck
       - name: Check changed v0.2 Lua files
         run: >-
           luacheck
