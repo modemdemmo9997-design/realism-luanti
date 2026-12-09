@@ -1,0 +1,11 @@
+[package]
+name = "realism-relay"
+version = "0.1.0"
+edition = "2021"
+authors = ["G_32"]
+description = "Ephemeral room relay for Realism multiplayer experiments"
+license = "GPL-3.0-only"
+
+[[bin]]
+name = "realism-relay"
+path = "src/main.rs"
