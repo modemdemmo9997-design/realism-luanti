@@ -231,8 +231,6 @@ end
 if flame_sound then
 
     local handles = {}
-    local timer = 0
-
     -- Parameters
 
     local radius = 8 -- Flame node search radius around player
@@ -310,18 +308,15 @@ if flame_sound then
 
     -- Cycle for updating players sounds
 
-    core.register_globalstep(function(dtime)
-            timer = timer + dtime
-            if timer < cycle then
-                return
-            end
-
-            timer = 0
+    rc_core.register_job("inferno.player_fire_sound", {
+        interval = cycle,
+        func = function()
             local players = core.get_connected_players()
             for n = 1, #players do
                 inferno.update_player_sound(players[n])
             end
-    end)
+        end,
+    })
 
     -- Stop sound and clear handle on player leave
 
@@ -506,4 +501,3 @@ crafting.register_recipe({
         level = 1,
         always_known = true,
 })
-

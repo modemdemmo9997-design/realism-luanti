@@ -531,41 +531,43 @@ end
 -- Main step
 --------------------------
 
-local timer = 0 -- weather updates
-local timer_s = 0 -- sound updates
-local timer_r = 0 -- record climate history
-
 -- Overwrite random start values if the world is not brand new
 core.register_on_mods_loaded(function()
         core.after(0.1, load_saved_weather)
 end)
 
-core.register_globalstep(function(dtime)
-        timer = timer + dtime
-        timer_r = timer_r + dtime
-        timer_s = timer_s + dtime
-        --update weather state
-        if timer > active_weather_interval then
-            --timer has expired, switch to a new weather state
-            --reset timer and interval
-            timer = 0
+-- Keep weather, history, and sound work inside rc_core's bounded scheduler.
+local weather_elapsed = 0
+rc_core.register_job("climate.weather", {
+        interval = 1,
+        func = function(elapsed)
+            weather_elapsed = weather_elapsed + elapsed
+            if weather_elapsed < active_weather_interval then
+                return
+            end
+            weather_elapsed = 0
             active_weather_interval = set_active_interval()
-            --save interval
             climate.refresh()
-        end
-        if timer_r >= 60 then -- it's time to record changes
+        end,
+})
+
+rc_core.register_job("climate.history", {
+        interval = 60,
+        func = function()
             climate.record_history(climate)
             store:set_string("climate_history", climate.get_history())
-            timer_r = 0
-        end
-        if timer_s >= 0.1 then -- update sound levels for underground transition
-            for _,player in ipairs(core.get_connected_players()) do
+        end,
+})
+
+rc_core.register_job("climate.player_sounds", {
+        interval = 0.1,
+        func = function()
+            for _, player in ipairs(core.get_connected_players()) do
                 local ppos = player:get_pos()
                 update_player_sounds(player:get_player_name(), ppos)
             end
-            timer_s = 0
-        end
-end)
+        end,
+})
 
 --------------------------------------------------------------------------
 -- Admin notices
@@ -752,4 +754,3 @@ if core.get_modpath('beerchat') then -- we have beerchat installed
             end)
     end)
 end
-
