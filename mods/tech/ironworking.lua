@@ -1,0 +1,623 @@
+----------------------------------------------------------
+--IRON WORKING
+
+-- Internationalization
+local S = tech.S
+
+----------------------------------------------------------------------
+--NODES
+
+--Steps
+--this is a simplified version of bloomery furnace method.
+--leaves out steps that involve keeping a temporarily hot item in inventory,
+--because that is annoying to code e.g. quenching and hammering hot metal
+
+--1: Get ore
+--2: crush ore into 'tech:crushed_iron_ore'
+--3: roast 'tech:crushed_iron_ore' at wood fire heat into 'tech:roasted_iron_ore'
+--4. powder into 'tech:roasted_iron_ore_powder'
+--5. mix with x charcoal for 'tech:iron_smelting_mix'
+--6. heat to smelt temp to create iron_slag_mix
+--7. keep hot enough for X minutes (and a drainage space), for molten slag to run off.
+--8. leaves behind small iron bloom (plus cooling slag nearby)
+--9. hammer bloom into ingots
+--10. make iron anvil out of many ingots
+--11. make iron tools at anvil
+
+
+
+--------------------------------------
+
+--pre-roast and smelting functions
+local function set_roast(pos, length, interval)
+    -- and firing count
+    local meta = core.get_meta(pos)
+    meta:set_int("roast", length)
+    --check heat interval
+    core.get_node_timer(pos):start(interval)
+end
+
+local function do_roast(pos, selfname, name, _length, heat, smelt)
+    local meta = core.get_meta(pos)
+    local roast = meta:get_int("roast")
+
+    --check if wet stop
+    if climate.get_rain(pos)
+        or core.find_node_near(pos, 1, {"group:water"}) then
+        return true
+    end
+
+    --exchange accumulated heat
+    climate.heat_transfer(pos, selfname)
+
+    --check if above firing temp
+    local temp = climate.get_point_temp(pos)
+    local fire_temp = heat
+
+    if roast <= 0 then
+        --finished firing
+        --need to transfer heat to smelt
+        --for others doesn't matter
+        if name == "tech:iron_and_slag" then
+            temp = meta:get_float("temp")
+            EXILE.switch_node(pos, name)
+            meta:set_float("temp", temp)
+            core.check_for_falling(pos)
+            return false
+        else
+            EXILE.switch_node(pos, name)
+            core.check_for_falling(pos)
+            return false
+        end
+    elseif temp < fire_temp then
+        --not lit yet
+        return true
+    elseif temp >= fire_temp then
+        if smelt then -- #TODO: eliminate directional bias
+            --smelting requires release of slag
+            --position below
+            local posb = {
+                {x = pos.x, y = pos.y - 1, z = pos.z},
+                {x = pos.x +1, y = pos.y - 1, z = pos.z},
+                {x = pos.x -1, y = pos.y - 1, z = pos.z},
+                {x = pos.x, y = pos.y - 1, z = pos.z +1},
+                {x = pos.x +1, y = pos.y - 1, z = pos.z +1},
+                {x = pos.x -1, y = pos.y - 1, z = pos.z +1},
+                {x = pos.x, y = pos.y - 1, z = pos.z -1},
+                {x = pos.x +1, y = pos.y - 1, z = pos.z -1},
+                {x = pos.x -1, y = pos.y - 1, z = pos.z -1}
+            }
+            local cn = 0
+            for _, p in pairs(posb) do
+                local n = core.get_node(p).name
+                --must drain into air or other slag mix
+                local target = p
+                local tn = n
+                if tn == "tech:molten_slag_flowing" then
+                    repeat -- add a tail onto existing slag plumes
+                        target = vector.add(target, {x = 0, y = -1, z = 0})
+                        tn = core.get_node(target).name
+                    until tn ~= 'tech:molten_slag_flowing'
+                end
+                if tn == 'air' or tn == 'climate:air_temp' or
+                    tn == 'tech:iron_and_slag' then
+                    core.sound_play("nodes_nature_cool_lava",
+                                    {pos = pos, max_hear_distance = 8,
+                                     gain = 0.1})
+                    if tn ~= 'tech:iron_and_slag' then
+                        core.set_node(target,
+                                      {name = 'tech:molten_slag_flowing'})
+                        --only drain to one place (i.e. so they all drain the same amount)
+                        cn = cn + 1
+                        break
+                    else
+                        --undo progress of the one it is draining into.
+                        local meta_under = core.get_meta(target)
+                        local roast_under = meta_under:get_int("roast")
+                        --only if still has room (i.e. can't infinitely fill it)
+                        if roast_under < 100 then
+                            meta_under:set_int("roast", roast_under + 1)
+                            --only drain to one place (i.e. so they all drain the same amount)
+                            cn = cn + 1
+                            break
+                        end
+                    end
+                end
+            end
+            --only makes smelt progress if able to drain
+            if cn > 0 then
+                --do firing
+                meta:set_int("roast", roast - 1)
+                return true
+            else
+                --try again later
+                return true
+            end
+
+        else
+            --do non-smelting firing
+            meta:set_int("roast", roast - 1)
+            return true
+        end
+    end
+
+end
+
+
+
+
+
+
+----------------------------
+
+--crushed_iron_ore
+--raw ore broken into gravel
+core.register_node(
+    "tech:crushed_iron_ore", {
+        description = S("Crushed Iron Ore"),
+        tiles = {"tech_crushed_iron_ore.png"},
+        stack_max = EXILE.stack_max_bulky *2,
+        paramtype = "light",
+        groups = {crumbly = 3, falling_node = 1, heatable =10},
+        sounds = nodes_nature.node_sound_gravel_defaults(),
+        on_construct = function(pos)
+            --length(i.e. difficulty of firing), interval for checks (speed)
+            set_roast(pos, 10, 10)
+        end,
+        on_timer = function(pos, _elapsed)
+            --selfname, finished product, length, heat, smelt
+            return do_roast(pos, "tech:crushed_iron_ore", "tech:roasted_iron_ore", 10, 300, false)
+        end,
+})
+
+--recipe
+crafting.register_recipe({
+        type = {"hammer"},
+        output = "tech:crushed_iron_ore",
+        items = {"group:ironstone_cobble 16"},
+        level = 1,
+        always_known = true,
+})
+
+crafting.register_recipe({
+    type = {"hammer"},
+    output = "tech:crushed_iron_ore",
+    items = {"nodes_nature:red_ochre 6"},
+    level = 1,
+    always_known = true,
+})
+
+--roasted_iron_ore
+--crushed ore pre-roasted
+core.register_node(
+    "tech:roasted_iron_ore", {
+        description = S("Roasted Iron Ore"),
+        tiles = {"tech_roasted_iron_ore.png"},
+        stack_max = EXILE.stack_max_bulky *2,
+        paramtype = "light",
+        groups = {crumbly = 3, falling_node = 1},
+        sounds = nodes_nature.node_sound_gravel_defaults(),
+})
+
+--roasted iron ore powder
+--more smelting prep
+core.register_node(
+    "tech:roasted_iron_ore_powder", {
+        description = S("Roasted Iron Ore Powder"),
+        tiles = {"tech_roasted_iron_ore_powder.png"},
+        stack_max = EXILE.stack_max_bulky *4,
+        paramtype = "light",
+        groups = {crumbly = 3, falling_node = 1},
+        sounds = nodes_nature.node_sound_gravel_defaults(),
+})
+
+--recipe
+crafting.register_recipe({
+        type = {"hammer"},
+        output = "tech:roasted_iron_ore_powder",
+        items = {'tech:roasted_iron_ore 2'},
+        level = 1,
+        always_known = true,
+})
+
+--iron smelting mix
+--mix of charcoal blocks and roasted iron ore powder, ready for smelting
+--initial heating turns it into slag and iron mix, which continues actual smelt
+core.register_node(
+    "tech:iron_smelting_mix", {
+        description = S("Iron Smelting Mix"),
+        tiles = {"tech_iron_smelting_mix.png"},
+        stack_max = EXILE.stack_max_bulky *4,
+        paramtype = "light",
+        groups = {crumbly = 3, falling_node = 1, heatable = 20, timer = 10},
+        sounds = nodes_nature.node_sound_gravel_defaults(),
+        on_construct = function(pos)
+            --length(i.e. difficulty of firing), interval for checks (speed)
+            set_roast(pos, 2, 10)
+        end,
+        on_timer = function(pos, _elapsed)
+            --finished product, length, heat, smelt
+            return do_roast(pos, "tech:iron_smelting_mix",
+                         "tech:iron_and_slag", 2, 1350, false)
+        end,
+})
+
+--recipe
+crafting.register_recipe({
+        type = {"hammer"},
+        output = "tech:iron_smelting_mix",
+        items = {'tech:roasted_iron_ore_powder', 'tech:charcoal_block 4'},
+        level = 1,
+        always_known = true,
+})
+
+---------------------
+--save usage into inventory, to prevent infinite supply
+local on_dig_iron_and_slag = function(pos, node, digger)
+    if not core.is_player(digger) then return end
+    local meta = core.get_meta(pos)
+    if core.is_protected(pos, digger, meta) then
+        return false
+    end
+    local roast = meta:get_int("roast")
+
+    local new_stack = ItemStack("tech:iron_and_slag")
+    local stack_meta = new_stack:get_meta()
+    stack_meta:set_int("roast", roast)
+
+    EXILE.protection_on_dig(pos, node, digger, meta) -- give back nails if protected
+
+    local player_inv = digger:get_inventory()
+    if player_inv:room_for_item("main", new_stack) then
+        player_inv:add_item("main", new_stack)
+        core.remove_node(pos)
+    elseif not EXILE.stop_on_inv_full(digger) then
+        core.add_item(pos, new_stack)
+        core.remove_node(pos)
+    end
+end
+
+--set saved
+local after_place_iron_and_slag = function(pos, _placer, itemstack,
+                                           _pointed_thing, nmeta, imeta)
+    nmeta = nmeta or core.get_meta(pos)
+    imeta = imeta or itemstack:get_meta()
+    local roast = imeta:get_int("roast")
+    if roast >0 then
+        nmeta:set_int("roast", roast)
+    end
+end
+
+--iron and slag
+--unseperated iron and impurities
+core.register_node(
+    "tech:iron_and_slag", {
+        description = S("Iron and Slag"),
+        tiles = {"tech_iron_and_slag.png"},
+        stack_max = EXILE.stack_max_bulky,
+        paramtype = "light",
+        groups = {cracky = 3, crumbly = 1, falling_node = 1, heatable = 20,
+                  timer = 10},
+        sounds = nodes_nature.node_sound_stone_defaults(),
+        on_construct = function(pos)
+            --length(i.e. difficulty of firing), interval for checks (speed)
+            set_roast(pos, 50, 10)
+        end,
+        on_timer = function(pos, _elapsed)
+            --finished product, length, heat, smelt
+            return do_roast(pos, "tech:iron_and_slag",
+                         "tech:iron_bloom", 50, 1350, true)
+        end,
+        on_dig = on_dig_iron_and_slag,
+        after_place_node = after_place_iron_and_slag
+})
+
+
+--------------------
+--iron bloom
+--smelted iron seperated from bulk of slag, but still not useable
+core.register_node(
+    "tech:iron_bloom", {
+        description = S("Iron Bloom"),
+        tiles = {"tech_iron_and_slag.png"},
+        drawtype = "nodebox",
+        node_box = {
+            type = "fixed",
+            fixed = {-0.3, -0.5, -0.3, 0.3, -0.1, 0.3},
+        },
+        stack_max = EXILE.stack_max_bulky * 4,
+        paramtype = "light",
+        groups = {cracky = 3, falling_node = 1, oddly_breakable_by_hand = 2,
+                  temp_pass = 1},
+        sounds = tech.node_sound_metal_defaults(),
+})
+
+
+----------------
+--iron ingot
+--iron seperated from remainder of slag, finished product
+core.register_node(
+    "tech:iron_ingot", {
+        description = S("Iron Ingot"),
+        tiles = {"tech_iron.png"},
+        drawtype = "nodebox",
+        node_box = {
+            type = "fixed",
+            fixed = {-0.1, -0.5, -0.2, 0.1, -0.3, 0.2},
+        },
+        stack_max = EXILE.stack_max_bulky * 8,
+        paramtype = "light",
+        paramtype2 = "facedir",
+        groups = {falling_node = 1, dig_immediate=3, temp_pass = 1},
+        sounds = tech.node_sound_metal_defaults(),
+})
+
+--recipe
+crafting.register_recipe({
+        type = {"hammer","anvil"},
+        output = "tech:iron_ingot",
+        items = {'tech:iron_bloom 2'},
+        level = 1,
+        always_known = true,
+        sound = "tech_metal_dig"
+})
+
+-----------------
+--slag
+--waste product (cooled)
+core.register_node(
+    "tech:slag", {
+        description = S("Slag"),
+        tiles = {"tech_iron_and_slag.png"},
+        stack_max = EXILE.stack_max_bulky,
+        paramtype = "light",
+        groups = {cracky = 3, falling_node = 1, crumbly = 1, craft_ground = 1},
+        sounds = nodes_nature.node_sound_stone_defaults(),
+})
+
+stairs.register_stair_and_slab({
+    "slag",
+    "tech:slag",
+    "anvil_mixing",
+    "true",
+    "anvil_mixing",
+    {cracky = 3, falling_node = 1, crumbly = 1, craft_ground = 1},
+    {"tech_iron_and_slag.png"},
+    S("Slag Stair"),
+    S("Slag Slab"),
+    EXILE.stack_max_bulky * 8,
+    nodes_nature.node_sound_stone_defaults()
+})
+
+--molten slag
+local lava_light = 6
+local lava_temp_effect = 6
+local lava_heater = 1350
+
+core.register_node(
+    "tech:molten_slag_source", {
+        description = S("Molten Slag"),
+        drawtype = "liquid",
+        tiles = {
+            {
+                name = "nodes_nature_lava_source_animated.png",
+                backface_culling = false,
+                animation = {
+                    type = "vertical_frames",
+                    aspect_w = 16,
+                    aspect_h = 16,
+                    length = 3.0,
+                },
+            },
+            {
+                name = "nodes_nature_lava_source_animated.png",
+                backface_culling = true,
+                animation = {
+                    type = "vertical_frames",
+                    aspect_w = 16,
+                    aspect_h = 16,
+                    length = 3.0,
+                },
+            },
+        },
+        paramtype = "light",
+        light_source = lava_light,
+        temp_effect = lava_temp_effect,
+        temp_effect_max = lava_heater,
+        walkable = false,
+        pointable = false,
+        diggable = false,
+        buildable_to = true,
+        is_ground_content = false,
+        drop = "",
+        drowning = 1,
+        liquidtype = "source",
+        liquid_alternative_flowing = "tech:molten_slag_flowing",
+        liquid_alternative_source = "tech:molten_slag_source",
+        liquid_viscosity = 7,
+        liquid_renewable = false,
+        damage_per_second = 4 * 2,
+        post_effect_color = {a = 191, r = 255, g = 64, b = 0},
+        groups = {igniter = 1, temp_effect = 1},
+        --cooling
+        on_construct = function(pos)
+            core.get_node_timer(pos):start(10)
+        end,
+        on_timer = function(pos, _elapsed)
+            if math.random()>0.87 then
+                core.sound_play("nodes_nature_cool_lava",
+                                {pos = pos, max_hear_distance = 8,
+                                 gain = 0.1})
+                core.set_node(pos, {name = 'tech:slag'})
+                core.check_for_falling(pos)
+                return false
+            else
+                return true
+            end
+        end,
+})
+
+core.register_node(
+    "tech:molten_slag_flowing", {
+        description = S("Flowing Molten Slag"),
+        drawtype = "flowingliquid",
+        tiles = {"nodes_nature_lava.png"},
+        special_tiles = {
+            {
+                name = "nodes_nature_lava_flowing_animated.png",
+                backface_culling = false,
+                animation = {
+                    type = "vertical_frames",
+                    aspect_w = 16,
+                    aspect_h = 16,
+                    length = 3.3,
+                },
+            },
+            {
+                name = "nodes_nature_lava_flowing_animated.png",
+                backface_culling = true,
+                animation = {
+                    type = "vertical_frames",
+                    aspect_w = 16,
+                    aspect_h = 16,
+                    length = 3.3,
+                },
+            },
+        },
+        paramtype = "light",
+        paramtype2 = "flowingliquid",
+        light_source = lava_light,
+        temp_effect = lava_temp_effect,
+        temp_effect_max = lava_heater,
+        walkable = false,
+        pointable = false,
+        diggable = false,
+        buildable_to = true,
+        is_ground_content = false,
+        drop = "",
+        drowning = 1,
+        liquidtype = "flowing",
+        liquid_alternative_flowing = "tech:molten_slag_flowing",
+        liquid_alternative_source = "tech:molten_slag_source",
+        liquid_viscosity = 3,
+        liquid_renewable = false,
+        damage_per_second = 4 * 2,
+        post_effect_color = {a = 191, r = 255, g = 64, b = 0},
+        groups = {igniter = 1,  not_in_creative_inventory = 1,
+                  temp_effect = 1, temp_pass = 1},
+        --cooling
+        on_construct = function(pos)
+            -- node timer for solidification (choose timeout as short as
+            -- possible as the molten slag will move out of the timer's
+            -- position within an unspecified short delay and not synchronized
+            -- with evaluation of node timers)
+            core.get_node_timer(pos):start(0.1)
+        end,
+        on_timer = function(pos, _elapsed)
+            local chance = math.random()
+            -- Chances for solidification into slag:
+            -- With 1 timeout per molten slag and 50 molten slag per mix one
+            -- would get 1 slag per mix on average with a 2% chance per molten
+            -- slag. However, even the short timeout of 0.1 sometimes does not
+            -- result in this function being called. According to some tests a
+            -- slightly higher chance of 2.2% should compensate.
+            if chance>0.978 then
+                core.sound_play("nodes_nature_cool_lava",
+                                {pos = pos, max_hear_distance = 8,
+                                 gain = 0.1})
+                core.set_node(pos, {name = 'tech:slag'})
+                core.check_for_falling(pos)
+            end
+            -- stop timer (otherwise placing of molten slag by the roast
+            -- function allows for exploits to get much more slag)
+            return false
+        end,
+})
+
+
+------------------------------------------
+--Iron Fittings
+-- a catch all item to use in crafts
+--e.g. bolts, nails, locks, screws, hinges
+--metal content equivalent to enough hinges for one door
+core.register_craftitem("tech:iron_fittings", {
+                            description = S("Iron Fittings"),
+                            inventory_image = "tech_iron_fittings.png",
+                            stack_max = EXILE.stack_max_medium *2,
+})
+
+
+crafting.register_recipe({
+        type = "anvil",
+        output = "tech:iron_fittings 8",
+        items = {'tech:iron_ingot'},
+        level = 1,
+        always_known = true,
+})
+
+--Chest ...see storage
+crafting.register_recipe({
+        type = "anvil",
+        output = "tech:iron_chest",
+        items = {'tech:iron_fittings 2', 'tech:iron_ingot 4'},
+        level = 1,
+        always_known = true,
+})
+
+-- Protection Nails
+core.register_craftitem(
+    "tech:nails", {
+        description = S("Protection Nails"),
+        inventory_image = "tech_iron_nails.png",
+        stack_max = EXILE.stack_max_light,
+        _use_tip = S("Protect Item"),
+        sounds = {
+            nail_down = {
+                name = "tech_hammer",
+                gain = {0.12,0.35},
+                pitch = {0.9,1.1},
+                max_hear_distance = 20
+            }
+        },
+        _on_use_item = function(user, itemstack, pointed_thing)
+            return EXILE.protection_nail_use(user, itemstack, EXILE.get_usable_position(pointed_thing))
+        end
+})
+
+core.register_craftitem(
+    "tech:iron_key", {
+        description = S("Iron Key"),
+        inventory_image = "tech_iron_key.png",
+        stack_max = EXILE.stack_max_light,
+        groups = { craftedby = 1 },
+        _use_tip = S("Grant key owner access."),
+        _on_use_item = function(user, itemstack, pointed_thing)
+            EXILE.protection_key_use(itemstack, user, EXILE.get_usable_position(pointed_thing))
+            --XXX Need a sound to play
+        end,
+        on_use = function(itemstack, clicker, pointed_thing)
+            return EXILE.protection_key_click(itemstack, clicker,
+                                                EXILE.get_usable_position(pointed_thing))
+        end,
+})
+
+
+
+
+if not core.is_singleplayer() then
+    crafting.register_recipe({
+            type = "anvil",
+            output = "tech:nails 8",
+            items = {'tech:iron_ingot 1',},
+            level = 1,
+            always_known = true,
+    })
+
+    crafting.register_recipe({
+            type = "anvil",
+            output = "tech:iron_key 1",
+            items = {'tech:iron_ingot 1',},
+            level = 1,
+            always_known = true,
+    })
+end

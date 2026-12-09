@@ -1,0 +1,543 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-15 20:19+0200\n"
+"PO-Revision-Date: 2026-09-11 21:26+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: airboat.lua
+msgid "Airboat"
+msgstr "Аэрокатер"
+
+#: airboat.lua
+msgid "[airboat] Cruise off"
+msgstr "[Аэрокатер] Автопилот отключен"
+
+#: airboat.lua
+msgid "[airboat] Cruise on"
+msgstr "[Аэрокатер] Автопилот включен"
+
+#. TR: @1 is a material:
+#. ex: "Gold Sculpture"
+#: art.lua
+msgid "@1 Sculpture"
+msgstr "Скульптура @1"
+
+#: art.lua
+msgid "Drumming Stone"
+msgstr "Барабанный камень"
+
+#: art.lua
+msgid "Gamepiece (black)"
+msgstr "Игровые фишки (черный)"
+
+#: art.lua
+msgid "Gamepiece (white)"
+msgstr "Игровые фишки (белый)"
+
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Gold Sculpture"
+#: art.lua
+msgid "Gold"
+msgstr "Золото"
+
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Jade Sculpture"
+#: art.lua
+msgid "Jade"
+msgstr "Нефрит"
+
+#. TR: description of a Moon Glass block
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Moon Glass Sculpture"
+#: art.lua materials.lua
+msgid "Moon Glass"
+msgstr "Лунное стекло"
+
+#: art.lua
+msgid "Singing Stone"
+msgstr "Поющий камень"
+
+#: bell.lua
+msgid "Automated Bell"
+msgstr "Автоматический колокол"
+
+#: map.lua
+msgid ""
+"Geosurveyor\n"
+"Use with 'Minimap' key"
+msgstr ""
+"Геосъемка\n"
+"Активация клавишей 'Миникарта'."
+
+#: materials.lua
+msgid "@1 Door"
+msgstr "@1ная дверь"
+
+#: materials.lua
+msgid "@1 Ladder"
+msgstr "@1ная лестница"
+
+#: materials.lua
+msgid "@1 Trapdoor"
+msgstr "@1ный люк"
+
+#: materials.lua storage.lua tools.lua
+msgid "Antiquorium"
+msgstr "Антиквориум"
+
+#: materials.lua
+msgid "Conveyor"
+msgstr "Конвейер"
+
+#: materials.lua
+msgid "Moon Stone"
+msgstr "Лунный камень"
+
+#: materials.lua
+msgid "Star Stone"
+msgstr "Звездный камень"
+
+#: materials.lua
+msgid "Sun Stone"
+msgstr "Солнечный камень"
+
+#: materials.lua
+msgid "Trampoline"
+msgstr "Трамплин"
+
+#: pandora.lua
+msgid "Meta-Stim Injector"
+msgstr "Инъектор Мета-Стим"
+
+#: pandora.lua
+msgid "Void Space"
+msgstr ""
+
+#: storage.lua
+msgid "@1 chest"
+msgstr "@1 сундук"
+
+#: tools.lua
+msgid "1 day old"
+msgstr "1 день"
+
+#: tools.lua
+msgid "1 year old"
+msgstr "1 год"
+
+#: tools.lua
+msgid "@1 CONDITION:"
+msgstr "@1 СОСТОЯНИЕ:"
+
+#: tools.lua
+msgid "@1 Chisel"
+msgstr "@1 Долото"
+
+#: tools.lua
+msgid "@1 days old"
+msgstr "@1 дня"
+
+#: tools.lua
+msgid "@1 seconds"
+msgstr "@1 секунды"
+
+#: tools.lua
+msgid "@1 units"
+msgstr "@1 единицы"
+
+#: tools.lua
+msgid "@1 years old"
+msgstr "@1 года"
+
+#: tools.lua
+msgid "ANIMAL"
+msgstr "ЖИВОТНОЕ"
+
+#: tools.lua
+msgid "Admin's Probe"
+msgstr "Зонд администратора"
+
+#: tools.lua
+msgid "Age: @1"
+msgstr "Возраст: @1"
+
+#: tools.lua
+msgid "Animal Probe"
+msgstr "Зонд животных"
+
+#: tools.lua
+msgid "BURN UNITS REMAINING:"
+msgstr "ОСТАТОК ТОПЛИВНЫХ ЭЛЕМЕНТОВ:"
+
+#: tools.lua
+msgid "Body Temp: @1"
+msgstr "Температура тела @1"
+
+#: tools.lua
+msgid "COOKING UNITS REMAINING:"
+msgstr "ОСТАТОК НЕПРИГОТОВЛЕННЫХ ЭЛЕМЕНТОВ:"
+
+#: tools.lua
+msgid "Chef's Probe"
+msgstr "Зонд шеф-повара"
+
+#: tools.lua
+msgid "Domesticated"
+msgstr "Одомашненное"
+
+#: tools.lua
+msgid "EGG"
+msgstr "ЯЙЦО"
+
+#: tools.lua
+msgid "EGG IS DEAD"
+msgstr "МЕРТВОЕ ЯЙЦО"
+
+#: tools.lua
+msgid "Effects: @1"
+msgstr "Эффекты: @1"
+
+#: tools.lua
+msgid "Energy: @1"
+msgstr "Энергия: @1"
+
+#: tools.lua
+msgid "Energy: @1%"
+msgstr "Энергия: @1%"
+
+#: tools.lua
+msgid "FERTILITY:"
+msgstr "ПЛОДОРОДИЕ:"
+
+#: tools.lua
+msgid "FIRING UNITS REMAINING:"
+msgstr "ОСТАТОК НЕОБОЖЖЕННЫХ ЭЛЕМЕНТОВ:"
+
+#: tools.lua
+msgid "Farmer's Probe"
+msgstr "Фермерский зонд"
+
+#: tools.lua
+msgid "Fuel Probe"
+msgstr "Топливный зонд"
+
+#: tools.lua
+msgid "GROUPS:"
+msgstr "ГРУППЫ:"
+
+#: tools.lua
+msgid "GROWTH UNITS REMAINING:"
+msgstr "ОСТАВШИЕСЯ ЕДИНИЦЫ РОСТА:"
+
+#: tools.lua
+msgid "Gestation: @1%"
+msgstr ""
+
+#: tools.lua
+msgid "Half-wild"
+msgstr "Полу-дикий"
+
+#: tools.lua
+msgid "Health:"
+msgstr "Здоровье:"
+
+#: tools.lua
+msgid "Health: @1"
+msgstr "Здоровье: @1"
+
+#: tools.lua
+msgid "Hunger: @1%"
+msgstr "Голод @1%"
+
+#: tools.lua
+msgid "Inspect self"
+msgstr "Проверьте себя"
+
+#: tools.lua
+msgid "LIGHT LEVEL = @1"
+msgstr "УРОВЕНЬ ОСВЕЩЕННОСТИ = @1"
+
+#: tools.lua
+msgid "LIGHT MEASUREMENT:"
+msgstr "ИЗМЕРЕНИЕ ОСВЕЩЕННОСТИ:"
+
+#: tools.lua
+msgid "Light Meter"
+msgstr "Измеритель освещенности"
+
+#: tools.lua
+msgid "List fuel units of node"
+msgstr "Показывает топливные элементы узла"
+
+#: tools.lua
+msgid "List groups of pointed node"
+msgstr "Показывает группы выбранного узла"
+
+#: tools.lua
+msgid "List light level of node or self"
+msgstr "Показывает уровень освещенности узла или самого себя"
+
+#: tools.lua
+msgid "List remaining cooking units of pointed food"
+msgstr "Показывает оставшиеся неприготовленные элементы указанного продукта"
+
+#: tools.lua
+msgid "List remaining firing units of unfired clay"
+msgstr "Показывает оставшиеся необожженные элементы в глине"
+
+#: tools.lua
+msgid "List remaining units of node for smelting"
+msgstr "Показывает оставшиеся элементы узла для плавки"
+
+#: tools.lua
+msgid "List stats of plant or soil"
+msgstr "Показывает состояние растения или почвы"
+
+#: tools.lua
+msgid "List stats of pointed animal or player"
+msgstr "Показывает состояние указанного животного или игрока"
+
+#: tools.lua
+msgid "List temperature of node"
+msgstr "Показывает температуру узла"
+
+#: tools.lua
+msgid "NOT MEASURABLE!"
+msgstr "НЕ ПОДДАЕТСЯ ИЗМЕРЕНИЮ!"
+
+#: tools.lua
+msgid "NOT MEASURABLE: NEEDS A PLANT OR SOIL"
+msgstr "НЕ ПОДДАЕТСЯ ИЗМЕРЕНИЮ: НУЖНО РАСТЕНИЕ ИЛИ ПОЧВА"
+
+#: tools.lua
+msgid "No"
+msgstr "Нет"
+
+#: tools.lua
+msgid "OBJECT TEMPERATURE MEASUREMENT:"
+msgstr "ИЗМЕРЕНИЕ ТЕМПЕРАТУРЫ ОБЪЕКТА:"
+
+#: tools.lua
+msgid "Oxygen: @1%"
+msgstr "Кислород: @1%"
+
+#: tools.lua
+msgid "PLANT GROWTH NOT MEASURABLE!"
+msgstr "РОСТ РАСТЕНИЙ НЕ ПОДДАЕТСЯ ИЗМЕРЕНИЮ!"
+
+#: tools.lua
+msgid "PLANT HEALTH NOT MEASURABLE!"
+msgstr "ЗДОРОВЬЕ РАСТЕНИЙ НЕ ПОДДАЕТСЯ ИЗМЕРЕНИЮ!"
+
+#: tools.lua
+msgid "PLANT TYPE:"
+msgstr "ТИП РАСТЕНИЯ:"
+
+#: tools.lua
+msgid "Potter's Probe"
+msgstr "Гончарный зонд"
+
+#: tools.lua
+msgid "Pregnant: @1"
+msgstr "Беременная: @1"
+
+#: tools.lua
+msgid "ROOTS:"
+msgstr "КОРНЕПЛОДЫ:"
+
+#: tools.lua
+msgid "SELF"
+msgstr "СОБСТВЕННОЕ"
+
+#: tools.lua
+msgid "SMELTING UNITS REMAINING:"
+msgstr "ОСТАТОК ПЛАВЯЩИЕСЯ ЭЛЕМЕНТОВ:"
+
+#: tools.lua
+msgid "STATE:"
+msgstr "СОСТОЯНИЕ:"
+
+#: tools.lua
+msgid "Smelter Probe"
+msgstr "Плавочный зонд"
+
+#: tools.lua
+msgid "Spyglass"
+msgstr "Подзорная труба"
+
+#: tools.lua
+msgid "TEMPERATURE = "
+msgstr "ТЕМПЕРАТУРА = "
+
+#: tools.lua
+msgid "Temperature Probe"
+msgstr "Температурный зонд"
+
+#: tools.lua
+msgid "Thirst: @1%"
+msgstr "Жажда: @1%"
+
+#: tools.lua
+msgid "View far distances"
+msgstr "Осмотр дальних расстояний"
+
+#: tools.lua
+msgid "Wild"
+msgstr "Дикий"
+
+#: tools.lua
+msgid "Yes"
+msgstr "Да"
+
+#: tools.lua
+msgid "dry"
+msgstr "сухой"
+
+#: tools.lua
+msgid "salty"
+msgstr "соленый"
+
+#: tools.lua
+msgid "wet"
+msgstr "влажный"
+
+#: transporter.lua
+msgid "Bond Transporter to Target"
+msgstr "Связь транспортера с целью"
+
+#: transporter.lua wayfinder.lua
+msgid "Cancel"
+msgstr "Отмена"
+
+#: transporter.lua
+msgid "Create Bonded Key"
+msgstr "Создать связанный ключ"
+
+#: transporter.lua wayfinder.lua
+msgid "Destination name"
+msgstr "Название пункта назначения"
+
+#: transporter.lua
+msgid "Destination: @1"
+msgstr "Место назначения: @1"
+
+#: transporter.lua
+msgid "KEY CAN ONLY SAVE FROM TRANSPORTER PAD"
+msgstr "КЛЮЧ МОЖНО СОХРАНИТЬ ТОЛЬКО С ТРАНСПОРТНОЙ ПЛОЩАДКИ"
+
+#: transporter.lua
+msgid "KEY CAN ONLY SET DESTINATIONS FOR TRANSPORTER PAD"
+msgstr "КЛАВИША МОЖЕТ ЗАДАВАТЬ ПУНКТЫ НАЗНАЧЕНИЯ ТОЛЬКО ДЛЯ ТРАНСПОРТНОЙ ПЛОЩАДКИ"
+
+#: transporter.lua
+msgid "KEY IS BLANK!: use leftclick to save this location"
+msgstr "КЛЮЧ ПУСТ!: Используйте левую кнопку мыши, чтобы сохранить это местоположение"
+
+#: transporter.lua
+msgid "Key's target name"
+msgstr "Имя цели ключа"
+
+#: transporter.lua
+msgid "Location: @1"
+msgstr "Место: @1"
+
+#: transporter.lua
+msgid "Replace Transporter Bond with NEW Target"
+msgstr "Заменяет привязку транспортера на новую цель"
+
+#: transporter.lua
+msgid "TRANSPORTER DESTINATION SET TO: @1 at @2"
+msgstr "ПУНКТ НАЗНАЧЕНИЯ ТРАНСПОРТЕРА УСТАНОВЛЕН НА: @1 в @2"
+
+#: transporter.lua
+msgid "TRANSPORTER KEY CREATED TO: @1"
+msgstr "КЛЮЧ ТРАНСПОРТЕРА СОЗДАН ДЛЯ: @1"
+
+#: transporter.lua
+msgid "Target name"
+msgstr "Название цели"
+
+#: transporter.lua
+msgid "Transporter Focalizer"
+msgstr "Фокусировщик транспортера"
+
+#: transporter.lua
+msgid "Transporter Key"
+msgstr "Ключ транспортера"
+
+#: transporter.lua
+msgid "Transporter Key to "
+msgstr "Транспортный ключ к "
+
+#: transporter.lua
+msgid "Transporter Pad"
+msgstr "Транспортная площадка"
+
+#: transporter.lua
+msgid "Transporter Pad (Charging)"
+msgstr "Транспортная площадка (зарядка)"
+
+#: transporter.lua
+msgid "Transporter Pad (active)"
+msgstr "Транспортная площадка (активная)"
+
+#: transporter.lua
+msgid "Transporter Power Core (charged)"
+msgstr "Силовое ядро транспортера (заряжено)"
+
+#: transporter.lua
+msgid "Transporter Power Core (depleted)"
+msgstr "Силовое ядро транспортера (истощено)"
+
+#: transporter.lua
+msgid "Transporter Regulator"
+msgstr "Регулятор транспортера"
+
+#: transporter.lua
+msgid "Transporter Stabilizer"
+msgstr "Стабилизатор транспортера"
+
+#: transporter.lua
+msgid "Wipe Key"
+msgstr "Стереть ключ"
+
+#: wayfinder.lua
+msgid "Permanently Bond"
+msgstr "Постоянная связь"
+
+#: wayfinder.lua
+msgid "WAYFINDER ALREADY BONDED"
+msgstr "ПУТЕВОДИТЕЛЬ УЖЕ СВЯЗАН"
+
+#: wayfinder.lua
+msgid "WAYFINDER BOND LOST"
+msgstr "СВЯЗЬ СО ПУТЕВОДИТЕЛЕМ ПОТЕРЯНА"
+
+#: wayfinder.lua
+msgid "WAYFINDER BONDED TO: @1 @2"
+msgstr "ПУТЕВОДИТЕЛЬ, СВЯЗАННЫЙ С: @1 @2"
+
+#: wayfinder.lua
+msgid "WAYFINDER CAN ONLY BOND TO WAYSTONE"
+msgstr "ПУТЕВОДИТЕЛЬ МОЖЕТ БЫТЬ СВЯЗАН ТОЛЬКО С ПУТЕВЫМ КАМНЕМ"
+
+#: wayfinder.lua
+msgid "Wayfinder"
+msgstr "Путеводитель"
+
+#: wayfinder.lua
+msgid "Wayfinder to @1"
+msgstr "Путеводитель для"
+
+#: wayfinder.lua
+msgid "Waystone"
+msgstr "Путевой камень"

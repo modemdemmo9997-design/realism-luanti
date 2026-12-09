@@ -1,0 +1,390 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 23:21+0200\n"
+"PO-Revision-Date: 2026-09-20 15:44+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: currentrevision.lua
+msgid "Display the current git revision"
+msgstr "Zeigt die aktuelle git-Version an"
+
+#: currentrevision.lua
+msgid "This server is currently running git revision"
+msgstr "Auf diesem Server läuft aktuell Git-Revision"
+
+#: interface/infotext.lua
+msgid "Label:"
+msgstr "Beschriftung:"
+
+#: interface/infotext.lua
+msgid "Owner:"
+msgstr "Eigentümer:"
+
+#: interface/playersettings.lua
+msgid "'Save this'"
+msgstr "\"Nicht nutzen\""
+
+#: interface/playersettings.lua
+msgid "'Use this'"
+msgstr "\"Dies nutzen\""
+
+#: interface/playersettings.lua
+msgid "Allow digging with a full inventory"
+msgstr "Graben mit vollen Inventar erlauben"
+
+#: interface/playersettings.lua
+msgid "Crafting mode"
+msgstr "Fertigungsmodus"
+
+#: interface/playersettings.lua
+msgid "Disable music"
+msgstr "Musik deaktivieren"
+
+#: interface/playersettings.lua
+msgid "Enable Break-taker popup"
+msgstr "Pausennehmer-Popup-Fenster aktivieren"
+
+#: interface/playersettings.lua
+msgid "Enable wide HUDbar"
+msgstr "Weite HUD-Leiste aktivieren"
+
+#: interface/playersettings.lua
+msgid "GUI theme"
+msgstr "GUI-Thema"
+
+#: interface/playersettings.lua
+msgid "HUD Opacity"
+msgstr "HUD-Undurchsichtigkeit"
+
+#: interface/playersettings.lua
+msgid "Keep fixed order for recipes"
+msgstr "Feste Reihenfolge für Rezepte beibehalten"
+
+#: interface/playersettings.lua
+msgid "Recipe hints require pressing a button"
+msgstr "Rezepturhinweise erfordern das Drücken eines Knopfs"
+
+#: interface/playersettings.lua
+msgid "Show numeric stats"
+msgstr "Zahlenwerte anzeigen"
+
+#: interface/playersettings.lua
+msgid "Temperature scale"
+msgstr "Temperaturskala"
+
+#: interface/themes.lua
+msgid "Antiblue"
+msgstr "Antiblau"
+
+#: interface/themes.lua
+msgid "Antiglass"
+msgstr "Antiglas"
+
+#: interface/themes.lua
+msgid "Coal Black"
+msgstr "Kohleschwarz"
+
+#: interface/themes.lua
+msgid "Default"
+msgstr "Standard"
+
+#: interface/themes.lua
+msgid "Legacy Grey"
+msgstr "Altgrau"
+
+#: interface/themes.lua
+msgid "New Grey"
+msgstr "Neugrau"
+
+#: protection.lua
+msgid "@1 already has access"
+msgstr "@1 hat bereits Zugriff"
+
+#: protection.lua
+msgid "@1 has been granted access"
+msgstr "@1 wurde Zugriff gewährt"
+
+#: protection.lua
+msgid "Access List"
+msgstr "Zugriffsliste"
+
+#: protection.lua
+msgid "Access list empty."
+msgstr "Zugriffsliste ist leer."
+
+#: protection.lua
+msgid "Can't grant access to items you don't own"
+msgstr "Zugriff zu Gegenständen, die Ihnen nicht gehören, kann nicht gewährt werden"
+
+#: protection.lua
+msgid "Close"
+msgstr "Schließen"
+
+#: protection.lua
+msgid "Delete"
+msgstr "Löschen"
+
+#: protection.lua
+msgid "Deleted @1 from access list."
+msgstr "@1 von Zugriffsliste gelöscht."
+
+#: storage_api.lua
+msgid "Burnt Storage Pile"
+msgstr "Verbrannter Lagerhaufen"
+
+#: storage_api.lua
+msgid "Crafted by"
+msgstr "Gefertigt von"
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Label"
+msgstr "Beschriftung"
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Set"
+msgstr "Setzen"
+
+#: triggers.lua
+msgid "/enviro_temp/effects by names, or all"
+msgstr "/enviro_temp/effects nach Namen, oder alle"
+
+#: triggers.lua
+msgid "Changes weather displayed to player"
+msgstr "Verändert das dem Spieler angezeigte Wetter"
+
+#: triggers.lua
+msgid "Clear inventory"
+msgstr "Inventar leeren"
+
+#: triggers.lua
+msgid "Configured trigger"
+msgstr "Konfigurierter Trigger"
+
+#: triggers.lua
+msgid ""
+"Display an image and text\n"
+"<icon name.png>,<text>"
+msgstr ""
+"Ein Bild und Text anzeigen\n"
+"<IconName.png>, <Text>"
+
+#: triggers.lua
+msgid "Empties main inventory"
+msgstr "Leert das Hauptinventar"
+
+#: triggers.lua
+msgid "Exile trigger node"
+msgstr "Exile-Trigger-Node"
+
+#: triggers.lua
+msgid "False"
+msgstr "Falsch"
+
+#: triggers.lua
+msgid "Give item"
+msgstr "Gegenstand geben"
+
+#: triggers.lua
+msgid "Gives an item, in itemstring format"
+msgstr "Gibt einen Gegenstand, im Itemstring-Format"
+
+#: triggers.lua
+msgid "Hide health/energy/thirst/hunger/temp/"
+msgstr "Gesundheit/Energie/Durst/Hunger/Temp. verbergen"
+
+#: triggers.lua
+msgid "Hide hud elements"
+msgstr "HUD-Elemente verbergen"
+
+#: triggers.lua
+msgid "Hits player for <value> damage, 1-20"
+msgstr "Richtet <Wert> Schaden an Spieler an (1-20)"
+
+#: triggers.lua
+msgid "Hurt player"
+msgstr "Spieler verletzen"
+
+#: triggers.lua
+msgid "Invalid teleport vector, must be '(x,y,z)'"
+msgstr "Ungültiger Teleportationsvektor, muss „(x,y,z)“ sein"
+
+#: triggers.lua
+msgid "Overwrite player inv with contents"
+msgstr "Spieler-Inventar mit Inhalten überschreiben"
+
+#: triggers.lua
+msgid "Relaport"
+msgstr "Relaportieren"
+
+#: triggers.lua
+msgid "Reset player"
+msgstr "Spieler zurücksetzen"
+
+#: triggers.lua
+msgid "Reset weather"
+msgstr "Wetter zurücksetzen"
+
+#: triggers.lua
+msgid "Restore all hidden hud elements"
+msgstr "Alle verborgenen HUD-Elemente wiederherstellen"
+
+#: triggers.lua
+msgid "Restores normal weather for player"
+msgstr "Stellt das normale Wetter für den Spieler wieder her"
+
+#: triggers.lua
+msgid "Send player a relative xyz distance"
+msgstr "Spieler zu einer relativen XYZ-Distanz senden"
+
+#: triggers.lua
+msgid "Send player to an exact xyz position"
+msgstr "Spieler zu einer exakten XYZ-Position senden"
+
+#: triggers.lua
+msgid "Set HP"
+msgstr "TP setzen"
+
+#: triggers.lua
+msgid "Set energy"
+msgstr "Energie setzen"
+
+#: triggers.lua
+msgid "Set hunger"
+msgstr "Hunger setzen"
+
+#: triggers.lua
+msgid "Set inventory"
+msgstr "Inventar setzen"
+
+#: triggers.lua
+msgid "Set player energy to <value> percent"
+msgstr "Setzt Spielerenergie auf <Wert> Prozent"
+
+#: triggers.lua
+msgid "Set player hp to <value>, 0-20"
+msgstr "Setzt Spieler-KP auf <Wert> (0-20)"
+
+#: triggers.lua
+msgid "Set player hunger to <value> percent"
+msgstr "Setzt Spielerhunger auf <Wert> Prozent"
+
+#: triggers.lua
+msgid "Set player thirst to <value> percent"
+msgstr "Setzt Spielerdurst auf <Wert> Prozent"
+
+#: triggers.lua
+msgid "Set thirst"
+msgstr "Durst setzen"
+
+#: triggers.lua
+msgid "Set weather"
+msgstr "Wetter setzen"
+
+#: triggers.lua
+msgid "Show hud elements"
+msgstr "HUD-Elemente anzeigen"
+
+#: triggers.lua
+msgid "Show hud splash"
+msgstr "HUD-Bildschirm anzeigen"
+
+#: triggers.lua
+msgid "Teleport"
+msgstr "Teleportieren"
+
+#: triggers.lua
+msgid "This requires a unique label."
+msgstr "Dies benötigt eine einzigartige Beschriftung."
+
+#: triggers.lua
+msgid "True"
+msgstr "Wahr"
+
+#: triggers.lua zones.lua
+msgid "Unset"
+msgstr "Nicht gesetzt"
+
+#: triggers.lua
+msgid "Use /set_weather help to list available weather."
+msgstr "„/set_weather help“ benutzen, um verfügbare Wetter aufzulisten."
+
+#: triggers.lua
+msgid "Value:"
+msgstr "Wert:"
+
+#: triggers.lua
+msgid "Will reset player stats to full"
+msgstr "Wird Spielerwerte auffüllen"
+
+#: utility/general.lua
+msgid "No"
+msgstr "Nein"
+
+#: utility/general.lua
+msgid "Yes"
+msgstr "Ja"
+
+#: utility/node.lua
+msgid "@1's @2"
+msgstr "@1s @2"
+
+#: zones.lua
+msgid "( Absolute is either inside or out. )"
+msgstr "(Absolut ist entweder innen oder außen.)"
+
+#: zones.lua
+msgid "( North / Up / East )"
+msgstr "(Norden/Oben/Osten)"
+
+#: zones.lua
+msgid "( Radial and cubic fade towards the edge. )"
+msgstr "(Radial und kubisch werden in Richtung Kante ausgeblendet.)"
+
+#: zones.lua
+msgid "( South / Down / West )"
+msgstr "(Süden/Unten/Westen)"
+
+#: zones.lua
+msgid "Copy"
+msgstr "Kopieren"
+
+#: zones.lua
+msgid "Error in zone def ranges"
+msgstr "Fehler in Reichweiten der Zonendefinition"
+
+#: zones.lua
+msgid "Exile zone trigger node"
+msgstr "Exile-Zonen-Trigger-Node"
+
+#: zones.lua
+msgid "Here"
+msgstr "Hier"
+
+#: zones.lua
+msgid "Lower corner"
+msgstr "Untere Ecke"
+
+#: zones.lua
+msgid "Range"
+msgstr "Reichweite"
+
+#: zones.lua
+msgid "Range type:"
+msgstr "Reichweitentyp:"
+
+#: zones.lua
+msgid "Upper corner"
+msgstr "Obere Ecke"
+
+#: zones.lua
+msgid "Values"
+msgstr "Werte"

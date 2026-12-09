@@ -1,0 +1,390 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 23:21+0200\n"
+"PO-Revision-Date: 2026-09-20 15:45+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: currentrevision.lua
+msgid "Display the current git revision"
+msgstr "Отображение текущей ревизии git"
+
+#: currentrevision.lua
+msgid "This server is currently running git revision"
+msgstr "На этом сервере в данный момент выполняется ревизия git"
+
+#: interface/infotext.lua
+msgid "Label:"
+msgstr "Метка:"
+
+#: interface/infotext.lua
+msgid "Owner:"
+msgstr "Владелец:"
+
+#: interface/playersettings.lua
+msgid "'Save this'"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "'Use this'"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Allow digging with a full inventory"
+msgstr "Разрешить копать с полным инвентарем"
+
+#: interface/playersettings.lua
+msgid "Crafting mode"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Disable music"
+msgstr "Отключить музыку"
+
+#: interface/playersettings.lua
+msgid "Enable Break-taker popup"
+msgstr "Включить всплывающее окно брейктейкера"
+
+#: interface/playersettings.lua
+msgid "Enable wide HUDbar"
+msgstr "Включить широкую панель HUDbar"
+
+#: interface/playersettings.lua
+msgid "GUI theme"
+msgstr "Тема графического интерфейса"
+
+#: interface/playersettings.lua
+msgid "HUD Opacity"
+msgstr "Уровень непрозрачности HUD"
+
+#: interface/playersettings.lua
+msgid "Keep fixed order for recipes"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Recipe hints require pressing a button"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Show numeric stats"
+msgstr "Показывать числовую статистику"
+
+#: interface/playersettings.lua
+msgid "Temperature scale"
+msgstr "Шкала температуры"
+
+#: interface/themes.lua
+msgid "Antiblue"
+msgstr "Темносиний"
+
+#: interface/themes.lua
+msgid "Antiglass"
+msgstr "Прозрачный"
+
+#: interface/themes.lua
+msgid "Coal Black"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Default"
+msgstr "По умолчанию"
+
+#: interface/themes.lua
+msgid "Legacy Grey"
+msgstr "Устаревший серый"
+
+#: interface/themes.lua
+msgid "New Grey"
+msgstr "Новый серый"
+
+#: protection.lua
+msgid "@1 already has access"
+msgstr "У @1 уже есть доступ"
+
+#: protection.lua
+msgid "@1 has been granted access"
+msgstr "@1 получил доступ"
+
+#: protection.lua
+msgid "Access List"
+msgstr "Список доступа"
+
+#: protection.lua
+msgid "Access list empty."
+msgstr "Список доступа пуст."
+
+#: protection.lua
+msgid "Can't grant access to items you don't own"
+msgstr "Невозможно предоставить доступ к предметам, которые вам не принадлежат"
+
+#: protection.lua
+msgid "Close"
+msgstr "Закрыть"
+
+#: protection.lua
+msgid "Delete"
+msgstr "Удалить"
+
+#: protection.lua
+msgid "Deleted @1 from access list."
+msgstr "@1 удален из списка доступа."
+
+#: storage_api.lua
+msgid "Burnt Storage Pile"
+msgstr "Сгоревшая куча мусора"
+
+#: storage_api.lua
+msgid "Crafted by"
+msgstr "Создано"
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Label"
+msgstr "Метка"
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Set"
+msgstr "Уст."
+
+#: triggers.lua
+msgid "/enviro_temp/effects by names, or all"
+msgstr "/enviro_temp/эффекты по именам или все."
+
+#: triggers.lua
+msgid "Changes weather displayed to player"
+msgstr "Изменяет погоду, отображаемую игроку."
+
+#: triggers.lua
+msgid "Clear inventory"
+msgstr "Очистить инвентарь"
+
+#: triggers.lua
+msgid "Configured trigger"
+msgstr "Настроенный триггер"
+
+#: triggers.lua
+msgid ""
+"Display an image and text\n"
+"<icon name.png>,<text>"
+msgstr ""
+"Отображение изображения и текста\n"
+"<имя иконки.png>,<текст>"
+
+#: triggers.lua
+msgid "Empties main inventory"
+msgstr "Очищает основной инвентарь"
+
+#: triggers.lua
+msgid "Exile trigger node"
+msgstr "Узел запуска изгнания"
+
+#: triggers.lua
+msgid "False"
+msgstr "Ложь"
+
+#: triggers.lua
+msgid "Give item"
+msgstr "Дать предмет"
+
+#: triggers.lua
+msgid "Gives an item, in itemstring format"
+msgstr "Дает предмет в формате itemstring."
+
+#: triggers.lua
+msgid "Hide health/energy/thirst/hunger/temp/"
+msgstr "Скрыть здоровье/энергию/жажду/голод/температуру/"
+
+#: triggers.lua
+msgid "Hide hud elements"
+msgstr "Скрыть элементы hud"
+
+#: triggers.lua
+msgid "Hits player for <value> damage, 1-20"
+msgstr "Наносит игроку <значение> урона, 1-20"
+
+#: triggers.lua
+msgid "Hurt player"
+msgstr "Повредить игрока"
+
+#: triggers.lua
+msgid "Invalid teleport vector, must be '(x,y,z)'"
+msgstr "Неверный вектор телепортации, должен быть '(x,y,z)'"
+
+#: triggers.lua
+msgid "Overwrite player inv with contents"
+msgstr "Переписать содержимое инвентаря игрока"
+
+#: triggers.lua
+msgid "Relaport"
+msgstr "Переотправить"
+
+#: triggers.lua
+msgid "Reset player"
+msgstr "Сбросить игрока"
+
+#: triggers.lua
+msgid "Reset weather"
+msgstr "Сбросить погоду"
+
+#: triggers.lua
+msgid "Restore all hidden hud elements"
+msgstr "Восстановить все скрытые элементы hud"
+
+#: triggers.lua
+msgid "Restores normal weather for player"
+msgstr "Восстанавливает нормальную погоду для игрока"
+
+#: triggers.lua
+msgid "Send player a relative xyz distance"
+msgstr "Отправить игрока на относительное xyz расстояние"
+
+#: triggers.lua
+msgid "Send player to an exact xyz position"
+msgstr "Отправить игрока в точную xyz-позицию"
+
+#: triggers.lua
+msgid "Set HP"
+msgstr "Установить HP"
+
+#: triggers.lua
+msgid "Set energy"
+msgstr "Установить энергию"
+
+#: triggers.lua
+msgid "Set hunger"
+msgstr "Установить голод"
+
+#: triggers.lua
+msgid "Set inventory"
+msgstr "Установить инвентарь"
+
+#: triggers.lua
+msgid "Set player energy to <value> percent"
+msgstr "Устанавливает энергию игрока на <значение> процентов"
+
+#: triggers.lua
+msgid "Set player hp to <value>, 0-20"
+msgstr "Устанавливает хп игрока на <значение>, 0-20"
+
+#: triggers.lua
+msgid "Set player hunger to <value> percent"
+msgstr "Установить голод игрока на <значение> процентов"
+
+#: triggers.lua
+msgid "Set player thirst to <value> percent"
+msgstr "Установить жажду игрока на <значение> процентов"
+
+#: triggers.lua
+msgid "Set thirst"
+msgstr "Установить жажду"
+
+#: triggers.lua
+msgid "Set weather"
+msgstr "Установить погоду"
+
+#: triggers.lua
+msgid "Show hud elements"
+msgstr "Показать элементы hud"
+
+#: triggers.lua
+msgid "Show hud splash"
+msgstr "Показать hud splash"
+
+#: triggers.lua
+msgid "Teleport"
+msgstr "Телепорт"
+
+#: triggers.lua
+msgid "This requires a unique label."
+msgstr "Для этого требуется уникальная метка."
+
+#: triggers.lua
+msgid "True"
+msgstr "True"
+
+#: triggers.lua zones.lua
+msgid "Unset"
+msgstr "Сброс"
+
+#: triggers.lua
+msgid "Use /set_weather help to list available weather."
+msgstr "Используйте справку /set_weather для получения списка доступных погодных условий."
+
+#: triggers.lua
+msgid "Value:"
+msgstr "Значение:"
+
+#: triggers.lua
+msgid "Will reset player stats to full"
+msgstr "Сбросит статистику игрока до полной"
+
+#: utility/general.lua
+msgid "No"
+msgstr "Нет"
+
+#: utility/general.lua
+msgid "Yes"
+msgstr "Да"
+
+#: utility/node.lua
+msgid "@1's @2"
+msgstr ""
+
+#: zones.lua
+msgid "( Absolute is either inside or out. )"
+msgstr "( Абсолютный - внутри или снаружи.)"
+
+#: zones.lua
+msgid "( North / Up / East )"
+msgstr "( Север / Верх / Восток )"
+
+#: zones.lua
+msgid "( Radial and cubic fade towards the edge. )"
+msgstr "( Радиальный и кубический затухают к краю. )"
+
+#: zones.lua
+msgid "( South / Down / West )"
+msgstr "( Юг / Вниз / Запад )"
+
+#: zones.lua
+msgid "Copy"
+msgstr "Копирование"
+
+#: zones.lua
+msgid "Error in zone def ranges"
+msgstr "Ошибка в диапазонах определения зон"
+
+#: zones.lua
+msgid "Exile zone trigger node"
+msgstr "Узел зоны запуска изгнания"
+
+#: zones.lua
+msgid "Here"
+msgstr "Тут"
+
+#: zones.lua
+msgid "Lower corner"
+msgstr "Нижний угол"
+
+#: zones.lua
+msgid "Range"
+msgstr "Диапазон"
+
+#: zones.lua
+msgid "Range type:"
+msgstr "Тип диапазона:"
+
+#: zones.lua
+msgid "Upper corner"
+msgstr "Верхний угол"
+
+#: zones.lua
+msgid "Values"
+msgstr "Значения"

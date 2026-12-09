@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-12 00:24+0200\n"
+"PO-Revision-Date: 2026-09-20 15:12+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: init.lua
+msgid "Allow player to use creative inventory"
+msgstr "Разрешить игроку использовать творческий инвентарь"
+
+#: inventory.lua
+msgid "All"
+msgstr "Все"
+
+#: inventory.lua
+msgid "Items"
+msgstr "Предметы"
+
+#: inventory.lua
+msgid "Next page"
+msgstr "Следующая страница"
+
+#: inventory.lua
+msgid "Nodes"
+msgstr "Ноды"
+
+#: inventory.lua
+msgid "Previous page"
+msgstr "Предыдущая страница"
+
+#: inventory.lua
+msgid "Reset"
+msgstr "Сброс"
+
+#: inventory.lua
+msgid "Search"
+msgstr "Поиск"
+
+#: inventory.lua
+msgid "Tools"
+msgstr "Инструменты"

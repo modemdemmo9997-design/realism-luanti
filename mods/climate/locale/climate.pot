@@ -1,0 +1,82 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-03 23:52+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. TR: spring in Exile, in
+#. "... the day [n] of the season of ..., in the year ..."
+#: history.lua
+msgid "of the season of Birth"
+msgstr ""
+
+#. TR: summer in Exile, in
+#. "... the day [n] of the season of ..., in the year ..."
+#: history.lua
+msgid "of the season of Thirst"
+msgstr ""
+
+#. TR: autumn in Exile, in
+#. "... the day [n] of the season of ..., in the year ..."
+#: history.lua
+msgid "of the season of Retreat"
+msgstr ""
+
+#. TR: winter in Exile, in
+#. "... the day [n] of the season of ..., in the year ..."
+#: history.lua
+msgid "of the season of Hunger"
+msgstr ""
+
+#. TR: early morning, second half of the night, followed by " of the day ..."
+#: history.lua
+msgid "It is the small hours"
+msgstr ""
+
+#. TR: the last 6 hours before midnight, followed by " of the day ..."
+#: history.lua
+msgid "It is the evening"
+msgstr ""
+
+#. TR: first 6 hours after noon, followed by " of the day ..."
+#: history.lua
+msgid "It is the afternoon"
+msgstr ""
+
+#. TR: the 6 hours before noon, followed by " of the day ..."
+#: history.lua
+msgid "It is the morning"
+msgstr ""
+
+#. TR: @1: time of day, @2: number, days into season, @3: season, @4: number
+#. ex: It is the evening of day 15 of the season of Birth, in the year of our exile 5.
+#: history.lua
+msgid "@1 of day @2 @3, in the year of our exile @4."
+msgstr ""
+
+#: temperature.lua
+msgid "Value:"
+msgstr ""
+
+#. TR: name of invisible temperature effect air (see creative inventory)
+#: temperature.lua
+msgid "Temperature Effect Air"
+msgstr ""
+
+#. TR: name of visible temperature effect air (see creative inventory / tutorial)
+#: temperature.lua
+msgid "Temperature Effect Air (Visible)"
+msgstr ""

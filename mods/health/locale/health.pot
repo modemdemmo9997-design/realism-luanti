@@ -1,0 +1,166 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 17:13+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: effects/drunk.lua
+msgid "Drunk"
+msgstr ""
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(extreme)"
+msgstr ""
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(mild)"
+msgstr ""
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(moderate)"
+msgstr ""
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(severe)"
+msgstr ""
+
+#: effects/dust_fever.lua
+msgid "Dust Fever"
+msgstr ""
+
+#: effects/food_poisoning.lua
+msgid "Food poisoning"
+msgstr ""
+
+#: effects/fungal_infection.lua
+msgid "Fungal Infection"
+msgstr ""
+
+#: effects/hangover.lua
+msgid "Hangover"
+msgstr ""
+
+#: effects/hepatotoxicity.lua
+msgid "Hepatotoxicity"
+msgstr ""
+
+#: effects/metastim.lua
+msgid "Meta-stim"
+msgstr ""
+
+#: effects/neurotoxicity.lua
+msgid "Neurotoxicity"
+msgstr ""
+
+#: effects/parasites.lua
+msgid "Intestinal Parasites"
+msgstr ""
+
+#: effects/photosensitivity.lua
+msgid "Photosensitivity"
+msgstr ""
+
+#: effects/tiku_high.lua
+msgid "Tiku High"
+msgstr ""
+
+#: food.lua
+msgid "This is inedible."
+msgstr ""
+
+#: food.lua
+msgid "Eat"
+msgstr ""
+
+#: health_states.lua
+msgid "Hypothermia"
+msgstr ""
+
+#: health_states.lua
+msgid "Hyperthermia"
+msgstr ""
+
+#: health_states.lua
+msgid "Exhausted"
+msgstr ""
+
+#: health_states.lua
+msgid "Weary"
+msgstr ""
+
+#: health_states.lua
+msgid "Tired"
+msgstr ""
+
+#: health_states.lua
+msgid "Well-rested"
+msgstr ""
+
+#: health_states.lua
+msgid "Emaciated"
+msgstr ""
+
+#: health_states.lua
+msgid "Starving"
+msgstr ""
+
+#: health_states.lua
+msgid "Thin"
+msgstr ""
+
+#: health_states.lua
+msgid "Well-fed"
+msgstr ""
+
+#: health_states.lua
+msgid "Dying of thirst"
+msgstr ""
+
+#: health_states.lua
+msgid "Parched"
+msgstr ""
+
+#: health_states.lua
+msgid "Very thirsty"
+msgstr ""
+
+#: health_states.lua
+msgid "Thirsty"
+msgstr ""
+
+#: health_states.lua
+msgid "Resting"
+msgstr ""
+
+#: health_states.lua
+msgid "(Shivering)"
+msgstr ""
+
+#: health_states.lua
+msgid "poorly"
+msgstr ""
+
+#: health_states.lua
+msgid "(Sweating)"
+msgstr ""
+
+#: health_states.lua
+msgid "comfortably"
+msgstr ""

@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-12 00:24+0200\n"
+"PO-Revision-Date: 2026-09-20 14:36+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: init.lua
+msgid "@1 died at @2, and bones were placed."
+msgstr "@1 murió en @2, y sus huesos fueron depositados."
+
+#: init.lua
+msgid "@1 died at @2, and dropped their inventory."
+msgstr "@1 murió en @2, y su inventario se desprendió."
+
+#: init.lua
+msgid "@1 died at @2."
+msgstr "@1 murió en @2."
+
+#: init.lua
+msgid "@1 of @2's bones"
+msgstr "Huesos de @1 de @2"
+
+#: init.lua
+msgid "@1's bones"
+msgstr "Huesos de @1"
+
+#: init.lua
+msgid "@1's fresh bones"
+msgstr "Huesos recientes de @1"
+
+#: init.lua
+msgid "@1's old bones"
+msgstr "Huesos antiguos de @1"
+
+#: init.lua
+msgid "Bones"
+msgstr "Huesos"

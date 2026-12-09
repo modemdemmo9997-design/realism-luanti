@@ -1,0 +1,138 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 16:52+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: api.lua
+msgid "Select your gender"
+msgstr ""
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Male"
+msgstr ""
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Female"
+msgstr ""
+
+#: clothing/cloth_composing.lua
+msgid "Naked"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Head"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Upper"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Lower"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Footwear"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Cape"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Keeps you warm in bed"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Unisex"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Wear clothing"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Purple Stripe Summer T-shirt"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Fresh Summer Denim Shorts"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Common Black Shoes"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Pink Bow"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Classic Green Sweater"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Fine Blue Pants"
+msgstr ""
+
+#: clothing/equip.lua
+msgid "Clothing"
+msgstr ""
+
+#: clothing/equip.lua
+msgid "Min Temperature Tolerance: @1"
+msgstr ""
+
+#: clothing/equip.lua
+msgid "Max Temperature Tolerance: @1"
+msgstr ""
+
+#: clothing/equip.lua
+msgid "You can't equip a blanket outside of a bed."
+msgstr ""
+
+#: clothing/equip.lua
+msgid "You already wear that!"
+msgstr ""
+
+#: clothing/equip.lua
+msgid "@1 equipped!"
+msgstr ""
+
+#: hand.lua
+msgid "Your hand"
+msgstr ""
+
+#: hand.lua
+msgid "Dig / Punch / Stun small animals / Grab animals"
+msgstr ""
+
+#: hand.lua
+msgid "Split certain blocks"
+msgstr ""
+
+#: hand.lua
+msgid "Select a place for crafting / Drink"
+msgstr ""
+
+#: hand.lua
+msgid "You were given a hand!"
+msgstr ""
+
+#: hand.lua
+msgid "Check your inventory!"
+msgstr ""

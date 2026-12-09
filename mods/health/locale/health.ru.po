@@ -1,0 +1,185 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 17:13+0200\n"
+"PO-Revision-Date: 2026-10-07 13:40+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: effects/drunk.lua
+msgid "Drunk"
+msgstr "Пьянство"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(extreme)"
+msgstr "(экстремальный)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(mild)"
+msgstr "(слабый)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(moderate)"
+msgstr "(умеренный)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(severe)"
+msgstr "(тяжелый)"
+
+#: effects/dust_fever.lua
+msgid "Dust Fever"
+msgstr "Пылевая лихорадка"
+
+#: effects/food_poisoning.lua
+msgid "Food poisoning"
+msgstr "Пищевое отравление"
+
+#: effects/fungal_infection.lua
+msgid "Fungal Infection"
+msgstr "Грибковая инфекция"
+
+#: effects/hangover.lua
+msgid "Hangover"
+msgstr "Похмелье"
+
+#: effects/hepatotoxicity.lua
+msgid "Hepatotoxicity"
+msgstr "Гепатотоксичность"
+
+#: effects/metastim.lua
+msgid "Meta-stim"
+msgstr "Мета-стим"
+
+#: effects/neurotoxicity.lua
+msgid "Neurotoxicity"
+msgstr "Нейротоксичность"
+
+#: effects/parasites.lua
+msgid "Intestinal Parasites"
+msgstr "Кишечные паразиты"
+
+#: effects/photosensitivity.lua
+msgid "Photosensitivity"
+msgstr "Фоточувствительность"
+
+#: effects/tiku_high.lua
+msgid "Tiku High"
+msgstr "Тику Хай"
+
+#: food.lua
+msgid "This is inedible."
+msgstr "Это несъедобно."
+
+#: food.lua
+msgid "Eat"
+msgstr "Есть"
+
+#: health_states.lua
+msgid "Hypothermia"
+msgstr ""
+
+#: health_states.lua
+msgid "Hyperthermia"
+msgstr ""
+
+#: health_states.lua
+msgid "Exhausted"
+msgstr "Истощение"
+
+#: health_states.lua
+msgid "Weary"
+msgstr "Изможденный"
+
+#: health_states.lua
+msgid "Tired"
+msgstr "Усталый"
+
+#: health_states.lua
+msgid "Well-rested"
+msgstr "Хорошо отдохнувший"
+
+#: health_states.lua
+msgid "Emaciated"
+msgstr ""
+
+#: health_states.lua
+msgid "Starving"
+msgstr "Голодающий"
+
+#: health_states.lua
+msgid "Thin"
+msgstr "Худой"
+
+#: health_states.lua
+msgid "Well-fed"
+msgstr "Упитанный"
+
+#: health_states.lua
+msgid "Dying of thirst"
+msgstr "Умирающий от жажды"
+
+#: health_states.lua
+msgid "Parched"
+msgstr ""
+
+#: health_states.lua
+msgid "Very thirsty"
+msgstr "Очень хочется пить"
+
+#: health_states.lua
+msgid "Thirsty"
+msgstr "Жажда"
+
+#: health_states.lua
+msgid "Resting"
+msgstr "Отдыхающий"
+
+#: health_states.lua
+msgid "(Shivering)"
+msgstr "(дрожь)"
+
+#: health_states.lua
+msgid "poorly"
+msgstr "плохо"
+
+#: health_states.lua
+msgid "(Sweating)"
+msgstr "(Потливость)"
+
+#: health_states.lua
+msgid "comfortably"
+msgstr "комфортно"
+
+#~ msgid "Caveman in ice"
+#~ msgstr "Пещерный человек во льду"
+
+#~ msgid "Frozen"
+#~ msgstr "Замороженный"
+
+#~ msgid "Frostbitten"
+#~ msgstr "Обмороженный"
+
+#~ msgid "Chilled"
+#~ msgstr "Охлажденный"
+
+#~ msgid "Too warm"
+#~ msgstr "Слишком тепло"
+
+#~ msgid "Heat stroke"
+#~ msgstr "Тепловой удар"
+
+#~ msgid "Cooked"
+#~ msgstr "Приготовлено"
+
+#~ msgid "Bones and ash"
+#~ msgstr "Кости и пепел"

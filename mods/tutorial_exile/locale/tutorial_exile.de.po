@@ -1,0 +1,253 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-19 19:28+0200\n"
+"PO-Revision-Date: 2026-09-24 22:02+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: data_stages.lua
+msgid "Crafting"
+msgstr "Fertigen"
+
+#: data_stages.lua
+msgid "Shelter"
+msgstr "Unterschlupf"
+
+#: data_stages.lua
+msgid "The Spirit of Exile"
+msgstr "Der Geist von Exile"
+
+#: data_stages.lua
+msgid "Welcome to the tutorial"
+msgstr "Willkommen im Tutorial"
+
+#: init.lua
+msgid ""
+"Exile is an original game with unique mechanics\n"
+"that may be unfamiliar to players of other voxel\n"
+"games. It may be difficult to learn."
+msgstr ""
+"Exile ist ein Originalspiel mit einzigartiger Mechanik,\n"
+"die Spielern anderer Voxelspiele ungewohnt erscheinen kann."
+
+#: init.lua
+msgid "Starting tutorial"
+msgstr "Starte das Tutorial"
+
+#: init.lua
+msgid "Stopping tutorial"
+msgstr "Stoppe das Tutorial"
+
+#: init.lua
+msgid "Welcome to Exile!"
+msgstr "Willkommen bei Exile!"
+
+#: init.lua
+msgid ""
+"Would you like to enter a tutorial mode\n"
+"to learn how to play the game?"
+msgstr ""
+"Würden Sie den Tutorial-Modus betreten wollen,\n"
+"um zu lernen wie man das Spiel spielt?"
+
+#: nodes.lua
+msgid ""
+"A flat surface to work on allows more crafts.\n"
+"Craft an adze to remove the log that's in the way."
+msgstr ""
+"Eine flache Arbeitsfläche bietet mehr Fertigungsmöglichkeiten.\n"
+"Fertigen Sie eine Dechsel, um den Baumstamm zu entfernen, der im Weg ist."
+
+#: nodes.lua
+msgid "A hand carved in stone"
+msgstr "Eine in Stein gemeißelte Hand"
+
+#: nodes.lua
+msgid ""
+"A shelter needs something solid over your head.\n"
+"Once completed, this roof will shield against hot or cold weather."
+msgstr ""
+"Ein Unterschlupf erfordert etwas stabiles über Ihrem Kopf.\n"
+"Sobald es fertig ist wird dieses Dach vor heißem und kaltem Wetter schützen."
+
+#: nodes.lua
+msgid "An informational node"
+msgstr "Ein informativer Block"
+
+#: nodes.lua
+msgid "Be prepared to experiment, explore, and try, try again!"
+msgstr "Seien Sie bereit zu experimentieren, zu erkunden, und es immer weiter zu versuchen!"
+
+#: nodes.lua
+msgid ""
+"Build a bed in a sheltered place to restore energy.\n"
+"Better beds restore it faster.\n"
+"\n"
+msgstr ""
+"Errichten Sie ein Bett an einem geschützen Ort, um Energie wiederaufzuladen.\n"
+"Mit besseren Betten geht es schneller.\n"
+"\n"
+
+#: nodes.lua
+msgid "Can you jump the gap?"
+msgstr "Können Sie über die Lücke springen?"
+
+#: nodes.lua
+msgid "Demonstration fire"
+msgstr "Demonstrationsfeuer"
+
+#: nodes.lua
+msgid "Dig this plant and right click with an empty hand to open the crafting menu. Craft sticks from the plants."
+msgstr "Graben Sie die Pflanze aus und öffnen Sie das Fertigungsmenü mit einem Rechtsklick mit leerer Hand. Fertigen Sie Stöcke aus den Pflanzen."
+
+#: nodes.lua
+msgid "Do you want to try again?"
+msgstr "Möchten Sie es erneut versuchen?"
+
+#: nodes.lua
+msgid ""
+"Double-tap sneak to crouch and get through small spaces.\n"
+"\n"
+"If server lag makes this hard, you can use the /crouch command, or install exile_csm, the client-side mod to handle controls locally."
+msgstr ""
+"Drücken Sie Schleichen doppelt, um sich zu ducken und durch enge Bereiche zu kommen.\n"
+"\n"
+"Falls die Übertragsungsdauer zum Server dies erschwert, können Sie das Kommando /crouch verwenden oder exile_csm, einen Client-seitigen Mod, um die Bedienelemente lokal zu verarbeiten."
+
+#: nodes.lua
+msgid "Drop a torch to see what's below."
+msgstr "Werfe eine Fackel herunter, um zu sehen, was unten ist."
+
+#: nodes.lua
+msgid "Exile is a challenging game. Failure is normal, and a part of the fun!"
+msgstr "Exile ist ein herausforderndes Spiel. Fehlschläge sind normal und Teil des Spaßes!"
+
+#: nodes.lua
+msgid "Exit"
+msgstr "Ausgang"
+
+#: nodes.lua
+msgid "Exit the tutorial?"
+msgstr "Das Tutorial verlassen?"
+
+#: nodes.lua
+msgid ""
+"Fires create hot air, which will drift away unless contained.\n"
+"It is normally invisible, but is shown here."
+msgstr ""
+"Feuer erzeugen heiße Luft, die abzieht, sofern sie nichts zurückhält.\n"
+"Sie ist normalerweise unsichtbar, wird hier aber veranschaulicht."
+
+#: nodes.lua
+msgid "Glowing Transporter Pad"
+msgstr "Leuchtende Transporter-Plattform"
+
+#: nodes.lua
+msgid "Good Luck! The tutorial is over now. You are on your own."
+msgstr "Viel Glück! Das Tutorial ist jetzt beendet. Sie sind auf sich gestellt."
+
+#: nodes.lua
+msgid "Keep fires away from water, muddy ground, and anything that can catch on fire."
+msgstr "Halte Feuer fern von Wasser, matschigem Boden und allem, das Feuer fangen kann."
+
+#: nodes.lua
+msgid "Lighted Path"
+msgstr "Beleuchteter Weg"
+
+#: nodes.lua
+msgid "Look in the tools tab and craft a digging stick, which can break the clay blocking the door."
+msgstr "Sehen Sie sich unter dem Werkzeug-Tab um und fertigen Sie einen Grabstock, mit dem Sie den Lehm aufbrechen können, der die Tür blockiert."
+
+#: nodes.lua
+msgid "Loss of energy affects move and jump rate."
+msgstr "Energieverlust beeinträchtigt Bewegungstempo und Sprungkraft."
+
+#: nodes.lua
+msgid ""
+"More crafts come with tools and stations.\n"
+"Craft an iron pick to cut the stone covering the exit."
+msgstr ""
+"Mehr Fertigungsmöglichkeiten gibt es mit Werkzeugen und Werkbänken.\n"
+"Fertigen Sie eine Eisenhacke, um den Stein zu brechen, der den Ausgang verdeckt."
+
+#: nodes.lua
+msgid "New players will typically die several times before learning how to survive. Try to enjoy your character's adventure, even if it ends in disaster."
+msgstr "Neue Spieler werden typischerweise mehrmals sterben, bevor Sie lernen zu überleben. Versuchen Sie die Abenteuer Ihrer Spielfigur zu genießen, auch wenn sie in einer Katastrophe enden."
+
+#: nodes.lua
+msgid "Press the dig button to pick up or strike things."
+msgstr "Drücken Sie die Grabe-Taste, um Dinge aufzuheben oder zu schlagen."
+
+#: nodes.lua
+msgid "Press the place button to put things down."
+msgstr "Drücken Sie die Platzieren-Taste, um Dinge abzulegen."
+
+#: nodes.lua
+msgid ""
+"Press the use button to activate items and nodes.\n"
+" \n"
+" This is E by default on PC, AUX1 or sprint on mobile."
+msgstr ""
+"Drücken Sie die Nutze-Taste, um Gegenstände oder Blöcke zu aktivieren oder zu nutzen.\n"
+" \n"
+"Das ist normalerweise E auf einem PC, AUX1 oder Rennen auf mobilen Geräten."
+
+#: nodes.lua
+msgid ""
+"Press the zoom key to see the name of what you're looking at. \n"
+" This is Z by default on PC, and the binoculars or magnifying lens on mobile."
+msgstr ""
+"Drücke die Zoom-Taste, um den Namen von dem zu sehen auf das Sie blicken.\n"
+" Das ist normalerweise Z auf dem PC und das Fernglas oder die Lupe auf mobilen Geräten."
+
+#: nodes.lua
+msgid "Sand"
+msgstr "Sand"
+
+#: nodes.lua
+msgid "Some crafts need to be done by cooking with fire or soaking things under a liquid, but they're not covered here."
+msgstr "Einige Herstellungsverfahren erfordern Kochen mit Feuer oder Einweichen unter einer Flüssigkeit, aber diese werden hier nicht behandelt."
+
+#: nodes.lua
+msgid "This is a very poor bed and shelter."
+msgstr "Dies ist ein sehr schlechtes Bett mit wenig Schutz."
+
+#: nodes.lua
+msgid "Tutorial force field"
+msgstr "Tutorial - Krafteld"
+
+#: nodes.lua
+msgid "Tutorial iron wall"
+msgstr "Tutorial - Eiserne Wand"
+
+#: nodes.lua
+msgid "Tutorial wall"
+msgstr "Tutorial-Wand"
+
+#: nodes.lua
+msgid "Wet Silt"
+msgstr "Schluff, feucht"
+
+#: nodes.lua
+msgid "What if you tried a different method?"
+msgstr "Wie wäre es, wenn Sie eine andere Methode versuchen?"
+
+#: nodes.lua
+msgid "You might not succeed at what you were planning, but you might find another way!"
+msgstr "Mit dem was Sie geplant hatten mögen Sie scheitern, aber Sie könnten einen anderen Weg finden!"
+
+#: nodes.lua
+msgid "You'll need a ladder here. Put down your adze to make sticks from a log, then combine with the fiber from the pot. The ladder is made in the weaving tab of hand crafting."
+msgstr "Sie brauchen hier eine Leiter. Legen Sie Ihre Dechsel hin, um Stöcke aus einem Stamm zu machen und dann mit den Fasern aus dem Vorratsgefäß zu verbinden. Die Leiter macht man unter dem Weben-Tab bei Handfertigung."
+
+#: overrides.lua
+msgid "Disabled in the tutorial"
+msgstr "Im Tutorial deaktiviert"

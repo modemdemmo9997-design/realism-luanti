@@ -1,0 +1,4226 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-18 18:12+0200\n"
+"PO-Revision-Date: 2026-10-09 20:51+0200\n"
+"Last-Translator: Medrano83 <robertxgray@gmail.com>\n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.9\n"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Conventional"
+msgstr "Convencional"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Conventional"
+msgstr "Convencional"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unconventional"
+msgstr "Poco convencional"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Unconventional"
+msgstr "Poco convencional"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Practical"
+msgstr "Práctico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Practical"
+msgstr "Práctica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Imaginative"
+msgstr "Imaginativo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Imaginative"
+msgstr "Imaginativa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unadventurous"
+msgstr "Poco aventurero"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Unadventurous"
+msgstr "Poco aventurera"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Adventurous"
+msgstr "Aventurero"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Adventurous"
+msgstr "Aventurera"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Traditional"
+msgstr "Tradicional"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Traditional"
+msgstr "Tradicional"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Rebellious"
+msgstr "Rebelde"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Rebellious"
+msgstr "Rebelde"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Organized"
+msgstr "Organizado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Organized"
+msgstr "Organizada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Disorganized"
+msgstr "Desorganizado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Disorganized"
+msgstr "Desorganizada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Goal-driven"
+msgstr "Orientado a objetivos"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Goal-driven"
+msgstr "Orientada a objetivos"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Impulsive"
+msgstr "Impulsivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Impulsive"
+msgstr "Impulsiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Dutiful"
+msgstr "Obediente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Dutiful"
+msgstr "Obediente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Careless"
+msgstr "Descuidado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Careless"
+msgstr "Descuidada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Precise"
+msgstr "Preciso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Precise"
+msgstr "Precisa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Slapdash"
+msgstr "Despreocupado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Slapdash"
+msgstr "Despreocupada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Shy"
+msgstr "Tímido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Shy"
+msgstr "Tímida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Gregarious"
+msgstr "Gregario"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Gregarious"
+msgstr "Gregaria"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Quiet"
+msgstr "Callado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Quiet"
+msgstr "Callada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Outgoing"
+msgstr "Extrovertido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Outgoing"
+msgstr "Extrovertida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Withdrawn"
+msgstr "Retraído"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Withdrawn"
+msgstr "Retraída"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Sociable"
+msgstr "Sociable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Sociable"
+msgstr "Sociable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Reserved"
+msgstr "Reservado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Reserved"
+msgstr "Reservada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Expressive"
+msgstr "Expresivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Expressive"
+msgstr "Expresiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Pleasant"
+msgstr "Agradable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Pleasant"
+msgstr "Agradable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Argumentative"
+msgstr "Contencioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Argumentative"
+msgstr "Contenciosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Good-natured"
+msgstr "Bondadoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Good-natured"
+msgstr "Bondadosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Critical"
+msgstr "Crítico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Critical"
+msgstr "Crítica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Soft-hearted"
+msgstr "Compasivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Soft-hearted"
+msgstr "Compasiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Suspicious"
+msgstr "Suspicaz"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Suspicious"
+msgstr "Suspicaz"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Gullible"
+msgstr "Crédulo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Gullible"
+msgstr "Crédula"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Cynical"
+msgstr "Cínico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Cynical"
+msgstr "Cínica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Calm"
+msgstr "Calmado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Calm"
+msgstr "Calmada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Neurotic"
+msgstr "Neurótico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Neurotic"
+msgstr "Neurótica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Steady"
+msgstr "Firme"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Steady"
+msgstr "Firme"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unstable"
+msgstr "Inestable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Unstable"
+msgstr "Inestable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Self-satisfied"
+msgstr "Engreído"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Self-satisfied"
+msgstr "Engreída"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Moody"
+msgstr "Malhumorado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Moody"
+msgstr "Malhumorada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Complacent"
+msgstr "Complaciente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Complacent"
+msgstr "Complaciente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Paranoid"
+msgstr "Paranoico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "Paranoid"
+msgstr "Paranoica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "courageous"
+msgstr "valeroso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "courageous"
+msgstr "valerosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "temperate"
+msgstr "comedido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "temperate"
+msgstr "comedida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "charitable"
+msgstr "caritativo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "charitable"
+msgstr "caritativa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "extravagant"
+msgstr "extravagante"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "extravagant"
+msgstr "extravagante"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "magnanimous"
+msgstr "magnánimo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "magnanimous"
+msgstr "magnánima"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "patient"
+msgstr "paciente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "patient"
+msgstr "paciente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "honest"
+msgstr "honesto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "honest"
+msgstr "honesta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "witty"
+msgstr "ingenioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "witty"
+msgstr "ingeniosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "friendly"
+msgstr "amistoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "friendly"
+msgstr "amistosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "modest"
+msgstr "modesto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "modest"
+msgstr "modesta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "just"
+msgstr "justo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "just"
+msgstr "justa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "ambitious"
+msgstr "ambicioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "ambitious"
+msgstr "ambiciosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "assertive"
+msgstr "asertivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "assertive"
+msgstr "asertiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "benevolent"
+msgstr "benevolente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "benevolent"
+msgstr "benevolente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "brave"
+msgstr "valiente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "brave"
+msgstr "valiente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "caring"
+msgstr "generoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "caring"
+msgstr "generosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "chaste"
+msgstr "casto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "chaste"
+msgstr "casta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "cautious"
+msgstr "precavido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "cautious"
+msgstr "precavida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "fastidious"
+msgstr "fastidioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "fastidious"
+msgstr "fastidiosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "committed"
+msgstr "comprometido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "committed"
+msgstr "comprometida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "compassionate"
+msgstr "compasivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "compassionate"
+msgstr "compasiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "confident"
+msgstr "seguro"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "confident"
+msgstr "segura"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "considerate"
+msgstr "considerado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "considerate"
+msgstr "considerada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "contented"
+msgstr "satisfecho"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "contented"
+msgstr "satisfecha"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "cooperative"
+msgstr "cooperativo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "cooperative"
+msgstr "cooperativa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "courteous"
+msgstr "cortés"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "courteous"
+msgstr "cortés"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "creative"
+msgstr "creativo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "creative"
+msgstr "creativa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "curious"
+msgstr "curioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "curious"
+msgstr "curiosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "defiant"
+msgstr "desafiante"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "defiant"
+msgstr "desafiante"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "dependable"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "dependable"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "determined"
+msgstr "decidido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "determined"
+msgstr "decidida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "devoted"
+msgstr "devoto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "devoted"
+msgstr "devota"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "diligent"
+msgstr "diligente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "diligent"
+msgstr "diligente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "discerning"
+msgstr "exigente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "discerning"
+msgstr "exigente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "discrete"
+msgstr "discreto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "discrete"
+msgstr "discreta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "disciplined"
+msgstr "disciplinado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "disciplined"
+msgstr "disciplinada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "eloquent"
+msgstr "elocuente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "eloquent"
+msgstr "elocuente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "empathic"
+msgstr "empático"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "empathic"
+msgstr "empática"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "enthusiastic"
+msgstr "entusiasta"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "enthusiastic"
+msgstr "entusiasta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "faithful"
+msgstr "fiel"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "faithful"
+msgstr "fiel"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "flexible"
+msgstr "flexible"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "flexible"
+msgstr "flexible"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "focused"
+msgstr "enfocado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "focused"
+msgstr "enfocada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "tolerant"
+msgstr "tolerante"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "tolerant"
+msgstr "tolerante"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "forgiving"
+msgstr "indulgente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "forgiving"
+msgstr "indulgente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "strong"
+msgstr "fuerte"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "strong"
+msgstr "fuerte"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "frugal"
+msgstr "frugal"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "frugal"
+msgstr "frugal"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "gentle"
+msgstr "gentil"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "gentle"
+msgstr "gentil"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "graceful"
+msgstr "elegante"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "graceful"
+msgstr "elegante"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "grateful"
+msgstr "agradecido"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "grateful"
+msgstr "agradecida"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "helpful"
+msgstr "útil"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "helpful"
+msgstr "útil"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "honorable"
+msgstr "honorable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "honorable"
+msgstr "honorable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "hopeful"
+msgstr "optimista"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "hopeful"
+msgstr "optimista"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "humble"
+msgstr "humilde"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "humble"
+msgstr "humilde"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "comical"
+msgstr "cómico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "comical"
+msgstr "cómica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "idealistic"
+msgstr "idealista"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "idealistic"
+msgstr "idealista"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "virtuous"
+msgstr "virtuoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "virtuous"
+msgstr "virtuosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "impartial"
+msgstr "imparcial"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "impartial"
+msgstr "imparcial"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "industrious"
+msgstr "industrioso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "industrious"
+msgstr "industriosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "innocent"
+msgstr "inocente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "innocent"
+msgstr "inocente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "joyful"
+msgstr "alegre"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "joyful"
+msgstr "alegre"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "kind"
+msgstr "amable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "kind"
+msgstr "amable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "knowledgeable"
+msgstr "erudito"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "knowledgeable"
+msgstr "erudita"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "loving"
+msgstr "afectuoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "loving"
+msgstr "afectuosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "loyal"
+msgstr "leal"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "loyal"
+msgstr "leal"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "noble"
+msgstr "noble"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "noble"
+msgstr "noble"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "dignified"
+msgstr "digno"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "dignified"
+msgstr "digna"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "merciful"
+msgstr "compasivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "merciful"
+msgstr "compasiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "moderate"
+msgstr "moderado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "moderate"
+msgstr "moderada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "peaceful"
+msgstr "pacífico"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "peaceful"
+msgstr "pacífica"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "persistent"
+msgstr "persistente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "persistent"
+msgstr "persistente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "prudent"
+msgstr "prudente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "prudent"
+msgstr "prudente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "purposeful"
+msgstr "determinado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "purposeful"
+msgstr "determinada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "reliable"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "reliable"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "resolute"
+msgstr "resuelto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "resolute"
+msgstr "resuelta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "resourceful"
+msgstr "capaz"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "resourceful"
+msgstr "capaz"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "respectful"
+msgstr "respetuoso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "respectful"
+msgstr "respetuosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "responsible"
+msgstr "responsable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "responsible"
+msgstr "responsable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "reverent"
+msgstr "reverente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "reverent"
+msgstr "reverente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "righteous"
+msgstr "correcto"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "righteous"
+msgstr "correcta"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "selfless"
+msgstr "altruista"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "selfless"
+msgstr "altruista"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "sensitive"
+msgstr "susceptible"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "sensitive"
+msgstr "susceptible"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "contemplative"
+msgstr "contemplativo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "contemplative"
+msgstr "contemplativa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "sincere"
+msgstr "sincero"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "sincere"
+msgstr "sincera"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "sober"
+msgstr "sobrio"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "sober"
+msgstr "sobria"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "spontaneous"
+msgstr "espontáneo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "spontaneous"
+msgstr "espontánea"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "steadfast"
+msgstr "inquebrantable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "steadfast"
+msgstr "inquebrantable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "tactful"
+msgstr "cauteloso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "tactful"
+msgstr "cautelosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "thrifty"
+msgstr "frugal"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "thrifty"
+msgstr "frugal"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "tough"
+msgstr "resistente"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "tough"
+msgstr "resistente"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "tranquil"
+msgstr "tranquilo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "tranquil"
+msgstr "tranquila"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "trusting"
+msgstr "confiado"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "trusting"
+msgstr "confiada"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "trustworthy"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "trustworthy"
+msgstr "fiable"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "understanding"
+msgstr "comprensivo"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "understanding"
+msgstr "comprensiva"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "vigorous"
+msgstr "vigoroso"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "vigorous"
+msgstr "vigorosa"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "wise"
+msgstr "sabio"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "wise"
+msgstr "sabia"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "zealous"
+msgstr "entusiasta"
+
+#: bio_gen.lua
+msgctxt "female"
+msgid "zealous"
+msgstr "entusiasta"
+
+#: bio_gen.lua
+msgid "a good"
+msgstr "una buena"
+
+#: bio_gen.lua
+msgid "a happy"
+msgstr "una feliz"
+
+#: bio_gen.lua
+msgid "a pleasant"
+msgstr "una placentera"
+
+#: bio_gen.lua
+msgid "an enjoyable"
+msgstr "una agradable"
+
+#: bio_gen.lua
+msgid "a boring"
+msgstr "una aburrida"
+
+#: bio_gen.lua
+msgid "an uneventful"
+msgstr "una tranquila"
+
+#: bio_gen.lua
+msgid "a mediocre"
+msgstr "una mediocre"
+
+#: bio_gen.lua
+msgid "a dull"
+msgstr "una sosa"
+
+#: bio_gen.lua
+msgid "a humdrum"
+msgstr "una monótona"
+
+#: bio_gen.lua
+msgid "a comfortable"
+msgstr "una confortable"
+
+#: bio_gen.lua
+msgid "a satisfied"
+msgstr "una satisfecha"
+
+#: bio_gen.lua
+msgid "a soft"
+msgstr "una suave"
+
+#: bio_gen.lua
+msgid "an easy"
+msgstr "una fácil"
+
+#: bio_gen.lua
+msgid "a normal"
+msgstr "una normal"
+
+#: bio_gen.lua
+msgid "an average"
+msgstr "una corriente"
+
+#: bio_gen.lua
+msgid "an unremarkable"
+msgstr "una ordinaria"
+
+#: bio_gen.lua
+msgid "a restricted"
+msgstr "una restringida"
+
+#: bio_gen.lua
+msgid "a narrow-horizoned"
+msgstr "una intolerante"
+
+#: bio_gen.lua
+msgid "a homely"
+msgstr "una hogareña"
+
+#: bio_gen.lua
+msgid "a constricted"
+msgstr "una oprimida"
+
+#: bio_gen.lua
+msgid "a frustrated"
+msgstr "una frustrada"
+
+#: bio_gen.lua
+msgid "an empty"
+msgstr "una vacía"
+
+#: bio_gen.lua
+msgid "an unfulfilling"
+msgstr "una insatisfactoria"
+
+#: bio_gen.lua
+msgid "a sorrowful"
+msgstr "una triste"
+
+#: bio_gen.lua
+msgid "a mournful"
+msgstr "una epenada"
+
+#: bio_gen.lua
+msgid "a long-suffering"
+msgstr "una sufrida"
+
+#: bio_gen.lua
+msgid "an overburdened"
+msgstr "una sobrecargada"
+
+#: bio_gen.lua
+msgid "a hardworking"
+msgstr "una laboriosa"
+
+#: bio_gen.lua
+msgid "a slave-like"
+msgstr "una esclavizada"
+
+#: bio_gen.lua
+msgid "a family centred"
+msgstr "una familiar"
+
+#: bio_gen.lua
+msgid "a communal"
+msgstr "una comunal"
+
+#: bio_gen.lua
+msgid "a self-centred"
+msgstr "una egoísta"
+
+#: bio_gen.lua
+msgid "a selfless"
+msgstr "una abnegada"
+
+#: bio_gen.lua
+msgid "a solitary"
+msgstr "una solitaria"
+
+#: bio_gen.lua
+msgid "a low-born"
+msgstr "una humilde"
+
+#: bio_gen.lua
+msgid "an aristocratic"
+msgstr "una aristocrática"
+
+#: bio_gen.lua
+msgid "a well respected"
+msgstr "una bien respetada"
+
+#: bio_gen.lua
+msgid "an upstanding"
+msgstr "una noble"
+
+#: bio_gen.lua
+msgid "a patriotic"
+msgstr "una patriótica"
+
+#: bio_gen.lua
+msgid "an honorable"
+msgstr "una honorable"
+
+#: bio_gen.lua
+msgid "a dissipated"
+msgstr "una disoluta"
+
+#: bio_gen.lua
+msgid "a dissolute"
+msgstr "una depravada"
+
+#: bio_gen.lua
+msgid "a slothful"
+msgstr "una vaga"
+
+#: bio_gen.lua
+msgid "an indulgent"
+msgstr "una indulgente"
+
+#: bio_gen.lua
+msgid "a misspent"
+msgstr "una malgastada"
+
+#: bio_gen.lua
+msgid "an eccentric"
+msgstr "una excéntrica"
+
+#: bio_gen.lua
+msgid "an oddball"
+msgstr "una rara"
+
+#: bio_gen.lua
+msgid "a strange"
+msgstr "una extraña"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a bad bargain"
+msgstr "hasta que un día él hizo un mal negocio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a bad bargain"
+msgstr "hasta que un día ella hizo un mal negocio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a deal with the wrong people"
+msgstr "hasta que un día él hizo un trato con la gente equivocada"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a deal with the wrong people"
+msgstr "hasta que un día ella hizo un trato con la gente equivocada"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he sold out and got swindled"
+msgstr "hasta que un día él fue víctima de una estafa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she sold out and got swindled"
+msgstr "hasta que un día ella fue víctima de una estafa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was made an offer too good to be true"
+msgstr "hasta que un día él recibió una oferta demasiado buena para ser verdad"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was made an offer too good to be true"
+msgstr "hasta que un día ella recibió una oferta demasiado buena para ser verdad"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw a fantastic opportunity"
+msgstr "hasta que un día él vió una oportunidad fantástica"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw a fantastic opportunity"
+msgstr "hasta que un día ella vió una oportunidad fantástica"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a gamble"
+msgstr "hasta que un día él hizo una apuesta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a gamble"
+msgstr "hasta que un día ella hizo una apuesta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a new way to make a living"
+msgstr "hasta que un día él encontró una nueva forma de ganarse la vida"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a new way to make a living"
+msgstr "hasta que un día ella encontró una nueva forma de ganarse la vida"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lost all hope"
+msgstr "hasta que un día él perdió toda la esperanza"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lost all hope"
+msgstr "hasta que un día ella perdió toda la esperanza"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell into despair"
+msgstr "hasta que un día él cayó en la desesperación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell into despair"
+msgstr "hasta que un día ella cayó en la desesperación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a great passion"
+msgstr "hasta que un día él descubrió una gran pasión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a great passion"
+msgstr "hasta que un día ella descubrió una gran pasión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a source of great joy"
+msgstr "hasta que un día él encontró un motivo de gran alegría"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a source of great joy"
+msgstr "hasta que un día ella encontró un motivo de gran alegría"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was provoked to anger"
+msgstr "hasta que un día él cayó en una espiral de odio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was provoked to anger"
+msgstr "hasta que un día ella cayó en una espiral de odio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lashed out"
+msgstr "hasta que un día él malgastó el dinero"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lashed out"
+msgstr "hasta que un día ella malgastó el dinero"
+
+#: bio_gen.lua
+msgid "until one day he snapped"
+msgstr "hasta que un día él "
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she snapped"
+msgstr "hasta que un día ella se quebró"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he couldn't take it anymore"
+msgstr "hasta que un día él no pudo aguantarlo más"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she couldn't take it anymore"
+msgstr "hasta que un día ella no pudo aguantarlo más"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he decided love was dead"
+msgstr "hasta que un día él decidió que el amor había muerto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she decided love was dead"
+msgstr "hasta que un día ella decidió que el amor había muerto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he felt like the world didn't care"
+msgstr "hasta que un día él sentía que al mundo no le importaba"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she felt like the world didn't care"
+msgstr "hasta que un día ella sentía que al mundo no le importaba"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was disgusted by life"
+msgstr "hasta que un día él la vida le asqueó"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was disgusted by life"
+msgstr "hasta que un día ella la vida le asqueó"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he became obsessed"
+msgstr "hasta que un día él cayó en la obsesión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she became obsessed"
+msgstr "hasta que un día ella cayó en la obsesión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he stood up for the truth"
+msgstr "hasta que un día él defendió la verdad"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she stood up for the truth"
+msgstr "hasta que un día ella defendió la verdad"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he spoke truth to power"
+msgstr "hasta que un día él dijo la verdad al poder"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she spoke truth to power"
+msgstr "hasta que un día ella dijo la verdad al poder"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a stand"
+msgstr "hasta que un día él se posicionó"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a stand"
+msgstr "hasta que un día ella se posicionó"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he picked a fight with the wrong people"
+msgstr "hasta que un día él se peleó con la gente equivocada"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she picked a fight with the wrong people"
+msgstr "hasta que un día ella se peleó con la gente equivocada"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he raged against the machine"
+msgstr "hasta que un día él arremetió contra el sistema"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she raged against the machine"
+msgstr "hasta que un día ella arremetió contra el sistema"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fought for justice"
+msgstr "hasta que un día él luchó por la justicia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fought for justice"
+msgstr "hasta que un día ella luchó por la justicia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he put everything toward the cause"
+msgstr "hasta que un día él lo dió todo por la causa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she put everything toward the cause"
+msgstr "hasta que un día ella lo dió todo por la causa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he rose up against the oppressor"
+msgstr "hasta que un día él se levantó contra el opresor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she rose up against the oppressor"
+msgstr "hasta que un día ella se levantó contra el opresor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was persecuted by the intolerant"
+msgstr "hasta que un día él fue víctima de la intolerancia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was persecuted by the intolerant"
+msgstr "hasta que un día ella fue víctima de la intolerancia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he refused to conform"
+msgstr "hasta que un día él se negó a conformarse"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she refused to conform"
+msgstr "hasta que un día ella se negó a conformarse"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he refused to hide anymore"
+msgstr "hasta que un día él se negó a seguir ocultándose"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she refused to hide anymore"
+msgstr "hasta que un día ella se negó a seguir ocultándose"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he chose to live differently"
+msgstr "hasta que un día él eligió vivir de forma diferente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she chose to live differently"
+msgstr "hasta que un día ella eligió vivir de forma diferente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw things others did not see"
+msgstr "hasta que un día él vio cosas que los otros no vieron"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw things others did not see"
+msgstr "hasta que un día ella vio cosas que los otros no vieron"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he decided not live that way anymore"
+msgstr "hasta que un día él decidió no seguir viviendo así"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she decided not live that way anymore"
+msgstr "hasta que un día ella decidió no seguir viviendo así"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he thought life needed shaking up"
+msgstr "hasta que un día él pensó que la vida necesitaba un cambio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she thought life needed shaking up"
+msgstr "hasta que un día ella pensó que la vida necesitaba un cambio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a few minor changes"
+msgstr "hasta que un día él hizo algunos pequeños cambios"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a few minor changes"
+msgstr "hasta que un día ella hizo algunos pequeños cambios"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an epiphany"
+msgstr "hasta que un día él tuvo una revelación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an epiphany"
+msgstr "hasta que un día ella tuvo una revelación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took up a new hobby"
+msgstr "hasta que un día él empezó un nuevo pasatiempo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took up a new hobby"
+msgstr "hasta que un día ella empezó un nuevo pasatiempo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got in too deep"
+msgstr "hasta que un día él se metió en un lío"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got in too deep"
+msgstr "hasta que un día ella se metió en un lío"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he chose the wrong path"
+msgstr "hasta que un día él eligió el camino equivocado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she chose the wrong path"
+msgstr "hasta que un día ella eligió el camino equivocado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he thought no one would notice"
+msgstr "hasta que un día él pensó que nadie se daría cuenta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she thought no one would notice"
+msgstr "hasta que un día ella pensó que nadie se daría cuenta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got caught"
+msgstr "hasta que un día él fue atrapado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got caught"
+msgstr "hasta que un día ella fue atrapado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got snitched on"
+msgstr "hasta que un día él fue delatado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got snitched on"
+msgstr "hasta que un día ella fue delatado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he bungled a sure thing"
+msgstr "hasta que un día él arruinó una apuesta segura"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she bungled a sure thing"
+msgstr "hasta que un día ella arruinó una apuesta segura"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell on hard times"
+msgstr "hasta que un día él pasó por momentos difíciles"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell on hard times"
+msgstr "hasta que un día ella pasó por momentos difíciles"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he did what needed to be done"
+msgstr "hasta que un día él hizo lo que tenía que hacer"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she did what needed to be done"
+msgstr "hasta que un día ella hizo lo que tenía que hacer"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he did what it took to feed the family"
+msgstr "hasta que un día él hizo lo necesario para alimentar a la familia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she did what it took to feed the family"
+msgstr "hasta que un día ella hizo lo necesario para alimentar a la familia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he picked the losing side"
+msgstr "hasta que un día él eligió el bando perdedor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she picked the losing side"
+msgstr "hasta que un día ella eligió el bando perdedor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a chance to grab power"
+msgstr "hasta que un día él aprovechó la oportunidad para ganar poder"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a chance to grab power"
+msgstr "hasta que un día ella aprovechó la oportunidad para ganar poder"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he ended up on the wrong side of history"
+msgstr "hasta que un día él terminó en el lado equivocado de la historia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she ended up on the wrong side of history"
+msgstr "hasta que un día ella terminó en el lado equivocado de la historia"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he offended a powerful man"
+msgstr "hasta que un día él ofendió a un hombre poderoso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she offended a powerful man"
+msgstr "hasta que un día ella ofendió a un hombre poderoso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he offended a powerful woman"
+msgstr "hasta que un día él ofendió a una mujer poderosa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she offended a powerful woman"
+msgstr "hasta que un día ella ofendió a una mujer poderosa"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he provoked the jealousy a rival"
+msgstr "hasta que un día él provocó los celos de un rival"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she provoked the jealousy a rival"
+msgstr "hasta que un día ella provocó los celos de un rival"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was just passing by, when"
+msgstr "hasta que un día él estaba de paso, cuando"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was just passing by, when"
+msgstr "hasta que un día ella estaba de paso, cuando"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an accident"
+msgstr "hasta que un día él tuvo un accidente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an accident"
+msgstr "hasta que un día ella tuvo un accidente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was mistaken for someone else"
+msgstr "hasta que un día él fue confundido con otra persona"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was mistaken for someone else"
+msgstr "hasta que un día ella fue confundido con otra persona"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was imprisoned on false charges"
+msgstr "hasta que un día él fue encarcelado por cargos falsos"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was imprisoned on false charges"
+msgstr "hasta que un día ella fue encarcelado por cargos falsos"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got caught up in someone else's mess"
+msgstr "hasta que un día él se vio envuelto en el lío de otra persona"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got caught up in someone else's mess"
+msgstr "hasta que un día ella se vio envuelto en el lío de otra persona"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he witnessed what was supposed to be a secret"
+msgstr "hasta que un día él presenció lo que se suponía que era un secreto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she witnessed what was supposed to be a secret"
+msgstr "hasta que un día ella presenció lo que se suponía que era un secreto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made one bad decision"
+msgstr "hasta que un día él tomó una mala decisión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made one bad decision"
+msgstr "hasta que un día ella tomó una mala decisión"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he said one wrong thing"
+msgstr "hasta que un día él dijo algo inapropiado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she said one wrong thing"
+msgstr "hasta que un día ella dijo algo inapropiado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he gave in to temptation"
+msgstr "hasta que un día él cedió a la tentación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she gave in to temptation"
+msgstr "hasta que un día ella cedió a la tentación"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a momentary lapse of judgement"
+msgstr "hasta que un día él tuvo un lapsus momentáneo de juicio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a momentary lapse of judgement"
+msgstr "hasta que un día ella tuvo un lapsus momentáneo de juicio"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he started something too big"
+msgstr "hasta que un día él empezó algo demasiado grande"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she started something too big"
+msgstr "hasta que un día ella empezó algo demasiado grande"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lost control"
+msgstr "hasta que un día él perdió el control"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lost control"
+msgstr "hasta que un día ella perdió el control"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he followed bad advice"
+msgstr "hasta que un día él siguió un mal consejo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she followed bad advice"
+msgstr "hasta que un día ella siguió un mal consejo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had too much to drink"
+msgstr "hasta que un día él bebió demasiado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had too much to drink"
+msgstr "hasta que un día ella bebió demasiado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he learned the truth too late"
+msgstr "hasta que un día él aprendió la verdad demasiado tarde"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she learned the truth too late"
+msgstr "hasta que un día ella aprendió la verdad demasiado tarde"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he committed a simple indiscretion"
+msgstr "hasta que un día él cometió una simple indiscreción"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she committed a simple indiscretion"
+msgstr "hasta que un día ella cometió una simple indiscreción"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a great idea"
+msgstr "hasta que un día él tuvo una gran idea"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a great idea"
+msgstr "hasta que un día ella tuvo una gran idea"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he misjudged the situation entirely"
+msgstr "hasta que un día él juzgó la situación completamente mal"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she misjudged the situation entirely"
+msgstr "hasta que un día ella juzgó la situación completamente mal"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell in love"
+msgstr "hasta que un día él se enamoró"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell in love"
+msgstr "hasta que un día ella se enamoró"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an affair"
+msgstr "hasta que un día él tuvo un lío amoroso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an affair"
+msgstr "hasta que un día ella tuvo un lío amoroso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he gave up everything for love"
+msgstr "hasta que un día él lo dejó todo por amor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she gave up everything for love"
+msgstr "hasta que un día ella lo dejó todo por amor"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a son"
+msgstr "hasta que un día él tuvo un hijo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a son"
+msgstr "hasta que un día ella tuvo un hijo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a daughter"
+msgstr "hasta que un día él tuvo una hija"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a daughter"
+msgstr "hasta que un día ella tuvo una hija"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a long-lost relative"
+msgstr "hasta que un día él descubrió a un pariente perdido"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a long-lost relative"
+msgstr "hasta que un día ella descubrió a un pariente perdido"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got mixed up in a love triangle"
+msgstr "hasta que un día él acabó en un triángulo amoroso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got mixed up in a love triangle"
+msgstr "hasta que un día ella acabó en un triángulo amoroso"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got involved with a travelling magician"
+msgstr "hasta que un día él salió con un mago ambulante"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got involved with a travelling magician"
+msgstr "hasta que un día ella salió con un mago ambulante"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he met a man with two heads"
+msgstr "hasta que un día él conoció a un hombre con dos cabezas"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she met a man with two heads"
+msgstr "hasta que un día ella conoció a un hombre con dos cabezas"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a bird that could predict the future"
+msgstr "hasta que un día él encontró un pájaro clarividente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a bird that could predict the future"
+msgstr "hasta que un día ella encontró un pájaro clarividente"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he ate some odd beans"
+msgstr "hasta que un día él comió unas judías extrañas"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she ate some odd beans"
+msgstr "hasta que un día ella comió unas judías extrañas"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he tried to learn the flute"
+msgstr "hasta que un día él intentó aprender la flauta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she tried to learn the flute"
+msgstr "hasta que un día ella intentó aprender la flauta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was given a secret map"
+msgstr "hasta que un día él recibió un mapa secreto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was given a secret map"
+msgstr "hasta que un día ella recibió un mapa secreto"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a secret chamber"
+msgstr "hasta que un día él descubrió una cámara secreta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a secret chamber"
+msgstr "hasta que un día ella descubrió una cámara secreta"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw a ghost"
+msgstr "hasta que un día él vió un fantasma"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw a ghost"
+msgstr "hasta que un día ella vió un fantasma"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he received a vision from the other side"
+msgstr "hasta que un día él recibió una visión desde el otro lado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she received a vision from the other side"
+msgstr "hasta que un día ella recibió una visión desde el otro lado"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a dream that explained everything"
+msgstr "hasta que un día él tuvo un sueño que lo explicaba todo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a dream that explained everything"
+msgstr "hasta que un día ella tuvo un sueño que lo explicaba todo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he built a perpetual-motion machine"
+msgstr "hasta que un día él creó una máquina de movimiento perpetuo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she built a perpetual-motion machine"
+msgstr "hasta que un día ella creó una máquina de movimiento perpetuo"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he learned the meaning of life"
+msgstr "hasta que un día él aprendió el significado de la vida"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she learned the meaning of life"
+msgstr "hasta que un día ella aprendió el significado de la vida"
+
+#. TR:
+#. @1 is an adjective (personality)
+#. @2 is a second adjective (personality)
+#. @3 is character's name
+#. @4 is an adjective related to life
+#. @5 is "until one day" + sentence.
+#. Ex:
+#. Gregarious and idealistic,
+#. Frark had lived an uneventful life,
+#. until one day she saw a fantastic opportunity....
+#: bio_gen.lua
+#, fuzzy
+msgid ""
+"\n"
+" @1 and @2,\n"
+" @3 had lived @4 life,\n"
+" @5...."
+msgstr ""
+"\n"
+" @1 y @2,\n"
+" @3 había vivido @4 vida,\n"
+" @5...."
+
+#: char_tab.lua
+msgid "Health Effects"
+msgstr "Efectos en Salud"
+
+#: char_tab.lua
+msgid "Name"
+msgstr "Nombre"
+
+#: char_tab.lua
+msgid "Days Survived"
+msgstr "Días Sobrevividos"
+
+#: char_tab.lua
+msgid "Lives"
+msgstr "Vidas"
+
+#: char_tab.lua
+msgid "Biography"
+msgstr "Biografía"
+
+#: char_tab.lua
+msgid "Character"
+msgstr "Personaje"
+
+#: exile_letter.lua
+msgid "King"
+msgstr "del Rey"
+
+#: exile_letter.lua
+msgid "Queen"
+msgstr "de la Reina"
+
+#: exile_letter.lua
+msgid "Emperor"
+msgstr "del Emperador"
+
+#: exile_letter.lua
+msgid "Empress"
+msgstr "de la Emperatriz"
+
+#: exile_letter.lua
+msgid "Exalted Ruler"
+msgstr "del Gobernante Exaltado"
+
+#: exile_letter.lua
+msgid "Majestic Leader"
+msgstr "del Líder Majestuoso"
+
+#: exile_letter.lua
+msgid "High King"
+msgstr "del Gran Rey"
+
+#: exile_letter.lua
+msgid "High Queen"
+msgstr "dla Gran Reina"
+
+#: exile_letter.lua
+msgid "Nobles"
+msgstr "de los Nobles"
+
+#: exile_letter.lua
+msgid "Lords"
+msgstr "de los Señores"
+
+#: exile_letter.lua
+msgid "Duke"
+msgstr "del Duque"
+
+#: exile_letter.lua
+msgid "Duchess"
+msgstr "de la Duquesa"
+
+#: exile_letter.lua
+msgid "Lord"
+msgstr "del Señor"
+
+#: exile_letter.lua
+msgid "Most Highly Exalted Supreme Ruler"
+msgstr "del Gobernante Supremo Exaltado"
+
+#: exile_letter.lua
+msgid "Great Leader"
+msgstr "del Gran Líder"
+
+#: exile_letter.lua
+msgid "Golden King"
+msgstr "del Rey Dorado"
+
+#: exile_letter.lua
+msgid "Jade Queen"
+msgstr "de la Reina de Jade"
+
+#: exile_letter.lua
+msgid "Prince"
+msgstr "del Príncipe"
+
+#: exile_letter.lua
+msgid "Princess"
+msgstr "de la Princesa"
+
+#: exile_letter.lua
+msgid "Regent"
+msgstr "del Regente"
+
+#: exile_letter.lua
+msgid "Dictator"
+msgstr "del Dictador"
+
+#: exile_letter.lua
+msgid "High Judge"
+msgstr "del Juez Supremo"
+
+#: exile_letter.lua
+msgid "Tribunal"
+msgstr "del Tribunal"
+
+#: exile_letter.lua
+msgid "Council"
+msgstr "del Consejo"
+
+#: exile_letter.lua
+msgid "Courts"
+msgstr "de los Tribunales"
+
+#: exile_letter.lua
+msgid "Presidium"
+msgstr "del Presidio"
+
+#: exile_letter.lua
+msgid "Law Givers"
+msgstr "de los Legisladores"
+
+#: exile_letter.lua
+msgid "King's Justice"
+msgstr "de la Justicia del Rey"
+
+#: exile_letter.lua
+msgid "Sheriff"
+msgstr "del Alguacil"
+
+#: exile_letter.lua
+msgid "Exarch"
+msgstr "del Exarca"
+
+#: exile_letter.lua
+msgid "Prefect"
+msgstr "del Prefecto"
+
+#: exile_letter.lua
+msgid "Seneschal"
+msgstr "del Senescal"
+
+#: exile_letter.lua
+msgid "Brotherhood"
+msgstr "de la Fraternidad"
+
+#: exile_letter.lua
+msgid "Sisterhood"
+msgstr "de la Sororidad"
+
+#: exile_letter.lua
+msgid "High Priest"
+msgstr "del Sumo Sacerdote"
+
+#: exile_letter.lua
+msgid "High Priestess"
+msgstr "de la Suma Sacerdotisa"
+
+#: exile_letter.lua
+msgid "Great Prophet"
+msgstr "del Gran Profeta"
+
+#: exile_letter.lua
+msgid "Anointed One"
+msgstr "del Ungido"
+
+#: exile_letter.lua
+msgid "God King"
+msgstr "del Rey Dios"
+
+#: exile_letter.lua
+msgid "Philosopher King"
+msgstr "del Rey Filósofo"
+
+#: exile_letter.lua
+msgid "Seers"
+msgstr "de los Videntes"
+
+#: exile_letter.lua
+msgid "Sanctum"
+msgstr "del Santuario"
+
+#: exile_letter.lua
+msgid "Order"
+msgstr "de la Orden"
+
+#: exile_letter.lua
+msgid "Monks"
+msgstr "de los Monjes"
+
+#: exile_letter.lua
+msgid "Priests"
+msgstr "de los Sacerdotes"
+
+#: exile_letter.lua
+msgid "Priestesses"
+msgstr "de las Sacerdotisas"
+
+#: exile_letter.lua
+msgid "Enlightened Ones"
+msgstr "de los Iluminados"
+
+#: exile_letter.lua
+msgid "Great Sage"
+msgstr "del Gran Sabio"
+
+#: exile_letter.lua
+msgid "Shaman"
+msgstr "del Chamán"
+
+#: exile_letter.lua
+msgid "Elders"
+msgstr "de los Ancianos"
+
+#: exile_letter.lua
+msgid "Wise Ones"
+msgstr "de los Sabios"
+
+#: exile_letter.lua
+msgid "Clan Council"
+msgstr "del Consejo del Clan"
+
+#: exile_letter.lua
+msgid "Tribal Chiefs"
+msgstr "de los Jefes Tribajes"
+
+#: exile_letter.lua
+msgid "Great Chieftain"
+msgstr "del Gran Jefe"
+
+#: exile_letter.lua
+msgid "United Clans"
+msgstr "de los Clanes Unidos"
+
+#: exile_letter.lua
+msgid "Wise Man"
+msgstr "del Hombre Sabio"
+
+#: exile_letter.lua
+msgid "Wise Woman"
+msgstr "de la Mujer Sabia"
+
+#: exile_letter.lua
+msgid "Citizenry"
+msgstr "de la Ciudadanía"
+
+#: exile_letter.lua
+msgid "People"
+msgstr "del Pueblo"
+
+#: exile_letter.lua
+msgid "Senate"
+msgstr "del Senado"
+
+#: exile_letter.lua
+msgid "Consul"
+msgstr "del Cónsul"
+
+#: exile_letter.lua
+msgid "Senators"
+msgstr "de los Senadores"
+
+#: exile_letter.lua
+msgid "Assembly"
+msgstr "de la Asamblea"
+
+#: exile_letter.lua
+msgid "Chief Minister"
+msgstr "del Primer Ministro"
+
+#: exile_letter.lua
+msgid "City State"
+msgstr "de la Ciudad Estado"
+
+#: exile_letter.lua
+msgid "Empire"
+msgstr "del Imperio"
+
+#: exile_letter.lua
+msgid "Kingdom"
+msgstr "del Reino"
+
+#: exile_letter.lua
+msgid "Principality"
+msgstr "del Principado"
+
+#: exile_letter.lua
+msgid "Duchy"
+msgstr "del Ducado"
+
+#: exile_letter.lua
+msgid "Republic"
+msgstr "de la República"
+
+#: exile_letter.lua
+msgid "League"
+msgstr "de la Liga"
+
+#: exile_letter.lua
+msgid "Confederation"
+msgstr "de la Confederación"
+
+#: exile_letter.lua
+msgid "Federation"
+msgstr "de la Federación"
+
+#: exile_letter.lua
+msgid "Alliance"
+msgstr "de la Alianza"
+
+#: exile_letter.lua
+msgid "Coalition"
+msgstr "de la Coalición"
+
+#: exile_letter.lua
+msgid "Nation"
+msgstr "de la Nación"
+
+#: exile_letter.lua
+msgid "Clan"
+msgstr "del Clan"
+
+#: exile_letter.lua
+msgid "Chiefdom"
+msgstr "de la Jefatura"
+
+#: exile_letter.lua
+msgid "Tribe"
+msgstr "de la Tribu"
+
+#: exile_letter.lua
+msgid "Monastic Order"
+msgstr "de la Orden Monástica"
+
+#: exile_letter.lua
+msgid "Merchant Republic"
+msgstr "de la República Mercante"
+
+#: exile_letter.lua
+msgid "Theocracy"
+msgstr "de la Teocracia"
+
+#: exile_letter.lua
+msgid "Generals"
+msgstr "de los Generales"
+
+#: exile_letter.lua
+msgid "Champion"
+msgstr "de los Campeones"
+
+#: exile_letter.lua
+msgid "Mighty Warriors"
+msgstr "de los Poderosos Guerreros"
+
+#: exile_letter.lua
+msgid "Admirals"
+msgstr "de los Almirantes"
+
+#: exile_letter.lua
+msgid "Legion"
+msgstr "de la Legión"
+
+#: exile_letter.lua
+msgid "Commander"
+msgstr "del Comandante"
+
+#: exile_letter.lua
+msgid "Commandant"
+msgstr "de la Comandante"
+
+#: exile_letter.lua
+msgid "Warlord"
+msgstr "del Señor de la Guerra"
+
+#: exile_letter.lua
+msgid "Pirates"
+msgstr "de los Piratas"
+
+#: exile_letter.lua
+msgid "Bandits"
+msgstr "de los Bandidos"
+
+#: exile_letter.lua
+msgid "Company"
+msgstr "de la Compañía"
+
+#: exile_letter.lua
+msgid "Horde"
+msgstr "de la Horda"
+
+#: exile_letter.lua
+msgid "Liberators"
+msgstr "de los Liberadores"
+
+#: exile_letter.lua
+msgid "Destroyers"
+msgstr "de los Destructores"
+
+#: exile_letter.lua
+msgid "All Seeing Eye"
+msgstr "del ojo que todo lo ve"
+
+#: exile_letter.lua
+msgid "Old Children"
+msgstr "de los Niños Ancestrales"
+
+#: exile_letter.lua
+msgid "Spectre"
+msgstr "del Espectro"
+
+#: exile_letter.lua
+msgid "Dragon King"
+msgstr "del Rey Dragón"
+
+#: exile_letter.lua
+msgid "Seven Hands"
+msgstr "de las Siete Manos"
+
+#: exile_letter.lua
+msgid "Imperial Phlogistonist"
+msgstr "del Flogisto Imperial"
+
+#: exile_letter.lua
+msgid "Sacred Snake-god"
+msgstr "del Sagrado Rey Serpiente"
+
+#: exile_letter.lua
+msgid "Eternal Pyramid"
+msgstr "de la Pirámide Eterna"
+
+#: exile_letter.lua
+msgid "Towering Tree"
+msgstr "del Árbol Imponente"
+
+#: exile_letter.lua
+msgid "Viridian Magister"
+msgstr "del Magister Viridiano"
+
+#: exile_letter.lua
+msgid "Thousand-tongued All-speaker"
+msgstr "de El Que Habla Mil Lenguas"
+
+#: exile_letter.lua
+msgid "treason"
+msgstr "traición"
+
+#: exile_letter.lua
+msgid "betrayal"
+msgstr "deslealtad"
+
+#: exile_letter.lua
+msgid "murder"
+msgstr "asesinato"
+
+#: exile_letter.lua
+msgid "heresy"
+msgstr "sacrilegio"
+
+#: exile_letter.lua
+msgid "blasphemy"
+msgstr "blasfemia"
+
+#: exile_letter.lua
+msgid "regicide"
+msgstr "regicidio"
+
+#: exile_letter.lua
+msgid "conspiracy"
+msgstr "conspiración"
+
+#: exile_letter.lua
+msgid "kidnapping"
+msgstr "secuestro"
+
+#: exile_letter.lua
+msgid "corruption"
+msgstr "corrupción"
+
+#: exile_letter.lua
+msgid "abduction"
+msgstr "abducción"
+
+#: exile_letter.lua
+msgid "subversion"
+msgstr "subversión"
+
+#: exile_letter.lua
+msgid "mutiny"
+msgstr "motín"
+
+#: exile_letter.lua
+msgid "rebellion"
+msgstr "rebelión"
+
+#: exile_letter.lua
+msgid "usurpation"
+msgstr "usurpación"
+
+#: exile_letter.lua
+msgid "espionage"
+msgstr "espionage"
+
+#: exile_letter.lua
+msgid "sabotage"
+msgstr "sabotage"
+
+#: exile_letter.lua
+msgid "treachery"
+msgstr "alevosía"
+
+#: exile_letter.lua
+msgid "sedition"
+msgstr "sedición"
+
+#: exile_letter.lua
+msgid "leading the youth astray"
+msgstr "llevar a los jóvenes por mal camino"
+
+#: exile_letter.lua
+msgid "smuggling contraband"
+msgstr "traficar con contrabando"
+
+#: exile_letter.lua
+msgid "vagabondage"
+msgstr "vagabundeo"
+
+#: exile_letter.lua
+msgid "banditry"
+msgstr "bandolerismo"
+
+#: exile_letter.lua
+msgid "piracy absent a letter of marque"
+msgstr "piratería sin patente de corso"
+
+#: exile_letter.lua
+msgid "drunkenness"
+msgstr "embriaguez"
+
+#: exile_letter.lua
+msgid "sinful living"
+msgstr "vida pecaminosa"
+
+#: exile_letter.lua
+msgid "rabble rousing"
+msgstr "provocar un tumulto"
+
+#: exile_letter.lua
+msgid "inciting violence"
+msgstr "incitar a la violencia"
+
+#: exile_letter.lua
+msgid "unspeakable acts"
+msgstr "actos inpronunciables"
+
+#: exile_letter.lua
+msgid "that of which we shall not speak"
+msgstr "aquello de lo que no hablamos"
+
+#: exile_letter.lua
+msgid "endangering the survival of our people"
+msgstr "arriesgar la supervivencia de nuestra gente"
+
+#: exile_letter.lua
+msgid "causing the great tragedy that befell us"
+msgstr "causar la gran trajedia que nos azotó"
+
+#: exile_letter.lua
+msgid "refusing to partake in the sacred rituals"
+msgstr "negarse a participar en rituales sagrados"
+
+#: exile_letter.lua
+msgid "shameless acts"
+msgstr "actos desvergonzados"
+
+#: exile_letter.lua
+msgid "willful sloth"
+msgstr "pereza deliberada"
+
+#: exile_letter.lua
+msgid "preaching foreign gods"
+msgstr "predicar sobre dioses extranjeros"
+
+#: exile_letter.lua
+msgid "gross vanity"
+msgstr "vanidad desmedida"
+
+#: exile_letter.lua
+msgid "wickedness"
+msgstr "maldad"
+
+#: exile_letter.lua
+msgid "assassination of one who was high-born"
+msgstr "asesinar a un noble"
+
+#: exile_letter.lua
+msgid "sharing secrets with foreign powers"
+msgstr "compartir secretos con potencias extranjeras"
+
+#: exile_letter.lua
+msgid "black magic"
+msgstr "magia negra"
+
+#: exile_letter.lua
+msgid "witchcraft afflicting the fertility of our crops"
+msgstr "brujería que perjudica nuestras cosechas"
+
+#: exile_letter.lua
+msgid "placing curses upon the innocent"
+msgstr "maldecir a los inocentes"
+
+#: exile_letter.lua
+msgid "shameful conduct"
+msgstr "conducta vergonzosa"
+
+#: exile_letter.lua
+msgid "cowardice in the face of glory"
+msgstr "cobardía ante la gloria"
+
+#: exile_letter.lua
+msgid "tax evasion"
+msgstr "evasión fiscal"
+
+#: exile_letter.lua
+msgid "abusing their station for personal gain"
+msgstr "abuso de poder en beneficio personal"
+
+#: exile_letter.lua
+msgid "desecration of holy relics"
+msgstr "profanación de reliquias sagradas"
+
+#: exile_letter.lua
+msgid "subverting the course of justice"
+msgstr "subversión de la justicia"
+
+#: exile_letter.lua
+msgid "robbery"
+msgstr "robo"
+
+#: exile_letter.lua
+msgid "attempted murder"
+msgstr "intento de asesinato"
+
+#: exile_letter.lua
+msgid "grave robbing"
+msgstr "saqueo de tumbas"
+
+#: exile_letter.lua
+msgid "cruelty to animals"
+msgstr "maltrato animal"
+
+#: exile_letter.lua
+msgid "eating forbidden foods"
+msgstr "comer alimentos prohibidos"
+
+#: exile_letter.lua
+msgid "embezzlement"
+msgstr "malversación"
+
+#: exile_letter.lua
+msgid "questioning the gloriousness of our ways"
+msgstr "cuestionar la grandeza de nuestas formas"
+
+#: exile_letter.lua
+msgid "bearing false witness"
+msgstr "dar falso testimonio"
+
+#: exile_letter.lua
+msgid "deception of those who must be obeyed"
+msgstr "engañar a quienes deben ser obedecidos"
+
+#: exile_letter.lua
+msgid "fraud"
+msgstr "fraude"
+
+#: exile_letter.lua
+msgid "fakery"
+msgstr "falsificación"
+
+#: exile_letter.lua
+msgid "consorting with disreputables"
+msgstr "relacionarse con personas de mala fama"
+
+#: exile_letter.lua
+msgid "trespassing upon the tall tower"
+msgstr "acceder a la torre alta"
+
+#: exile_letter.lua
+msgid "poaching on royal lands"
+msgstr "caza furtiva en tierras reales"
+
+#: exile_letter.lua
+msgid "impersonation of an official"
+msgstr "suplantar la identidad de un funcionario"
+
+#: exile_letter.lua
+msgid "insulting our great leaders"
+msgstr "insultar a nuestros grandes líderes"
+
+#: exile_letter.lua
+msgid "disobedience toward rightful authority"
+msgstr "desobediencia a la autoridad legítima"
+
+#: exile_letter.lua
+msgid "dealing in harmful potions"
+msgstr "comerciar con pociones dañinas"
+
+#: exile_letter.lua
+msgid "pickpocketing pious pilgrims"
+msgstr "robar carteras de peregrinos piadosos"
+
+#: exile_letter.lua
+msgid "possession of stolen goods"
+msgstr "posesión de bienes robados"
+
+#: exile_letter.lua
+msgid "rioting"
+msgstr "disturbios"
+
+#: exile_letter.lua
+msgid "racketeering"
+msgstr "extorsión"
+
+#: exile_letter.lua
+msgid "arson"
+msgstr "piromanía"
+
+#: exile_letter.lua
+msgid "soliciting assassins to commit murder"
+msgstr "solicitar asesinatos a sicarios"
+
+#: exile_letter.lua
+msgid "stealing livestock"
+msgstr "robar ganado"
+
+#: exile_letter.lua
+msgid "usury"
+msgstr "usura"
+
+#: exile_letter.lua
+msgid "aspirations to tyranny"
+msgstr "aspiraciones a tiranía"
+
+#: exile_letter.lua
+msgid "improper ambition"
+msgstr "ambición impropia"
+
+#: exile_letter.lua
+msgid "failing to venerate the gods"
+msgstr "no venerar a los dioses"
+
+#: exile_letter.lua
+msgid "vandalism"
+msgstr "vandalismo"
+
+#: exile_letter.lua
+msgid "abidingly uncouth comportment"
+msgstr "comportamiento persistentemente grosero"
+
+#: exile_letter.lua
+msgid "adopting barbarian customs"
+msgstr "adoptar costumbres bárbaras"
+
+#: exile_letter.lua
+msgid "speaking a forbidden tongue"
+msgstr "hablar una lengua prohibida"
+
+#: exile_letter.lua
+msgid "harassment"
+msgstr "acoso"
+
+#: exile_letter.lua
+msgid "forgery"
+msgstr "falsificación"
+
+#: exile_letter.lua
+msgid "bribery"
+msgstr "soborno"
+
+#: exile_letter.lua
+msgid "forsaking our ancestors"
+msgstr "abandonar a nuestros antepasados"
+
+#: exile_letter.lua
+msgid "mocking all that is good"
+msgstr "burlarse de todo lo bueno"
+
+#: exile_letter.lua
+msgid "stubborn foolishness"
+msgstr "obstinación insensata"
+
+#: exile_letter.lua
+msgid "persistent idiocy"
+msgstr "idiotez persistente"
+
+#: exile_letter.lua
+msgid "failure to exercise one's duty"
+msgstr "incumplimiento del deber"
+
+#: exile_letter.lua
+msgid "disregard of honor"
+msgstr "desprecio por el honor"
+
+#: exile_letter.lua
+msgid "breaking the faith"
+msgstr "quebrantar la fe"
+
+#: exile_letter.lua
+msgid "touching the forbidden"
+msgstr "tocar lo prohibido"
+
+#: exile_letter.lua
+msgid "seeking banned knowledge"
+msgstr "buscar conocimiento prohibido"
+
+#: exile_letter.lua
+msgid "slander"
+msgstr "calumnia"
+
+#: exile_letter.lua
+msgid "rejecting common sense"
+msgstr "rechazar el sentido común"
+
+#: exile_letter.lua
+msgid "failing to appear for military service"
+msgstr "no presentarse al servicio militar"
+
+#: exile_letter.lua
+msgid "hoarding food during famine"
+msgstr "acaparar alimentos durante una hambruna"
+
+#: exile_letter.lua
+msgid "befouling the good reputation of our people"
+msgstr "manchar la buena reputación de nuestra gente"
+
+#: exile_letter.lua
+msgid "sowing discord among the populace"
+msgstr "sembrar discordia entre la población"
+
+#: exile_letter.lua
+msgid "sleeping with unclean creatures"
+msgstr "acostarse con criaturas impuras"
+
+#: exile_letter.lua
+msgid "violating the chastity of the priesthood"
+msgstr "violar la castidad del sacerdocio"
+
+#: exile_letter.lua
+msgid "marrying outside their caste"
+msgstr "casarse fuera de su casta"
+
+#: exile_letter.lua
+msgid "cheating at dice"
+msgstr "hacer trampas a los dados"
+
+#: exile_letter.lua
+msgid "gardening without a permit"
+msgstr "jardinería sin permiso"
+
+#: exile_letter.lua
+msgid "stealing priceless art"
+msgstr "robar arte invaluable"
+
+#: exile_letter.lua
+msgid "aiding an adulterous princess"
+msgstr "ayudar a una princesa adúltera"
+
+#: exile_letter.lua
+msgid "leading an unauthorised military campaign"
+msgstr "liderar una campaña militar no autorizada"
+
+#: exile_letter.lua
+msgid "claiming that the world is round"
+msgstr "afirmar que el mundo es redondo"
+
+#: exile_letter.lua
+msgid "claiming that the world is not round"
+msgstr "afirmar que el mundo no es redondo"
+
+#: exile_letter.lua
+msgid "promoting belief in gravity"
+msgstr "promover la creencia en la gravedad"
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May his name be forgotten."
+msgstr "Que su nombre sea olvidado."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May her name be forgotten."
+msgstr "Que su nombre sea olvidado."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "He is proscribed."
+msgstr "Es un proscrito."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "She is proscribed."
+msgstr "ES una proscrita."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Never suffer him to return."
+msgstr "Jamás permitiremos su regreso."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Never suffer her to return."
+msgstr "Jamás permitiremos su regreso."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May the gods have mercy upon him."
+msgstr "Que los dioses tengan piedad de él."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May the gods have mercy upon her."
+msgstr "Que los dioses tengan piedad de ella."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let none come to his aid."
+msgstr "Que nadie vaya en su auxilio."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let none come to her aid."
+msgstr "Que nadie vaya en su auxilio."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May his weeping never cease."
+msgstr "Que su llanto nunca termine."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May her weeping never cease."
+msgstr "Que su llanto nunca termine."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "His life is forfeit."
+msgstr "Su vida está perdida."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Her life is forfeit."
+msgstr "Su vida está perdida."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "It shall be as if he were never born."
+msgstr "Será como si él nunca hubiese nacido."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "It shall be as if she were never born."
+msgstr "Será como si ella nunca hubiese nacido."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May his end be swift."
+msgstr "Que su final sea rápido."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May her end be swift."
+msgstr "Que su final sea rápido."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May fortune forgive him."
+msgstr "Que la fortuna se olvide de su destino."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May fortune forgive her."
+msgstr "Que la fortuna se olvide de su destino."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "He shall live so long as he deserves."
+msgstr "Que viva tanto como se merece."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "She shall live so long as she deserves."
+msgstr "Que viva tanto como se merece."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let the beasts do with him as they wish."
+msgstr "Dejad que las bestias acaben con su vida."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let the beasts do with her as they wish."
+msgstr "Dejad que las bestias acaben con su vida."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "This is justice."
+msgstr "Esto es justicia."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "This is justice."
+msgstr "Esto es justicia."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let none dispute it."
+msgstr "Que nadie lo dispute."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let none dispute it."
+msgstr "Que nadie lo dispute."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May he wander fruitlessly."
+msgstr "Que deambule sin propósito."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May she wander fruitlessly."
+msgstr "Que deambule sin propósito."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May his bones bleach in the sun."
+msgstr "Que sus huesos se decoloren al sol."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May her bones bleach in the sun."
+msgstr "Que sus huesos se decoloren al sol."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May the worms feast on his flesh."
+msgstr "Que los gusanos se sacien con su carne."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May the worms feast on her flesh."
+msgstr "Que los gusanos se sacien con su carne."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May his suffering appease the gods."
+msgstr "Que su sufrimiento apacigue a los dioses."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May her suffering appease the gods."
+msgstr "Que su sufrimiento apacigue a los dioses."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let his struggling be without end."
+msgstr "Dejad que su agonía no tenga fin."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let her struggling be without end."
+msgstr "Dejad que su agonía no tenga fin."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let fate decide his destiny."
+msgstr "Dejad que la suerte decida su destino."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let fate decide her destiny."
+msgstr "Dejad que la suerte decida su destino."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May the land have pity and bury his disgraceful remains."
+msgstr "Que la tierra tenga piedad y entierre su cadaver desgraciado."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May the land have pity and bury her disgraceful remains."
+msgstr "Que la tierra tenga piedad y entierre su cadaver desgraciado."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Thus we declare."
+msgstr "De este modo lo declaramos."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Thus we declare."
+msgstr "De este modo lo declaramos."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "For we are merciful."
+msgstr "Porque somos misericordiosos."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "For we are merciful."
+msgstr "Porque somos misericordiosos."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let this be our kindness to him."
+msgstr "Este será nuestro acto de bondad hacia él."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let this be our kindness to her."
+msgstr "Este será nuestro acto de bondad hacia ella."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Begone, evildoer."
+msgstr "Lárgate, malhechor."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Begone, evildoer."
+msgstr "Lárgate, malhechora."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Thus do we cleanse ourselves."
+msgstr "Así nos purificamos a nosotros mismos."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Thus do we cleanse ourselves."
+msgstr "Así nos purificamos a nosotros mismos."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "We wash our hands of him."
+msgstr "Nos lavamos las manos de su destino."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "We wash our hands of her."
+msgstr "Nos lavamos las manos de su destino."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Fortune shall be his final judge."
+msgstr "La fortuna será su juez final."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Fortune shall be her final judge."
+msgstr "La fortuna será su juez final."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "He is disowned."
+msgstr "Él está repudiado."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "She is disowned."
+msgstr "Ella está repudiada."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "We never knew him."
+msgstr "Nunca le conocimos."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "We never knew her."
+msgstr "Nunca la conocimos."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "He is cut off."
+msgstr "Ha sido aislado."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "She is cut off."
+msgstr "Ha sido aislada."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let him live with the beasts."
+msgstr "Dejadle vivir con las bestias."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let her live with the beasts."
+msgstr "Dejadla vivir con las bestias."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let the barbarians and wild folk have him."
+msgstr "Dejad que los bárbaros y salvajes lo atrapen."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let the barbarians and wild folk have her."
+msgstr "Dejad que los bárbaros y salvajes la atrapen."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "He is not fit for civilised lands."
+msgstr "No es apto para vivir en tierras civilizadas."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "She is not fit for civilised lands."
+msgstr "No es apta para vivir en tierras civilizadas."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Thus we ensure our security."
+msgstr "De este modo nos protegemos."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Thus we ensure our security."
+msgstr "De este modo nos protegemos."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Only the righteous belong among us."
+msgstr "Sólo los justos pertenecen entre nosotros."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Only the righteous belong among us."
+msgstr "Sólo los justos pertenecen entre nosotros."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "May he toil in vain."
+msgstr "Que su esfuerzo sea en vano."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "May she toil in vain."
+msgstr "Que su esfuerzo sea en vano."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "So it is written. So it is done."
+msgstr "Así está escrito. Así se hace."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "So it is written. So it is done."
+msgstr "Así está escrito. Así se hace."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Even the dogs despise him."
+msgstr "Incluso los perros lo desprecian."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Even the dogs despise her."
+msgstr "Incluso los perros la desprecian."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "We break no bread with traitors."
+msgstr "No compartimos el pan con traidores."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "We break no bread with traitors."
+msgstr "No compartimos el pan con traidoras."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Let this be his journey to cleanse himself."
+msgstr "Dejad que este sea su viaje de purificación."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Let this be her journey to cleanse herself."
+msgstr "Dejad que este sea su viaje de purificación."
+
+#: exile_letter.lua
+msgid "Ochymadion"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Aseymedius"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Eshenadios"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Uzymandeos"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Isemendion"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Zymenios"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Hocheemundis"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Otemanediate"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Oisemondas"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Wazymdis"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Wazhmindas"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Okaemanadia"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Caemandior"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Oshaemediash"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Otzakantas"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Archanatus"
+msgstr ""
+
+#: exile_letter.lua
+msgid "Great Calamity"
+msgstr "de la Gran Calamidad"
+
+#: exile_letter.lua
+msgid "Collapse"
+msgstr "del Colapso"
+
+#: exile_letter.lua
+msgid "Unending Curse"
+msgstr "de la Maldición Eterna"
+
+#: exile_letter.lua
+msgid "Ancient Curse"
+msgstr "de la Maldición Ancestral"
+
+#: exile_letter.lua
+msgid "Manifested Curses"
+msgstr "de las Maldiciones Manifestadas"
+
+#: exile_letter.lua
+msgid "Curse"
+msgstr "de la Maldición"
+
+#: exile_letter.lua
+msgid "Catastrophe"
+msgstr "de la Catástrofe"
+
+#: exile_letter.lua
+msgid "Great Dying"
+msgstr "de la Gran Muerte"
+
+#: exile_letter.lua
+msgid "Mythic Terror"
+msgstr "del Terror Mítico"
+
+#: exile_letter.lua
+msgid "Cold Night"
+msgstr "de la Noche Fría"
+
+#: exile_letter.lua
+msgid "Night"
+msgstr "de la Noche"
+
+#: exile_letter.lua
+msgid "Darkness"
+msgstr "de la Oscuridad"
+
+#: exile_letter.lua
+msgid "Shadows"
+msgstr "de las Sombras"
+
+#: exile_letter.lua
+msgid "Woeful Shades"
+msgstr "de las Sombras Aciagas"
+
+#: exile_letter.lua
+msgid "Scourge"
+msgstr "del Azote"
+
+#: exile_letter.lua
+msgid "Plague"
+msgstr "de la Plaga"
+
+#: exile_letter.lua
+msgid "Eternal Plague"
+msgstr "de la Plaga Eterna"
+
+#: exile_letter.lua
+msgid "Sleeping Evil"
+msgstr "del Mal Durmiente"
+
+#: exile_letter.lua
+msgid "Fiery Breath"
+msgstr "del Aliento Ardiente"
+
+#: exile_letter.lua
+msgid "Great Burning"
+msgstr "del Gran Incendio"
+
+#: exile_letter.lua
+msgid "Great Bleeding"
+msgstr "del Gran Sangrado"
+
+#: exile_letter.lua
+msgid "Baneful Blights"
+msgstr "de las Plagas Nefastas"
+
+#: exile_letter.lua
+msgid "Blight"
+msgstr "de la Plaga"
+
+#: exile_letter.lua
+msgid "Ceaseless Withering"
+msgstr "del Marchitamiento Incesante"
+
+#: exile_letter.lua
+msgid "Ancient Exodus"
+msgstr "del Éxodo Ancestral"
+
+#: exile_letter.lua
+msgid "Fearful Horror"
+msgstr "del Horror Temeroso"
+
+#: exile_letter.lua
+msgid "Evil Spirits"
+msgstr "de los Espíritus Malignos"
+
+#: exile_letter.lua
+msgid "Ghosts"
+msgstr "de los Fantasmas"
+
+#: exile_letter.lua
+msgid "Haunting"
+msgstr "de las Apariciones"
+
+#: exile_letter.lua
+msgid "Wrathful Spirits"
+msgstr "de los Espíritus Furiosos"
+
+#: exile_letter.lua
+msgid "Grim Fate"
+msgstr "del Destino Sombrío"
+
+#: exile_letter.lua
+msgid "Rumbling Earth"
+msgstr "de la Tierra Retumbante"
+
+#: exile_letter.lua
+msgid "Scorched Wastes"
+msgstr "de los Desiertos Desolados"
+
+#: exile_letter.lua
+msgid "Burning Rock"
+msgstr "de la Roca Ardiente"
+
+#: exile_letter.lua
+msgid "Smoldering Soil"
+msgstr "de la Tierra Humeante"
+
+#: exile_letter.lua
+msgid "Great Folly"
+msgstr "de la Gran Tontería"
+
+#: exile_letter.lua
+msgid "Old Tales"
+msgstr "de los Cuentos Antiguos"
+
+#: exile_letter.lua
+msgid "Evil Wind"
+msgstr "del Viento Maligno"
+
+#: exile_letter.lua
+msgid "Bitter Waters"
+msgstr "de las Aguas Amargas"
+
+#: exile_letter.lua
+msgid "Everlasting Tempest"
+msgstr "de la Tempestad Eterna"
+
+#: exile_letter.lua
+msgid "Howling Dust"
+msgstr "del Polvo Aullador"
+
+#: exile_letter.lua
+msgid "Hateful Sky"
+msgstr "del Cielo Odioso"
+
+#: exile_letter.lua
+msgid "Great Confusion"
+msgstr "de la Gran Confusión"
+
+#: exile_letter.lua
+msgid "Twisted Existence"
+msgstr "de la Existencia Perversa"
+
+#: exile_letter.lua
+msgid "Twisted"
+msgstr "de la Perversión"
+
+#: exile_letter.lua
+msgid "Warped"
+msgstr "de la Deformidad"
+
+#: exile_letter.lua
+msgid "Lost"
+msgstr "de la Perdición"
+
+#. TR:
+#. @1 is "of a person" like "of the Queen" or "of the King"
+#. @2 is the country's name, random generated name
+#: exile_letter.lua
+msgid "By decree of the @1 of @2:"
+msgstr "Por decreto @1 de @2:"
+
+#. TR:
+#. @1 is player's name
+#. @2 is my origin name, random generated name
+#: exile_letter.lua
+msgid " @1 of @2"
+msgstr " @1 de @2"
+
+#. TR: male version of the text
+#. @1 is a crime, ex: "treason"
+#. @2 is a second crime, ex: leading the youth astray"
+#. @3 is exile land's name, ex: "Ochymadion"
+#: exile_letter.lua
+msgid ""
+" is hereby sentenced to exile for the crimes of \n"
+"\n"
+" @1 \n"
+"\n"
+" and \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" He is hereby banished to the land of @3 \n"
+"\n"
+msgstr ""
+" es condenado al exilio por los delitos de \n"
+"\n"
+" @1 \n"
+"\n"
+" y \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" Él queda desterrado a la tierra de @3 \n"
+"\n"
+
+#. TR: female version of the text
+#. @1 is a crime, ex: "treason"
+#. @2 is a second crime, ex: leading the youth astray"
+#. @3 is exile land's name, ex: "Ochymadion"
+#: exile_letter.lua
+msgid ""
+" is hereby sentenced to exile for the crimes of \n"
+"\n"
+" @1 \n"
+"\n"
+" and \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" She is hereby banished to the land of @3 \n"
+"\n"
+msgstr ""
+" es condenada al exilio por los delitos de \n"
+"\n"
+" @1 \n"
+"\n"
+" y \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" Ella queda desterrada a la tierra de @3\n"
+"\n"
+
+#. TR: @1 is what happend here, ex: "Great Calamity"
+#. previous text is: "X is hereby banished to the land of Y"
+#: exile_letter.lua
+msgid ""
+" The land of the @1 \n"
+"\n"
+msgstr ""
+" La tierra @1 \n"
+"\n"
+
+#: exile_letter.lua
+msgid "Sentence of Exile"
+msgstr "Sentencia de Exilio"
+
+#: login.lua
+msgid ""
+"  You can scarcely hear the sound of them reading the list of your crimes over the louder jeering of your kinsmen, but it's already too late to protest your innocence. \n"
+"  You are stripped of all possessions and given a writ describing your assorted crimes and the punishment that is to be given, and then you are pushed through a gateway to die in the cursed land of the Ancients, as an.."
+msgstr ""
+"  Apenas puedes escuchar cómo leen la lista de tus crímenes por encima de las burlas de tu propio linaje, pero ya es demasiado tarde para reclamar tu inocencia. \n"
+"  Te despojan de todas tus posesiones y te entregan un acta que describe tus crímenes y el castigo que te corresponde, luego te empujan a través del portal para que mueras en la tierra maldita de los Antiguos, como un.."
+
+#: login.lua
+msgid ""
+"Message of the Day:\n"
+"\n"
+msgstr ""
+"Mensaje del Día:\n"
+"\n"
+
+#: login.lua
+msgid "This command shows the current message of the day."
+msgstr "Este comando muestra el mensaje del día actual."
+
+#: login.lua
+msgid "This command prints the login queue for all players."
+msgstr "Este comando muestra la cola de inicio de sesión para todos los jugadores."
+
+#: restart.lua
+msgid "@1 gave up the ghost."
+msgstr "@1 tiró la toalla."
+
+#: restart.lua
+msgid "POP!"
+msgstr "¡POP!"
+
+#: restart.lua
+msgid "Restart in: @1 seconds."
+msgstr "Reinciar en: @1 segundos."
+
+#: restart.lua
+msgid "You've come to your senses and decided to keep trying"
+msgstr "Has recuperado el juicio y decides continuar"
+
+#: restart.lua
+msgid "You can't use this command more than once per 5 minutes."
+msgstr "No puedes usar este comando más de una vez cada 5 minutos."
+
+#: restart.lua
+msgid "Restarting does not leave bones!"
+msgstr "¡Reiniciar no deja huesos!"
+
+#: restart.lua
+msgid "Your inventory will be deleted."
+msgstr "Tu inventario será eliminado."
+
+#: restart.lua
+msgid "Are you sure?"
+msgstr "¿Estás seguro?"
+
+#: restart.lua
+msgid "Give up on your current character without leaving a trace. Everything you hold will be lost. Have a new Exile appear in this world in their stead and try your hand at survival again."
+msgstr "Abandona tu personaje actual sin dejar rastro. Todo lo que tienes se perderá. Haz que un nuevo Exiliado aparezca en este mundo en su lugar e intenta sobrevivir de nuevo."
+
+#: restart.lua
+msgid "This command is an alias for /restart. See there for further information."
+msgstr "Este comando es un alias para /restart. Consulta allí para obtener más información."
+
+#~ msgid "he"
+#~ msgstr "él"
+
+#~ msgid "she"
+#~ msgstr "ella"
+
+#~ msgid "He"
+#~ msgstr "Él"
+
+#~ msgid "Her"
+#~ msgstr "Ella"
+
+#~ msgid "Herself"
+#~ msgstr "A sí misma"
+
+#~ msgid "Him"
+#~ msgstr "Él"
+
+#~ msgid "Himself"
+#~ msgstr "A sí mismo"
+
+#~ msgid "His"
+#~ msgstr "Su"
+
+#~ msgid "She"
+#~ msgstr "Ella"
+
+#~ msgid "her"
+#~ msgstr "su"
+
+#~ msgid "herself"
+#~ msgstr "a sí misma"
+
+#~ msgid "him"
+#~ msgstr "su"
+
+#~ msgid "himself"
+#~ msgstr "a sí mismo"
+
+#~ msgid "his"
+#~ msgstr "su"

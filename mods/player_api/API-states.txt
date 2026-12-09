@@ -1,0 +1,183 @@
+-- Introduction to Exile's Player States ---------------------------------
+Player states are a middle layer between low-level functions like player
+monoids and the game as a whole. It tracks status effects, illnesses,
+and miscellaneous player characteristics. Almost anything can be a state.
+
+ A state can be a detailed set of effects that apply with a timer and progress
+or regress, or it can be a simple on/off label for something, which can
+then be read elsewhere in the code.
+ States can be seen on the character tab if they have a label, or can be
+invisible and only seen from within the code.
+
+ States have a display priority, and for non-basic states, either a severity
+or a progress meter, or both. States with a negative display priority will
+not be saved and must be recreated on respawn or log-in.
+
+States can have different severities with their own display labels like
+"Mild" or "Severe," which can be set directly, or attached to a numeric
+progress counter, which is fully configurable.
+
+ Callbacks can be set to run when the severity/progress counter crosses the
+configured thresholds. States can also declare a timer function, for
+conditions that act continuously, for example, drunkenness causing
+erratic movement.
+
+ Access to states is done through a player state object, which holds instances
+of the states that are applied.
+
+ To set up a state, you need to decide how complex it will be; a basic state
+can be added on the spot with player_api.add_basic_state; more complex states
+must be registered before use.
+
+
+See state.lua for an examples of basic and complex state registration.
+
+-- API overview: ---------------------------------------------------------
+[Base API]
+player_api.register_state(state_table)
+
+player_api.get_state(player) -- Get a state object for a player
+player_api.get_state_by_name(playername) -- or playername
+player_api.is_valid_state(statename) -- returns true if the state is registered
+player_api.insert_state_callback(statename, callback_name, func)
+    -- Inserts a new callback to a state, where name is on_timer/on_add/etc
+player_api.read_state_block(pname)
+    -- Reads all states into a serialized string, which can be restored via:
+player_api.set_all_states(pname, block)
+    -- Clear states and restore the block; used by the tutorial upon entry/exit
+    --  Without a block, will clear states to default
+
+[State object]
+-- STATE MANIPULATION --
+pstate:add(state, <progress>, <severity>)
+    -- Add a new state (that was previously registered) to the player
+pstate:add_basic(state, <label>, <priority>, <severity)
+    -- Add a state on-the-fly, without registration
+pstate:clear(state)
+    -- Remove a state from a player
+pstate:save_states()
+    -- Saves all states immediately, use if you've made an important change
+    --  and want to ensure it's not lost in the event of a crash
+
+-- INFO --
+pstate:is(state)
+    -- Returns true if the state is active on the player
+pstate.get_progress(state)
+    -- Returns the current progress value
+pstate:get_severity(state)
+    -- Returns the severity value of a state
+pstate:read_severity(state)
+    -- Gets the text name of the current severity level, or ""
+pstate:read_labels()
+    -- Returns the formatted labels of all states, as in the character tab
+pstate:is_suppressed(state)
+    -- Whether the defined effect_tables are currently shut off
+
+pstate:get_states_in_group(group)
+    -- Returns a numbered list of active states
+pstate:group_value(state, group)
+    -- Returns the group value or 0
+pstate:run_on_group(func, group, ...)
+    -- Runs the function on all states in group, as pstate:func(self, state, ...)
+
+-- GENERAL SETTINGS --
+pstate:priority(state, priority)
+    -- Set the display priority of a state, -3 to +3
+pstate:label(state, label)
+    -- Set the display label for the state, or nil to restore its default
+pstate:warn(state, true/false/nil)
+    -- Changes whether the state should count towards the HUD "effects" number
+    -- Nil will reset to the default that is set in the definition
+pstate:suppress(state, true/false)
+    -- Turns on/off the player variable effects defined in "effect_tables"
+
+-- PROGRESS AND SEVERITY SETTINGS --
+pstate:add_progress(state, adjustment)
+    -- Add/subtract from current progress; adjusts severity automatically
+    -- Runs state:add() if not on player yet; be sure to set base progress in def
+pstate:remove_progress(state, adjustment)
+    -- For convenience, this will invert the adjustment and call add_progress()
+pstate:set_progress(state, new_value)
+    -- Set progress to an absolute value, changes severity
+pstate:set_severity(state, severity)
+    -- Set the severity of state to the given value
+    -- Runs state:add() if not on player yet; be sure to set base severity in def
+pstate:raise_severity(state)
+    -- Raise severity by one; increases progress by one step
+pstate:lower_severity(state)
+    -- Lower severity by one; decreases progress by one step
+
+
+-- State definition template ---------------------------------------------
+{
+   name = "fever",
+    -- Non-basic states should have either a severity or a threshold, or both:
+
+    severity = 0, -- set a default severity for a newly added state
+    progress = 0, -- or set a default progress
+
+    threshold = {  -- The progress counter's upper limit for each stage
+
+    -- Threshold lists can start at 1, but can also begin at 0, like this:
+    [0] = 20, 40, 60, 80 -- ( need not be 0-100, but must be increasing values )
+
+    -- Threshold 0 is any value below 20, 1 is 21-40, 2 is 41-60, 3 is 61-80,
+    --   and a progress value of 81+ will return a severity of 4
+    }
+
+
+    -- All entries listed below are optional
+
+    priority = 5, -- Display priority, controls the arrangement on the char tab
+    -- 1 = Info, 5 = Minor, 10 = Major
+    -- Negative priority states will not be saved
+    -- Priority will default to -1 if not set
+
+    min_progress = 0, -- Sets a min/max progress cap
+    max_progress = 1, -- If unset, progress stretches indefinitely both ways
+
+    label = _S("Fever"), -- Text label (translation string)
+    -- If set, this state will appear on the character tab
+    -- If label is set to "-", only the severity will be visible
+    -- When unset, the state is hidden from view
+
+    warn = false, -- Whether the state counts towards the HUD effects number
+                  -- May also be changed with pstate:warn(name, true/false)
+                  -- Anything important, positive or negative, should be true
+
+    startup = false -- This state is automatically loaded on new characters
+    persistent = false -- This state continues after a character's death
+
+    -- Callbacks for severity change. Can be a function or table of functions
+    on_raise = func(pstate, statename, prev_severity),
+    on_lower = { func(pstate, statename, prev_severity), func2, func3, ... },
+    on_add   = func(pstate, statename),
+    on_clear = func(pstate, statename, prev_severity),
+    on_timer = func(pstate, statename, prev_severity, dtime),
+    on_progress = func(pstate, statename, old_progress),
+
+    -- on_timer's configuration
+    timer = 1, -- Set number of seconds for timer func calls
+    timer_min = 1, -- Alternately, set a lower and upper bound for the timer
+    timer_max = 1, -- Actual timer is rolled randomly between these, each time
+
+    -- Text labels (translation strings), nil entries will just be blank
+    severity_txt = {
+    [0] = _S("(who cares)"), _S("(mild)"), _S("(moderate)"), _S("(severe)"), _S("(extreme)")
+    } -- (Follows threshold levels, ie "who cares" is 0-20. "extreme" is 81+)
+
+    groups = { -- These can be used in some functions via "group:name"
+    ["antifungal"] = 1, -- Numbers have no internal effect, but can be read
+    ["antibacterial" = 10, -- with st:group_value(statename, groupname)
+    ["antiviral"] = 5,
+    ["detoxifying"] = 0,
+    }
+
+    -- Tables for HEALTH.set_effect_stack, for convenience. Equal to calling:
+    --   set_effect_stack(plyr, stname, effect_tables[st:get_severity(stname)])
+
+    effect_tables = { -- See health/init.lua for the key names
+    [1] = { [h/j/l/m/r/t/cl/ch] = ##}, [2] = ... -- per severity
+    }
+    -- The effects can be shut off with state:suppress(stname, true/false)
+}

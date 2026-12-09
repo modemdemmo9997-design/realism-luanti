@@ -1,0 +1,9 @@
+when:
+  - event: [pull_request, push]
+  - branch: action_test
+steps:
+  - name: luacheck
+    image: registry.gitlab.com/pipeline-components/luacheck:latest
+    commands:
+      - params=`echo ${CI_PIPELINE_FILES} | tr -d "[]" | tr "," " "`
+      - if [ "$params" ]; then luacheck `echo $params --include-files "**/*.lua"`; else echo "CI_PIPELINE_FILES is empty"; fi

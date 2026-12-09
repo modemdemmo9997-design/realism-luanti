@@ -1,0 +1,42 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-14 23:50+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. TR: item / any part of a rope ladder, displayed when using the zoom key
+#: ladder.lua
+msgid "Rope Ladder"
+msgstr ""
+
+#. TR: item, a rope drum + winch, combined; @1 item name; @2: length
+#. ex: "Wooden Ropebox 48m"
+#: ropeboxes.lua
+msgctxt "ropes:box"
+msgid "@1 @2m"
+msgstr ""
+
+#. TR: any part of a rope, displayed when using the zoom key
+#: ropeboxes.lua
+msgid "Rope"
+msgstr ""
+
+#. TR: item name to replace "@1" in the translated version of "@1 @2m"
+#. ex: "Wooden Ropebox 48m"
+#: ropeboxes.lua
+msgctxt "ropes:box"
+msgid "Wooden Ropebox"
+msgstr ""

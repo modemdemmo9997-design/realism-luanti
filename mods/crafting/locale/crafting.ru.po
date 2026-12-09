@@ -1,0 +1,156 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-13 21:23+0200\n"
+"PO-Revision-Date: 2026-09-20 14:41+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. TR: @1: creator of @2: a tool, bag or chest, ...
+#. Ex: "Thor's Hammer"
+#: api.lua
+msgid "@1's @2"
+msgstr "@2, принадлежащий @1"
+
+#: api.lua gui/recipes_panel.lua
+msgid "Missing required items!"
+msgstr "Отсутствуют необходимые предметы!"
+
+#: groups.lua
+msgid "@1 (@2)"
+msgstr "@1 (@2)"
+
+#: groups.lua
+msgid "Any @1"
+msgstr "Материал - @1"
+
+#: groups.lua
+#, fuzzy
+#| msgid "Any empty @1"
+msgid "Any Empty @1"
+msgstr "Любой пустой @1"
+
+#: groups.lua
+msgid "Bioluminescent"
+msgstr "Биолюминесцентное растение"
+
+#: groups.lua
+msgid "Bundleable Fiber"
+msgstr "Растительные волокна"
+
+#: groups.lua
+msgid "Compostable"
+msgstr "Компост"
+
+#: groups.lua
+msgid "Fibrous Plant"
+msgstr "Волокнистое растение"
+
+#: groups.lua
+msgid "Fruit"
+msgstr "Фрукт"
+
+#: groups.lua
+msgid "Hard Wood"
+msgstr "Твёрдая древесина"
+
+#: groups.lua
+msgid "Log"
+msgstr "бревно"
+
+#: groups.lua
+msgid "Pottery"
+msgstr "Керамика"
+
+#: groups.lua
+msgid "Seed"
+msgstr "Семя"
+
+#: groups.lua
+msgid "Woodslab"
+msgstr "Деревянная плита"
+
+#: groups.lua
+msgid "Woody Plant"
+msgstr "Древесное растение"
+
+#: gui/crafting_FS.lua
+msgid "Filter"
+msgstr "Поиск"
+
+#: gui/crafting_FS.lua
+msgid "Hint"
+msgstr "Подсказка"
+
+#: gui/crafting_FS.lua
+msgid "Reset"
+msgstr "Начать заново"
+
+#: gui/crafting_FS.lua
+msgid "Save this"
+msgstr "Сохранить это"
+
+#: gui/recipes_panel.lua
+msgid "@1:"
+msgstr ""
+
+#. TR: @1:item description, @2@3: calculated amount
+#. Ex: "Stick: Craft 5 x 2."
+#: gui/recipes_panel.lua
+msgid "@1: Craft @2@3."
+msgstr "@1: сделать @2 раз по @3"
+
+#: gui/recipes_panel.lua
+msgid "First, select an item to craft."
+msgstr "Сначала выберите предмет для изготовления."
+
+#: gui/recipes_panel.lua
+msgid "Not enough room to transfer everything"
+msgstr "Не достаточно места, чтобы всё перенести."
+
+#: gui/recipes_panel.lua
+msgid "Tool ("
+msgstr "Инструмент("
+
+#: gui/recipes_panel.lua
+msgid "Will be crafted @1 times"
+msgstr "Будет изготовлен @1 раз"
+
+#: gui/recipes_panel.lua
+msgid "or"
+msgstr "или"
+
+#: gui/recipes_panel.lua
+msgid "will not be consumed"
+msgstr "не будет потерян"
+
+#: gui/station_FS.lua
+msgid "Crafted by: @1"
+msgstr "Создатель: @1"
+
+#: gui/station_FS.lua
+msgid "Flat, clear Surface"
+msgstr "Плоская, свободная поверхность"
+
+#: gui/station_FS.lua
+msgid "You are using: @1"
+msgstr "Вы используете: @1"
+
+#: gui/tools_and_types.lua
+msgid "Tool used"
+msgstr "Инструмент"
+
+# in commented code
+#~ msgid "Ingredients"
+#~ msgstr "Ингридиенты"
+
+# formerly used as a unit
+#~ msgid "Pot"
+#~ msgstr "Горшок"

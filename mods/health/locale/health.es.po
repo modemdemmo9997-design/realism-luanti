@@ -1,0 +1,188 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 17:13+0200\n"
+"PO-Revision-Date: 2026-10-07 13:40+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: effects/drunk.lua
+msgid "Drunk"
+msgstr "Beod@"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(extreme)"
+msgstr "(extremo)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(mild)"
+msgstr "(leve)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(moderate)"
+msgstr "(moderado)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(severe)"
+msgstr "(severo)"
+
+#: effects/dust_fever.lua
+msgid "Dust Fever"
+msgstr "Fiebre de Polvo"
+
+#: effects/food_poisoning.lua
+msgid "Food poisoning"
+msgstr "Intoxicación alimentaria"
+
+#: effects/fungal_infection.lua
+msgid "Fungal Infection"
+msgstr "Micosis"
+
+#: effects/hangover.lua
+msgid "Hangover"
+msgstr "Resaca"
+
+#: effects/hepatotoxicity.lua
+msgid "Hepatotoxicity"
+msgstr "Hepatoxicidad"
+
+#: effects/metastim.lua
+msgid "Meta-stim"
+msgstr "Meta-estimulado"
+
+#: effects/neurotoxicity.lua
+msgid "Neurotoxicity"
+msgstr "Neurotoxicidad"
+
+#: effects/parasites.lua
+msgid "Intestinal Parasites"
+msgstr "Parásitos Intestinales"
+
+#: effects/photosensitivity.lua
+msgid "Photosensitivity"
+msgstr "Fotosensibilidad"
+
+#: effects/tiku_high.lua
+msgid "Tiku High"
+msgstr "Dopado con Tiku"
+
+#: food.lua
+msgid "This is inedible."
+msgstr "Esto no es comestible."
+
+#: food.lua
+msgid "Eat"
+msgstr "Comer"
+
+#: health_states.lua
+msgid "Hypothermia"
+msgstr "Hipotermia"
+
+#: health_states.lua
+msgid "Hyperthermia"
+msgstr "Hipertermia"
+
+#: health_states.lua
+msgid "Exhausted"
+msgstr "Exhaust@"
+
+#: health_states.lua
+msgid "Weary"
+msgstr "Agotad@"
+
+#: health_states.lua
+msgid "Tired"
+msgstr "Cansad@"
+
+#: health_states.lua
+msgid "Well-rested"
+msgstr "Bien descansad@"
+
+#: health_states.lua
+msgid "Emaciated"
+msgstr ""
+
+#: health_states.lua
+msgid "Starving"
+msgstr "Famélic@"
+
+#: health_states.lua
+msgid "Thin"
+msgstr "Delgado"
+
+#: health_states.lua
+msgid "Well-fed"
+msgstr "Bien alimentado"
+
+#: health_states.lua
+msgid "Dying of thirst"
+msgstr "Muriendo de sed"
+
+#: health_states.lua
+msgid "Parched"
+msgstr ""
+
+#: health_states.lua
+msgid "Very thirsty"
+msgstr "Muy sediento"
+
+#: health_states.lua
+msgid "Thirsty"
+msgstr "Sediento"
+
+#: health_states.lua
+msgid "Resting"
+msgstr "Descansando"
+
+#: health_states.lua
+msgid "(Shivering)"
+msgstr "(Tiritando)"
+
+#: health_states.lua
+msgid "poorly"
+msgstr "malamente"
+
+#: health_states.lua
+msgid "(Sweating)"
+msgstr "(Sudando)"
+
+#: health_states.lua
+msgid "comfortably"
+msgstr "confortablemente"
+
+#~ msgid "Caveman in ice"
+#~ msgstr "Cavernícola en hielo"
+
+#~ msgid "Frozen"
+#~ msgstr "Helad@"
+
+#~ msgid "Frostbitten"
+#~ msgstr "Congelad@"
+
+#~ msgid "Chilled"
+#~ msgstr "Frí@"
+
+#~ msgid "Too warm"
+#~ msgstr "Demasiado caliente"
+
+#~ msgid "Heat stroke"
+#~ msgstr "Golpe de calor"
+
+#~ msgid "Cooked"
+#~ msgstr "Cocinad@"
+
+#~ msgid "Bones and ash"
+#~ msgstr "Huesos y ceniza"
+
+#~ msgid "body temp"
+#~ msgstr "temp. corporal"

@@ -1,0 +1,119 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-14 23:28+0200\n"
+"PO-Revision-Date: 2026-10-14 23:11+0200\n"
+"Last-Translator: Algor3 <Algor3@noreply.codeberg.org>\n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. TR: @1: either "" or "useless "; @2: plant name; @3: treatment
+#. ex: "useless bundle of Damo, untreated"
+#: dyes.lua
+msgid "@1bundle of @2, @3"
+msgstr "@1bündel aus @2, @3"
+
+#: dyes.lua
+msgid "Bundle of plants"
+msgstr "Pflanzenbündel"
+
+#. TR: a button text - dumping content of a dye pot
+#: dyes.lua
+msgid "Dump"
+msgstr "Abladen"
+
+#: dyes.lua
+msgid "Dump the dye from the pot?"
+msgstr "Farbe aus der Krug schütten?"
+
+#: dyes.lua
+msgid "Dye Pot"
+msgstr "Farbenkrug"
+
+#: dyes.lua
+msgid "Dyer's Table"
+msgstr "Farbenmachertisch"
+
+#: dyes.lua
+msgid ""
+"Dyer's Table\n"
+"(Used to create dyes)"
+msgstr ""
+"Farbenmachertisch\n"
+"(Zur Farbherstellung verwendet)"
+
+#: dyes.lua
+msgid "Treated bundle of plants"
+msgstr "Behandeltes Pflanzenbündel"
+
+#: dyes.lua
+msgid "black dye"
+msgstr "schwarzer Farbstoff"
+
+#: dyes.lua
+msgid "blue dye"
+msgstr "blauer Farbstoff"
+
+#: dyes.lua
+msgid "crimson dye"
+msgstr "orangeroter Farbstoff"
+
+#: dyes.lua
+msgid "green dye"
+msgstr "grüner Farbstoff"
+
+#: dyes.lua
+msgid "indigo dye"
+msgstr "Indigo"
+
+#: dyes.lua
+msgid "red dye"
+msgstr "roter Farbstoff"
+
+#. TR: replaces "@3" in "@1bundle of @2, @3"
+#: dyes.lua
+msgid "treated by burning"
+msgstr "behandelt mit Verbrennung"
+
+#. TR: replaces "@3" in "@1bundle of @2, @3"
+#: dyes.lua
+msgid "treated by cooking"
+msgstr "behandelt mit Sieden"
+
+#. TR: replaces "@3" in "@1bundle of @2, @3"
+#: dyes.lua
+msgid "treated by soaking"
+msgstr "behandelt mit Wässerung"
+
+#. TR: replaces "@3" in "@1bundle of @2, @3"
+#: dyes.lua
+msgid "untreated"
+msgstr "unbehandeltes"
+
+#. TR: replaces "@1" in "@1bundle of @2, @3"
+#. ex: "useless bundle of Damo, untreated"
+#: dyes.lua
+msgid "useless "
+msgstr "nutzloses "
+
+#: dyes.lua
+msgid "yellow dye"
+msgstr "gelber Farbstoff"
+
+#. TR: item description - Fermenting ... Dough
+#. ex: "Fermenting Maraka Dough"
+#: fermentation.lua
+msgid "Fermenting @1"
+msgstr "Fermentierender @1"
+
+#. TR: @1: name of microbes; @2: thing to which microbes have been added
+#. ex: "Ikippe Yeast added to the Maraka Dough"
+#: microbial.lua
+msgid "@1 added to the @2"
+msgstr "@1 zu @2 hinzugefügt"

@@ -1,0 +1,4537 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-18 18:12+0200\n"
+"PO-Revision-Date: 2026-09-29 02:42+0200\n"
+"Last-Translator: lili36 <lili36@noreply.codeberg.org>\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Conventional"
+msgstr "обычный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Conventional"
+msgstr "обычный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unconventional"
+msgstr "нетрадиционный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Unconventional"
+msgstr "нетрадиционный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Practical"
+msgstr "практичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Practical"
+msgstr "практичный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Imaginative"
+msgstr "воображаемый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Imaginative"
+msgstr "воображаемый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unadventurous"
+msgstr "неприхотливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Unadventurous"
+msgstr "неприхотливый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Adventurous"
+msgstr "авантюрный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Adventurous"
+msgstr "авантюрный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Traditional"
+msgstr "традиционный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Traditional"
+msgstr "традиционный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Rebellious"
+msgstr "бунтарь"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Rebellious"
+msgstr "бунтарь"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Organized"
+msgstr "организованный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Organized"
+msgstr "организованный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Disorganized"
+msgstr "дезорганизованный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Disorganized"
+msgstr "дезорганизованный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Goal-driven"
+msgstr "целеустремленный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Goal-driven"
+msgstr "целеустремленный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Impulsive"
+msgstr "импульсивный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Impulsive"
+msgstr "импульсивный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Dutiful"
+msgstr "послушный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Dutiful"
+msgstr "послушный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Careless"
+msgstr "небрежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Careless"
+msgstr "небрежный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Precise"
+msgstr "точный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Precise"
+msgstr "точный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Slapdash"
+msgstr "небрежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Slapdash"
+msgstr "небрежный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Shy"
+msgstr "застенчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Shy"
+msgstr "застенчивый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Gregarious"
+msgstr "разговорчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Gregarious"
+msgstr "разговорчивый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Quiet"
+msgstr "тихий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Quiet"
+msgstr "тихий"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Outgoing"
+msgstr "общительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Outgoing"
+msgstr "общительный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Withdrawn"
+msgstr "замкнутый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Withdrawn"
+msgstr "замкнутый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Sociable"
+msgstr "коммуникабельный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Sociable"
+msgstr "коммуникабельный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Reserved"
+msgstr "сдержанный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Reserved"
+msgstr "сдержанный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Expressive"
+msgstr "экспрессивный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Expressive"
+msgstr "экспрессивный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Pleasant"
+msgstr "приятный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Pleasant"
+msgstr "приятный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Argumentative"
+msgstr "спорный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Argumentative"
+msgstr "спорный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Good-natured"
+msgstr "добродушный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Good-natured"
+msgstr "добродушный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Critical"
+msgstr "критичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Critical"
+msgstr "критичный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Soft-hearted"
+msgstr "мягкосердечный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Soft-hearted"
+msgstr "мягкосердечный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Suspicious"
+msgstr "подозрительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Suspicious"
+msgstr "подозрительный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Gullible"
+msgstr "доверчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Gullible"
+msgstr "доверчивый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Cynical"
+msgstr "циничныйu"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Cynical"
+msgstr "циничный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Calm"
+msgstr "спокойный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Calm"
+msgstr "спокойный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Neurotic"
+msgstr "нервный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Neurotic"
+msgstr "нервный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Steady"
+msgstr "стабильный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Steady"
+msgstr "стабильный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Unstable"
+msgstr "нестабильный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Unstable"
+msgstr "нестабильный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Self-satisfied"
+msgstr "самоудовлетворенный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Self-satisfied"
+msgstr "самоудовлетворенный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Moody"
+msgstr "унылый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Moody"
+msgstr "унылый"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Complacent"
+msgstr "самодовольный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Complacent"
+msgstr "самодовольный"
+
+#: bio_gen.lua
+msgctxt "male"
+msgid "Paranoid"
+msgstr "параноидальный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "Paranoid"
+msgstr "параноидальный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "courageous"
+msgstr "мужественный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "courageous"
+msgstr "мужественный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "temperate"
+msgstr "умеренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "temperate"
+msgstr "умеренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "charitable"
+msgstr "благотворительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "charitable"
+msgstr "благотворительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "extravagant"
+msgstr "экстравагантный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "extravagant"
+msgstr "экстравагантный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "magnanimous"
+msgstr "великодушный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "magnanimous"
+msgstr "великодушный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "patient"
+msgstr "терпеливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "patient"
+msgstr "терпеливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "honest"
+msgstr "честный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "honest"
+msgstr "честный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "witty"
+msgstr "остроумный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "witty"
+msgstr "остроумный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "friendly"
+msgstr "дружелюбный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "friendly"
+msgstr "дружелюбный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "modest"
+msgstr "скромный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "modest"
+msgstr "скромный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "just"
+msgstr "просто"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "just"
+msgstr "просто"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "ambitious"
+msgstr "амбициозный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "ambitious"
+msgstr "амбициозный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "assertive"
+msgstr "напористый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "assertive"
+msgstr "напористый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "benevolent"
+msgstr "доброжелательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "benevolent"
+msgstr "доброжелательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "brave"
+msgstr "храбрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "brave"
+msgstr "храбрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "caring"
+msgstr "заботливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "caring"
+msgstr "заботливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "chaste"
+msgstr "целомудренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "chaste"
+msgstr "целомудренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "cautious"
+msgstr "осторожный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "cautious"
+msgstr "осторожный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "fastidious"
+msgstr "привередливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "fastidious"
+msgstr "привередливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "committed"
+msgstr "преданный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "committed"
+msgstr "преданный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "compassionate"
+msgstr "сострадательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "compassionate"
+msgstr "сострадательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "confident"
+msgstr "уверенный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "confident"
+msgstr "уверенный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "considerate"
+msgstr "внимательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "considerate"
+msgstr "внимательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "contented"
+msgstr "довольный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "contented"
+msgstr "довольный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "cooperative"
+msgstr "кооперативный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "cooperative"
+msgstr "кооперативный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "courteous"
+msgstr "вежливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "courteous"
+msgstr "вежливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "creative"
+msgstr "творческий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "creative"
+msgstr "творческий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "curious"
+msgstr "любопытный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "curious"
+msgstr "любопытный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "defiant"
+msgstr "вызывающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "defiant"
+msgstr "вызывающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "dependable"
+msgstr "надежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "dependable"
+msgstr "надежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "determined"
+msgstr "решительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "determined"
+msgstr "решительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "devoted"
+msgstr "преданный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "devoted"
+msgstr "преданный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "diligent"
+msgstr "прилежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "diligent"
+msgstr "прилежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "discerning"
+msgstr "проницательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "discerning"
+msgstr "проницательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "discrete"
+msgstr "разборчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "discrete"
+msgstr "разборчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "disciplined"
+msgstr "дисциплинированный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "disciplined"
+msgstr "дисциплинированный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "eloquent"
+msgstr "красноречивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "eloquent"
+msgstr "красноречивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "empathic"
+msgstr "эмпатический"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "empathic"
+msgstr "эмпатический"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "enthusiastic"
+msgstr "восторженный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "enthusiastic"
+msgstr "восторженный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "faithful"
+msgstr "верный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "faithful"
+msgstr "верный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "flexible"
+msgstr "гибкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "flexible"
+msgstr "гибкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "focused"
+msgstr "сосредоточенный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "focused"
+msgstr "сосредоточенный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "tolerant"
+msgstr "терпимый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "tolerant"
+msgstr "терпимый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "forgiving"
+msgstr "прощающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "forgiving"
+msgstr "прощающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "strong"
+msgstr "сильный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "strong"
+msgstr "сильный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "frugal"
+msgstr "экономный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "frugal"
+msgstr "экономный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "gentle"
+msgstr "нежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "gentle"
+msgstr "нежный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "graceful"
+msgstr "изящный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "graceful"
+msgstr "изящный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "grateful"
+msgstr "благодарный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "grateful"
+msgstr "благодарный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "helpful"
+msgstr "полезный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "helpful"
+msgstr "полезный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "honorable"
+msgstr "благородный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "honorable"
+msgstr "благородный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "hopeful"
+msgstr "надеющийся"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "hopeful"
+msgstr "надеющийся"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "humble"
+msgstr "скромный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "humble"
+msgstr "скромный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "comical"
+msgstr "комичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "comical"
+msgstr "комичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "idealistic"
+msgstr "идеалистичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "idealistic"
+msgstr "идеалистичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "virtuous"
+msgstr "добродетельный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "virtuous"
+msgstr "добродетельный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "impartial"
+msgstr "беспристрастный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "impartial"
+msgstr "беспристрастный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "industrious"
+msgstr "трудолюбивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "industrious"
+msgstr "трудолюбивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "innocent"
+msgstr "невинный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "innocent"
+msgstr "невинный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "joyful"
+msgstr "радостный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "joyful"
+msgstr "радостный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "kind"
+msgstr "добрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "kind"
+msgstr "добрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "knowledgeable"
+msgstr "знающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "knowledgeable"
+msgstr "знающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "loving"
+msgstr "любящий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "loving"
+msgstr "любящий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "loyal"
+msgstr "верный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "loyal"
+msgstr "верный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "noble"
+msgstr "благородный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "noble"
+msgstr "благородный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "dignified"
+msgstr "достойный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "dignified"
+msgstr "достойный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "merciful"
+msgstr "милосердный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "merciful"
+msgstr "милосердный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "moderate"
+msgstr "умеренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "moderate"
+msgstr "умеренный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "peaceful"
+msgstr "мирный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "peaceful"
+msgstr "мирный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "persistent"
+msgstr "стойкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "persistent"
+msgstr "стойкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "prudent"
+msgstr "благоразумный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "prudent"
+msgstr "благоразумный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "purposeful"
+msgstr "целеустремлённый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "purposeful"
+msgstr "целеустремлённый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "reliable"
+msgstr "надёжный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "reliable"
+msgstr "надёжный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "resolute"
+msgstr "решительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "resolute"
+msgstr "решительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "resourceful"
+msgstr "находчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "resourceful"
+msgstr "находчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "respectful"
+msgstr "уважительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "respectful"
+msgstr "уважительный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "responsible"
+msgstr "ответственный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "responsible"
+msgstr "ответственный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "reverent"
+msgstr "благоговейный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "reverent"
+msgstr "благоговейный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "righteous"
+msgstr "праведный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "righteous"
+msgstr "праведный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "selfless"
+msgstr "бескорыстный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "selfless"
+msgstr "бескорыстный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "sensitive"
+msgstr "чуткий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "sensitive"
+msgstr "чуткий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "contemplative"
+msgstr "созерцательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "contemplative"
+msgstr "созерцательный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "sincere"
+msgstr "искренний"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "sincere"
+msgstr "искренний"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "sober"
+msgstr "трезвый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "sober"
+msgstr "трезвый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "spontaneous"
+msgstr "спонтанный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "spontaneous"
+msgstr "спонтанный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "steadfast"
+msgstr "непоколебимый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "steadfast"
+msgstr "непоколебимый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "tactful"
+msgstr "тактичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "tactful"
+msgstr "тактичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "thrifty"
+msgstr "бережливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "thrifty"
+msgstr "бережливый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "tough"
+msgstr "крепкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "tough"
+msgstr "крепкий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "tranquil"
+msgstr "спокойный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "tranquil"
+msgstr "спокойный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "trusting"
+msgstr "доверчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "trusting"
+msgstr "доверчивый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "trustworthy"
+msgstr "надёжный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "trustworthy"
+msgstr "надёжный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "understanding"
+msgstr "понимающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "understanding"
+msgstr "понимающий"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "vigorous"
+msgstr "энергичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "vigorous"
+msgstr "энергичный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "wise"
+msgstr "мудрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "wise"
+msgstr "мудрый"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "male"
+msgid "zealous"
+msgstr "ревностный"
+
+#: bio_gen.lua
+#, fuzzy
+msgctxt "female"
+msgid "zealous"
+msgstr "ревностный"
+
+#: bio_gen.lua
+msgid "a good"
+msgstr "хорошую"
+
+#: bio_gen.lua
+msgid "a happy"
+msgstr "счастливую"
+
+#: bio_gen.lua
+msgid "a pleasant"
+msgstr "приятную"
+
+#: bio_gen.lua
+msgid "an enjoyable"
+msgstr "привлекательную"
+
+#: bio_gen.lua
+msgid "a boring"
+msgstr "скучную"
+
+#: bio_gen.lua
+msgid "an uneventful"
+msgstr "неинтересную"
+
+#: bio_gen.lua
+msgid "a mediocre"
+msgstr "посредственную"
+
+#: bio_gen.lua
+msgid "a dull"
+msgstr "тусклую"
+
+#: bio_gen.lua
+msgid "a humdrum"
+msgstr "заурядную"
+
+#: bio_gen.lua
+msgid "a comfortable"
+msgstr "комфортную"
+
+#: bio_gen.lua
+msgid "a satisfied"
+msgstr "довольную"
+
+#: bio_gen.lua
+msgid "a soft"
+msgstr "мягкую"
+
+#: bio_gen.lua
+msgid "an easy"
+msgstr "лёгкую"
+
+#: bio_gen.lua
+msgid "a normal"
+msgstr "нормальную"
+
+#: bio_gen.lua
+msgid "an average"
+msgstr "среднюю"
+
+#: bio_gen.lua
+msgid "an unremarkable"
+msgstr "непримечательную"
+
+#: bio_gen.lua
+msgid "a restricted"
+msgstr "закрытую"
+
+#: bio_gen.lua
+msgid "a narrow-horizoned"
+msgstr "узкогоризонтную"
+
+#: bio_gen.lua
+msgid "a homely"
+msgstr "домашнюю"
+
+#: bio_gen.lua
+msgid "a constricted"
+msgstr "ограниченную"
+
+#: bio_gen.lua
+msgid "a frustrated"
+msgstr "расстроенную"
+
+#: bio_gen.lua
+msgid "an empty"
+msgstr "пустую"
+
+#: bio_gen.lua
+msgid "an unfulfilling"
+msgstr "неудовлетворенную"
+
+#: bio_gen.lua
+msgid "a sorrowful"
+msgstr "печальную"
+
+#: bio_gen.lua
+msgid "a mournful"
+msgstr "скорбную"
+
+#: bio_gen.lua
+msgid "a long-suffering"
+msgstr "многострадальную"
+
+#: bio_gen.lua
+msgid "an overburdened"
+msgstr "перегруженную"
+
+#: bio_gen.lua
+msgid "a hardworking"
+msgstr "трудолюбивую"
+
+#: bio_gen.lua
+msgid "a slave-like"
+msgstr "рабскую"
+
+#: bio_gen.lua
+msgid "a family centred"
+msgstr "семейную"
+
+#: bio_gen.lua
+msgid "a communal"
+msgstr "общинную"
+
+#: bio_gen.lua
+msgid "a self-centred"
+msgstr "эгоцентричную"
+
+#: bio_gen.lua
+msgid "a selfless"
+msgstr "бескорыстную"
+
+#: bio_gen.lua
+msgid "a solitary"
+msgstr "одинокую"
+
+#: bio_gen.lua
+msgid "a low-born"
+msgstr "низкорожденную"
+
+#: bio_gen.lua
+msgid "an aristocratic"
+msgstr "аристократическую"
+
+#: bio_gen.lua
+msgid "a well respected"
+msgstr "уважаемую"
+
+#: bio_gen.lua
+msgid "an upstanding"
+msgstr "достойную"
+
+#: bio_gen.lua
+msgid "a patriotic"
+msgstr "патриотическую"
+
+#: bio_gen.lua
+msgid "an honorable"
+msgstr "благородную"
+
+#: bio_gen.lua
+msgid "a dissipated"
+msgstr "рассеянную"
+
+#: bio_gen.lua
+msgid "a dissolute"
+msgstr "беспутную"
+
+#: bio_gen.lua
+msgid "a slothful"
+msgstr "ленивую"
+
+#: bio_gen.lua
+msgid "an indulgent"
+msgstr "снисходительную"
+
+#: bio_gen.lua
+msgid "a misspent"
+msgstr "расточительную"
+
+#: bio_gen.lua
+msgid "an eccentric"
+msgstr "эксцентричную"
+
+#: bio_gen.lua
+msgid "an oddball"
+msgstr "чудаковатую"
+
+#: bio_gen.lua
+msgid "a strange"
+msgstr "странную"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a bad bargain"
+msgstr "но однажды он заключил плохую сделку"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a bad bargain"
+msgstr "но однажды она заключил плохую сделку"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a deal with the wrong people"
+msgstr "но однажды он заключил сделку не с теми людьми"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a deal with the wrong people"
+msgstr "но однажды она заключил сделку не с теми людьми"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he sold out and got swindled"
+msgstr "но однажды он продался и был обманут"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she sold out and got swindled"
+msgstr "но однажды она продался и был обманут"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was made an offer too good to be true"
+msgstr "но однажды он получил предложение, слишком хорошее, чтобы быть правдой"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was made an offer too good to be true"
+msgstr "но однажды она получил предложение, слишком хорошее, чтобы быть правдой"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw a fantastic opportunity"
+msgstr "но однажды он увидел фантастическую возможность"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw a fantastic opportunity"
+msgstr "но однажды она увидел фантастическую возможность"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a gamble"
+msgstr "но однажды он рискнул"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a gamble"
+msgstr "но однажды она рискнул"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a new way to make a living"
+msgstr "но однажды он нашел новый способ зарабатывать на жизнь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a new way to make a living"
+msgstr "но однажды она нашел новый способ зарабатывать на жизнь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lost all hope"
+msgstr "но однажды он потерял всякую надежду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lost all hope"
+msgstr "но однажды она потерял всякую надежду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell into despair"
+msgstr "но однажды он впал в отчаяние"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell into despair"
+msgstr "но однажды она впал в отчаяние"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a great passion"
+msgstr "но однажды он открыл для себя великую страсть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a great passion"
+msgstr "но однажды она открыл для себя великую страсть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a source of great joy"
+msgstr "но однажды он нашел источник великой радости"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a source of great joy"
+msgstr "но однажды она нашел источник великой радости"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was provoked to anger"
+msgstr "но однажды он был спровоцирован на гнев"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was provoked to anger"
+msgstr "но однажды она был спровоцирован на гнев"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lashed out"
+msgstr "но однажды он разозлился"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lashed out"
+msgstr "но однажды она разозлился"
+
+#: bio_gen.lua
+msgid "until one day he snapped"
+msgstr "но однажды он "
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she snapped"
+msgstr "но однажды она сорвался"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he couldn't take it anymore"
+msgstr "но однажды он не мог больше терпеть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she couldn't take it anymore"
+msgstr "но однажды она не мог больше терпеть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he decided love was dead"
+msgstr "но однажды он решил, что любовь умерла"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she decided love was dead"
+msgstr "но однажды она решил, что любовь умерла"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he felt like the world didn't care"
+msgstr "но однажды он чувствовал, что миру все равно"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she felt like the world didn't care"
+msgstr "но однажды она чувствовал, что миру все равно"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was disgusted by life"
+msgstr "но однажды он испытывал отвращение к жизни"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was disgusted by life"
+msgstr "но однажды она испытывал отвращение к жизни"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he became obsessed"
+msgstr "но однажды он стал одержимым"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she became obsessed"
+msgstr "но однажды она стал одержимым"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he stood up for the truth"
+msgstr "но однажды он отстаивал правду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she stood up for the truth"
+msgstr "но однажды она отстаивал правду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he spoke truth to power"
+msgstr "но однажды он говорил правду властям"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she spoke truth to power"
+msgstr "но однажды она говорил правду властям"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a stand"
+msgstr "но однажды он занял позицию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a stand"
+msgstr "но однажды она занял позицию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he picked a fight with the wrong people"
+msgstr "но однажды он затеял драку не с теми людьми"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she picked a fight with the wrong people"
+msgstr "но однажды она затеял драку не с теми людьми"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he raged against the machine"
+msgstr "но однажды он выступал против машины"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she raged against the machine"
+msgstr "но однажды она выступал против машины"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fought for justice"
+msgstr "но однажды он боролся за справедливость"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fought for justice"
+msgstr "но однажды она боролся за справедливость"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he put everything toward the cause"
+msgstr "но однажды он вкладывал все силы в дело"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she put everything toward the cause"
+msgstr "но однажды она вкладывал все силы в дело"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he rose up against the oppressor"
+msgstr "но однажды он восстал против угнетателя"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she rose up against the oppressor"
+msgstr "но однажды она восстал против угнетателя"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was persecuted by the intolerant"
+msgstr "но однажды он подвергся преследованиям со стороны нетерпимых людей"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was persecuted by the intolerant"
+msgstr "но однажды она подвергся преследованиям со стороны нетерпимых людей"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he refused to conform"
+msgstr "но однажды он отказался соответствовать"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she refused to conform"
+msgstr "но однажды она отказался соответствовать"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he refused to hide anymore"
+msgstr "но однажды он отказался скрываться"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she refused to hide anymore"
+msgstr "но однажды она отказался скрываться"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he chose to live differently"
+msgstr "но однажды он решил жить по-другому"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she chose to live differently"
+msgstr "но однажды она решил жить по-другому"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw things others did not see"
+msgstr "но однажды он видел то, чего не видели другие"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw things others did not see"
+msgstr "но однажды она видел то, чего не видели другие"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he decided not live that way anymore"
+msgstr "но однажды он решил больше так не жить"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she decided not live that way anymore"
+msgstr "но однажды она решил больше так не жить"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he thought life needed shaking up"
+msgstr "но однажды он решил, что жизнь нуждается в переменах"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she thought life needed shaking up"
+msgstr "но однажды она решил, что жизнь нуждается в переменах"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made a few minor changes"
+msgstr "но однажды он сделал несколько незначительных изменений"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made a few minor changes"
+msgstr "но однажды она сделал несколько незначительных изменений"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an epiphany"
+msgstr "но однажды он прозрел"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an epiphany"
+msgstr "но однажды она прозрел"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took up a new hobby"
+msgstr "но однажды он занялся новым хобби"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took up a new hobby"
+msgstr "но однажды она занялся новым хобби"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got in too deep"
+msgstr "но однажды он забрался слишком глубоко"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got in too deep"
+msgstr "но однажды она забрался слишком глубоко"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he chose the wrong path"
+msgstr "но однажды он выбрал неправильный путь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she chose the wrong path"
+msgstr "но однажды она выбрал неправильный путь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he thought no one would notice"
+msgstr "но однажды он думал, что никто не заметит."
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she thought no one would notice"
+msgstr "но однажды она думал, что никто не заметит."
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got caught"
+msgstr "но однажды он попался"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got caught"
+msgstr "но однажды она попался"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got snitched on"
+msgstr "но однажды он настучал"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got snitched on"
+msgstr "но однажды она настучал"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he bungled a sure thing"
+msgstr "но однажды он провалил дело"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she bungled a sure thing"
+msgstr "но однажды она провалил дело"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell on hard times"
+msgstr "но однажды он пережил трудные времена"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell on hard times"
+msgstr "но однажды она пережил трудные времена"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he did what needed to be done"
+msgstr "но однажды он делал то, что нужно было делать"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she did what needed to be done"
+msgstr "но однажды она делал то, что нужно было делать"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he did what it took to feed the family"
+msgstr "но однажды он делал все, чтобы прокормить семью"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she did what it took to feed the family"
+msgstr "но однажды она делал все, чтобы прокормить семью"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he picked the losing side"
+msgstr "но однажды он выбрал сторону проигравших"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she picked the losing side"
+msgstr "но однажды она выбрал сторону проигравших"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he took a chance to grab power"
+msgstr "но однажды он воспользовался шансом захватить власть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she took a chance to grab power"
+msgstr "но однажды она воспользовался шансом захватить власть"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he ended up on the wrong side of history"
+msgstr "но однажды он оказался не на той стороне истории"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she ended up on the wrong side of history"
+msgstr "но однажды она оказался не на той стороне истории"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he offended a powerful man"
+msgstr "но однажды он обидел влиятельного человека"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she offended a powerful man"
+msgstr "но однажды она обидел влиятельного человека"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he offended a powerful woman"
+msgstr "но однажды он обидел влиятельную женщину"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she offended a powerful woman"
+msgstr "но однажды она обидел влиятельную женщину"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he provoked the jealousy a rival"
+msgstr "но однажды он вызвал ревность соперника"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she provoked the jealousy a rival"
+msgstr "но однажды она вызвал ревность соперника"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was just passing by, when"
+msgstr "но однажды он проходил мимо, когда"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was just passing by, when"
+msgstr "но однажды она проходил мимо, когда"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an accident"
+msgstr "но однажды он попал в аварию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an accident"
+msgstr "но однажды она попал в аварию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was mistaken for someone else"
+msgstr "но однажды он был принят за другого человека"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was mistaken for someone else"
+msgstr "но однажды она был принят за другого человека"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was imprisoned on false charges"
+msgstr "но однажды он был заключен в тюрьму по ложному обвинению"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was imprisoned on false charges"
+msgstr "но однажды она был заключен в тюрьму по ложному обвинению"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got caught up in someone else's mess"
+msgstr "но однажды он оказался втянутым в чужие неприятности"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got caught up in someone else's mess"
+msgstr "но однажды она оказался втянутым в чужие неприятности"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he witnessed what was supposed to be a secret"
+msgstr "но однажды он стал свидетелем того, что должно было быть тайной"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she witnessed what was supposed to be a secret"
+msgstr "но однажды она стал свидетелем того, что должно было быть тайной"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he made one bad decision"
+msgstr "но однажды он принял одно неверное решение"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she made one bad decision"
+msgstr "но однажды она принял одно неверное решение"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he said one wrong thing"
+msgstr "но однажды он сказал одну неправильную вещь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she said one wrong thing"
+msgstr "но однажды она сказал одну неправильную вещь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he gave in to temptation"
+msgstr "но однажды он поддался искушению"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she gave in to temptation"
+msgstr "но однажды она поддался искушению"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a momentary lapse of judgement"
+msgstr "но однажды он допустил кратковременный промах в рассуждениях"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a momentary lapse of judgement"
+msgstr "но однажды она допустил кратковременный промах в рассуждениях"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he started something too big"
+msgstr "но однажды он начал что-то слишком большое"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she started something too big"
+msgstr "но однажды она начал что-то слишком большое"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he lost control"
+msgstr "но однажды он потерял контроль"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she lost control"
+msgstr "но однажды она потерял контроль"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he followed bad advice"
+msgstr "но однажды он последовал плохому совету"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she followed bad advice"
+msgstr "но однажды она последовал плохому совету"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had too much to drink"
+msgstr "но однажды он слишком много выпил"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had too much to drink"
+msgstr "но однажды она слишком много выпил"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he learned the truth too late"
+msgstr "но однажды он слишком поздно узнал правду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she learned the truth too late"
+msgstr "но однажды она слишком поздно узнал правду"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he committed a simple indiscretion"
+msgstr "но однажды он совершил простую неосторожность"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she committed a simple indiscretion"
+msgstr "но однажды она совершил простую неосторожность"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a great idea"
+msgstr "но однажды он задумал отличную идею"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a great idea"
+msgstr "но однажды она задумал отличную идею"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he misjudged the situation entirely"
+msgstr "но однажды он совершенно неправильно оценил ситуацию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she misjudged the situation entirely"
+msgstr "но однажды она совершенно неправильно оценил ситуацию"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he fell in love"
+msgstr "но однажды он влюбился"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she fell in love"
+msgstr "но однажды она влюбился"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had an affair"
+msgstr "но однажды он завел роман"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had an affair"
+msgstr "но однажды она завел роман"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he gave up everything for love"
+msgstr "но однажды он отказался от всего ради любви"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she gave up everything for love"
+msgstr "но однажды она отказался от всего ради любви"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a son"
+msgstr "но однажды он родила сына"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a son"
+msgstr "но однажды она родила сына"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a daughter"
+msgstr "но однажды он родила дочь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a daughter"
+msgstr "но однажды она родила дочь"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a long-lost relative"
+msgstr "но однажды он обнаружил давно потерянного родственника"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a long-lost relative"
+msgstr "но однажды она обнаружил давно потерянного родственника"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got mixed up in a love triangle"
+msgstr "но однажды он запутался в любовном треугольнике"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got mixed up in a love triangle"
+msgstr "но однажды она запутался в любовном треугольнике"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he got involved with a travelling magician"
+msgstr "но однажды он связался со странствующим фокусником"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she got involved with a travelling magician"
+msgstr "но однажды она связался со странствующим фокусником"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he met a man with two heads"
+msgstr "но однажды он встретил человека с двумя головами"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she met a man with two heads"
+msgstr "но однажды она встретил человека с двумя головами"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he found a bird that could predict the future"
+msgstr "но однажды он нашел птицу, которая могла предсказывать будущее"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she found a bird that could predict the future"
+msgstr "но однажды она нашел птицу, которая могла предсказывать будущее"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he ate some odd beans"
+msgstr "но однажды он съел несколько странных бобов"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she ate some odd beans"
+msgstr "но однажды она съел несколько странных бобов"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he tried to learn the flute"
+msgstr "но однажды он пытался научиться играть на флейте"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she tried to learn the flute"
+msgstr "но однажды она пытался научиться играть на флейте"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he was given a secret map"
+msgstr "но однажды он получил секретную карту"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she was given a secret map"
+msgstr "но однажды она получил секретную карту"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he discovered a secret chamber"
+msgstr "но однажды он обнаружил секретную камеру"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she discovered a secret chamber"
+msgstr "но однажды она обнаружил секретную камеру"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he saw a ghost"
+msgstr "но однажды он увидел призрака"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she saw a ghost"
+msgstr "но однажды она увидел призрака"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he received a vision from the other side"
+msgstr "но однажды он получил видение с того света"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she received a vision from the other side"
+msgstr "но однажды она получил видение с того света"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he had a dream that explained everything"
+msgstr "но однажды он увидел сон, который все объяснил"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she had a dream that explained everything"
+msgstr "но однажды она увидел сон, который все объяснил"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he built a perpetual-motion machine"
+msgstr "но однажды он построил вечный двигатель"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she built a perpetual-motion machine"
+msgstr "но однажды она построил вечный двигатель"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day he learned the meaning of life"
+msgstr "но однажды он узнал смысл жизни"
+
+#: bio_gen.lua
+#, fuzzy
+msgid "until one day she learned the meaning of life"
+msgstr "но однажды она узнал смысл жизни"
+
+#. TR:
+#. @1 is an adjective (personality)
+#. @2 is a second adjective (personality)
+#. @3 is character's name
+#. @4 is an adjective related to life
+#. @5 is "until one day" + sentence.
+#. Ex:
+#. Gregarious and idealistic,
+#. Frark had lived an uneventful life,
+#. until one day she saw a fantastic opportunity....
+#: bio_gen.lua
+#, fuzzy
+msgid ""
+"\n"
+" @1 and @2,\n"
+" @3 had lived @4 life,\n"
+" @5...."
+msgstr ""
+"\n"
+" @3 @5 человек @1 и @2,\n"
+" который прожил @4 жизнь,\n"
+" @5...."
+
+#: char_tab.lua
+msgid "Health Effects"
+msgstr "Воздействие на здоровье"
+
+#: char_tab.lua
+msgid "Name"
+msgstr "Имя"
+
+#: char_tab.lua
+msgid "Days Survived"
+msgstr "Дней выживания"
+
+#: char_tab.lua
+msgid "Lives"
+msgstr "Жизни"
+
+#: char_tab.lua
+msgid "Biography"
+msgstr "Биография"
+
+#: char_tab.lua
+msgid "Character"
+msgstr "Характер"
+
+#: exile_letter.lua
+msgid "King"
+msgstr "Короля"
+
+#: exile_letter.lua
+msgid "Queen"
+msgstr "Королевы"
+
+#: exile_letter.lua
+msgid "Emperor"
+msgstr "Императора"
+
+#: exile_letter.lua
+msgid "Empress"
+msgstr "Императрицы"
+
+#: exile_letter.lua
+msgid "Exalted Ruler"
+msgstr "Возвышенного правителя"
+
+#: exile_letter.lua
+msgid "Majestic Leader"
+msgstr "Величественного лидера"
+
+#: exile_letter.lua
+msgid "High King"
+msgstr "Верховного короля"
+
+#: exile_letter.lua
+msgid "High Queen"
+msgstr "Верховной королевы"
+
+#: exile_letter.lua
+msgid "Nobles"
+msgstr "Дворян"
+
+#: exile_letter.lua
+msgid "Lords"
+msgstr "Лордов"
+
+#: exile_letter.lua
+msgid "Duke"
+msgstr "Герцога"
+
+#: exile_letter.lua
+msgid "Duchess"
+msgstr "Герцогини"
+
+#: exile_letter.lua
+msgid "Lord"
+msgstr "Лорда"
+
+#: exile_letter.lua
+msgid "Most Highly Exalted Supreme Ruler"
+msgstr "Высокочтимого Верховного Правителя"
+
+#: exile_letter.lua
+msgid "Great Leader"
+msgstr "Великого лидера"
+
+#: exile_letter.lua
+msgid "Golden King"
+msgstr "Золотого короля"
+
+#: exile_letter.lua
+msgid "Jade Queen"
+msgstr "Нефритовой королевы"
+
+#: exile_letter.lua
+msgid "Prince"
+msgstr "Принца"
+
+#: exile_letter.lua
+msgid "Princess"
+msgstr "Принцессы"
+
+#: exile_letter.lua
+msgid "Regent"
+msgstr "Регента"
+
+#: exile_letter.lua
+msgid "Dictator"
+msgstr "Диктатора"
+
+#: exile_letter.lua
+msgid "High Judge"
+msgstr "Высокого судьи"
+
+#: exile_letter.lua
+msgid "Tribunal"
+msgstr "Трибунала"
+
+#: exile_letter.lua
+msgid "Council"
+msgstr "Совета"
+
+#: exile_letter.lua
+msgid "Courts"
+msgstr "Суда"
+
+#: exile_letter.lua
+msgid "Presidium"
+msgstr "Президиума"
+
+#: exile_letter.lua
+msgid "Law Givers"
+msgstr "Законодателей"
+
+#: exile_letter.lua
+msgid "King's Justice"
+msgstr "Королевского правосудия"
+
+#: exile_letter.lua
+msgid "Sheriff"
+msgstr "Шерифа"
+
+#: exile_letter.lua
+msgid "Exarch"
+msgstr "Экзарха"
+
+#: exile_letter.lua
+msgid "Prefect"
+msgstr "Префекта"
+
+#: exile_letter.lua
+msgid "Seneschal"
+msgstr "Сенешаля"
+
+#: exile_letter.lua
+msgid "Brotherhood"
+msgstr "Братства"
+
+#: exile_letter.lua
+msgid "Sisterhood"
+msgstr "Сестринства"
+
+#: exile_letter.lua
+msgid "High Priest"
+msgstr "Верховного жреца"
+
+#: exile_letter.lua
+msgid "High Priestess"
+msgstr "Верховной жрицы"
+
+#: exile_letter.lua
+msgid "Great Prophet"
+msgstr "Великого пророка"
+
+#: exile_letter.lua
+msgid "Anointed One"
+msgstr "Помазанника"
+
+#: exile_letter.lua
+msgid "God King"
+msgstr "Царя-бога"
+
+#: exile_letter.lua
+msgid "Philosopher King"
+msgstr "Короля-философа"
+
+#: exile_letter.lua
+msgid "Seers"
+msgstr "Провидцев"
+
+#: exile_letter.lua
+msgid "Sanctum"
+msgstr "Санктума"
+
+#: exile_letter.lua
+msgid "Order"
+msgstr "Ордена"
+
+#: exile_letter.lua
+msgid "Monks"
+msgstr "Монахов"
+
+#: exile_letter.lua
+msgid "Priests"
+msgstr "Жрецов"
+
+#: exile_letter.lua
+msgid "Priestesses"
+msgstr "Жриц"
+
+#: exile_letter.lua
+msgid "Enlightened Ones"
+msgstr "Просветленных"
+
+#: exile_letter.lua
+msgid "Great Sage"
+msgstr "Великих мудрецов"
+
+#: exile_letter.lua
+msgid "Shaman"
+msgstr "Шамана"
+
+#: exile_letter.lua
+msgid "Elders"
+msgstr "Старейшин"
+
+#: exile_letter.lua
+msgid "Wise Ones"
+msgstr "Мудрых людей"
+
+#: exile_letter.lua
+msgid "Clan Council"
+msgstr "Совета клана"
+
+#: exile_letter.lua
+msgid "Tribal Chiefs"
+msgstr "Вождей племени"
+
+#: exile_letter.lua
+msgid "Great Chieftain"
+msgstr "Великого вождя"
+
+#: exile_letter.lua
+msgid "United Clans"
+msgstr "Объединенных кланов"
+
+#: exile_letter.lua
+msgid "Wise Man"
+msgstr "Мудрого мужчины"
+
+#: exile_letter.lua
+msgid "Wise Woman"
+msgstr "Мудрой женщины"
+
+#: exile_letter.lua
+msgid "Citizenry"
+msgstr "Граждан"
+
+#: exile_letter.lua
+msgid "People"
+msgstr "Народа"
+
+#: exile_letter.lua
+msgid "Senate"
+msgstr "Сената"
+
+#: exile_letter.lua
+msgid "Consul"
+msgstr "Консула"
+
+#: exile_letter.lua
+msgid "Senators"
+msgstr "Сенаторов"
+
+#: exile_letter.lua
+msgid "Assembly"
+msgstr "Собрания"
+
+#: exile_letter.lua
+msgid "Chief Minister"
+msgstr "Главного министра"
+
+#: exile_letter.lua
+msgid "City State"
+msgstr "Города-штата"
+
+#: exile_letter.lua
+msgid "Empire"
+msgstr "Империи"
+
+#: exile_letter.lua
+msgid "Kingdom"
+msgstr "Королевства"
+
+#: exile_letter.lua
+msgid "Principality"
+msgstr "Княжества"
+
+#: exile_letter.lua
+msgid "Duchy"
+msgstr "Герцогства"
+
+#: exile_letter.lua
+msgid "Republic"
+msgstr "Республики"
+
+#: exile_letter.lua
+msgid "League"
+msgstr "Лиги"
+
+#: exile_letter.lua
+msgid "Confederation"
+msgstr "Конфедерации"
+
+#: exile_letter.lua
+msgid "Federation"
+msgstr "Федерации"
+
+#: exile_letter.lua
+msgid "Alliance"
+msgstr "Альянса"
+
+#: exile_letter.lua
+msgid "Coalition"
+msgstr "Коалиции"
+
+#: exile_letter.lua
+msgid "Nation"
+msgstr "Нации"
+
+#: exile_letter.lua
+msgid "Clan"
+msgstr "Клана"
+
+#: exile_letter.lua
+msgid "Chiefdom"
+msgstr "Вождества"
+
+#: exile_letter.lua
+msgid "Tribe"
+msgstr "Племени"
+
+#: exile_letter.lua
+msgid "Monastic Order"
+msgstr "Монашеского ордена"
+
+#: exile_letter.lua
+msgid "Merchant Republic"
+msgstr "Купеческой республики"
+
+#: exile_letter.lua
+msgid "Theocracy"
+msgstr "Теократии"
+
+#: exile_letter.lua
+msgid "Generals"
+msgstr "Генералов"
+
+#: exile_letter.lua
+msgid "Champion"
+msgstr "Чемпионов"
+
+#: exile_letter.lua
+msgid "Mighty Warriors"
+msgstr "Могучих воинов"
+
+#: exile_letter.lua
+msgid "Admirals"
+msgstr "Адмиралов"
+
+#: exile_letter.lua
+msgid "Legion"
+msgstr "Легионов"
+
+#: exile_letter.lua
+msgid "Commander"
+msgstr "Командиров"
+
+#: exile_letter.lua
+msgid "Commandant"
+msgstr "Комендантов"
+
+#: exile_letter.lua
+msgid "Warlord"
+msgstr "Военачальников"
+
+#: exile_letter.lua
+msgid "Pirates"
+msgstr "Пиратов"
+
+#: exile_letter.lua
+msgid "Bandits"
+msgstr "Разбойников"
+
+#: exile_letter.lua
+msgid "Company"
+msgstr "Компании"
+
+#: exile_letter.lua
+msgid "Horde"
+msgstr "Орды"
+
+#: exile_letter.lua
+msgid "Liberators"
+msgstr "Освободителей"
+
+#: exile_letter.lua
+msgid "Destroyers"
+msgstr "Разрушителей"
+
+#: exile_letter.lua
+msgid "All Seeing Eye"
+msgstr "Всевидящего глаза"
+
+#: exile_letter.lua
+msgid "Old Children"
+msgstr "Старых детей"
+
+#: exile_letter.lua
+msgid "Spectre"
+msgstr "Спектров"
+
+#: exile_letter.lua
+msgid "Dragon King"
+msgstr "Короля драконов"
+
+#: exile_letter.lua
+msgid "Seven Hands"
+msgstr "Семирукого"
+
+#: exile_letter.lua
+msgid "Imperial Phlogistonist"
+msgstr "Имперского флогистониста"
+
+#: exile_letter.lua
+msgid "Sacred Snake-god"
+msgstr "Священного бога-змея"
+
+#: exile_letter.lua
+msgid "Eternal Pyramid"
+msgstr "Вечной пирамиды"
+
+#: exile_letter.lua
+msgid "Towering Tree"
+msgstr "Башенного дерева"
+
+#: exile_letter.lua
+msgid "Viridian Magister"
+msgstr "Виридианского Магистра"
+
+#: exile_letter.lua
+msgid "Thousand-tongued All-speaker"
+msgstr "Тысячеязыкого Вседержителя"
+
+#: exile_letter.lua
+msgid "treason"
+msgstr "измену"
+
+#: exile_letter.lua
+msgid "betrayal"
+msgstr "предательство"
+
+#: exile_letter.lua
+msgid "murder"
+msgstr "убийство"
+
+#: exile_letter.lua
+msgid "heresy"
+msgstr "ересь"
+
+#: exile_letter.lua
+msgid "blasphemy"
+msgstr "богохульство"
+
+#: exile_letter.lua
+msgid "regicide"
+msgstr "цареубийство"
+
+#: exile_letter.lua
+msgid "conspiracy"
+msgstr "заговор"
+
+#: exile_letter.lua
+msgid "kidnapping"
+msgstr "похищение"
+
+#: exile_letter.lua
+msgid "corruption"
+msgstr "коррупцию"
+
+#: exile_letter.lua
+msgid "abduction"
+msgstr "похищение"
+
+#: exile_letter.lua
+msgid "subversion"
+msgstr "диверсию"
+
+#: exile_letter.lua
+msgid "mutiny"
+msgstr "мятеж"
+
+#: exile_letter.lua
+msgid "rebellion"
+msgstr "восстание"
+
+#: exile_letter.lua
+msgid "usurpation"
+msgstr "узурпацию"
+
+#: exile_letter.lua
+msgid "espionage"
+msgstr "шпионаж"
+
+#: exile_letter.lua
+msgid "sabotage"
+msgstr "саботаж"
+
+#: exile_letter.lua
+msgid "treachery"
+msgstr "предательство"
+
+#: exile_letter.lua
+msgid "sedition"
+msgstr "мятеж"
+
+#: exile_letter.lua
+msgid "leading the youth astray"
+msgstr "сбивание молодежи с пути"
+
+#: exile_letter.lua
+msgid "smuggling contraband"
+msgstr "доставку контрабанды"
+
+#: exile_letter.lua
+msgid "vagabondage"
+msgstr "бродяжничество"
+
+#: exile_letter.lua
+msgid "banditry"
+msgstr "бандитизм"
+
+#: exile_letter.lua
+msgid "piracy absent a letter of marque"
+msgstr "пиратство, без каперского свидетельства"
+
+#: exile_letter.lua
+msgid "drunkenness"
+msgstr "пьянство"
+
+#: exile_letter.lua
+msgid "sinful living"
+msgstr "греховная жизнь"
+
+#: exile_letter.lua
+msgid "rabble rousing"
+msgstr "буйный разгул"
+
+#: exile_letter.lua
+msgid "inciting violence"
+msgstr "подстрекательство к насилию"
+
+#: exile_letter.lua
+msgid "unspeakable acts"
+msgstr "невыразимые поступки"
+
+#: exile_letter.lua
+msgid "that of which we shall not speak"
+msgstr "то, о чем мы не будем говорить"
+
+#: exile_letter.lua
+msgid "endangering the survival of our people"
+msgstr "поступок ставящий под угрозу выживание нашего народа"
+
+#: exile_letter.lua
+msgid "causing the great tragedy that befell us"
+msgstr "поступок поставивший под угрозу выживание нашего народа, повлекший великую трагедию, постигшую нас"
+
+#: exile_letter.lua
+msgid "refusing to partake in the sacred rituals"
+msgstr "отказ от участия в священных ритуалах"
+
+#: exile_letter.lua
+msgid "shameless acts"
+msgstr "бесстыдные поступки"
+
+#: exile_letter.lua
+msgid "willful sloth"
+msgstr "умышленную лень"
+
+#: exile_letter.lua
+msgid "preaching foreign gods"
+msgstr "проповедь чужих богов"
+
+#: exile_letter.lua
+msgid "gross vanity"
+msgstr "грубое тщеславие"
+
+#: exile_letter.lua
+msgid "wickedness"
+msgstr "нечестие"
+
+#: exile_letter.lua
+msgid "assassination of one who was high-born"
+msgstr "убийство высокопоставленного лица"
+
+#: exile_letter.lua
+msgid "sharing secrets with foreign powers"
+msgstr "обмен секретами с иностранными державами"
+
+#: exile_letter.lua
+msgid "black magic"
+msgstr "чёрную магия"
+
+#: exile_letter.lua
+msgid "witchcraft afflicting the fertility of our crops"
+msgstr "колдовство, нарушающее плодородие наших посевов"
+
+#: exile_letter.lua
+msgid "placing curses upon the innocent"
+msgstr "наложение проклятий на невинных"
+
+#: exile_letter.lua
+msgid "shameful conduct"
+msgstr "постыдное поведение"
+
+#: exile_letter.lua
+msgid "cowardice in the face of glory"
+msgstr "трусость перед лицом славы"
+
+#: exile_letter.lua
+msgid "tax evasion"
+msgstr "уклонение от уплаты налогов"
+
+#: exile_letter.lua
+msgid "abusing their station for personal gain"
+msgstr "злоупотребление своим положением ради личной выгоды"
+
+#: exile_letter.lua
+msgid "desecration of holy relics"
+msgstr "осквернение святых реликвий"
+
+#: exile_letter.lua
+msgid "subverting the course of justice"
+msgstr "подрыв правосудия"
+
+#: exile_letter.lua
+msgid "robbery"
+msgstr "грабеж"
+
+#: exile_letter.lua
+msgid "attempted murder"
+msgstr "покушение на убийство"
+
+#: exile_letter.lua
+msgid "grave robbing"
+msgstr "ограбление могилы"
+
+#: exile_letter.lua
+msgid "cruelty to animals"
+msgstr "жестокое обращение с животными"
+
+#: exile_letter.lua
+msgid "eating forbidden foods"
+msgstr "употребление запрещенных продуктов"
+
+#: exile_letter.lua
+msgid "embezzlement"
+msgstr "растрату"
+
+#: exile_letter.lua
+msgid "questioning the gloriousness of our ways"
+msgstr "сомнение в прославленности наших путей"
+
+#: exile_letter.lua
+msgid "bearing false witness"
+msgstr "лжесвидетельство"
+
+#: exile_letter.lua
+msgid "deception of those who must be obeyed"
+msgstr "обман тех, кому следует повиноваться"
+
+#: exile_letter.lua
+msgid "fraud"
+msgstr "мошенничество"
+
+#: exile_letter.lua
+msgid "fakery"
+msgstr "подделку"
+
+#: exile_letter.lua
+msgid "consorting with disreputables"
+msgstr "общение с непорядочными людьми"
+
+#: exile_letter.lua
+msgid "trespassing upon the tall tower"
+msgstr "вторжение в высокую башню"
+
+#: exile_letter.lua
+msgid "poaching on royal lands"
+msgstr "браконьерство на королевских землях"
+
+#: exile_letter.lua
+msgid "impersonation of an official"
+msgstr "выдачу себя за официальное лицо"
+
+#: exile_letter.lua
+msgid "insulting our great leaders"
+msgstr "оскорбление наших великих лидеров"
+
+#: exile_letter.lua
+msgid "disobedience toward rightful authority"
+msgstr "неповиновение законной власти"
+
+#: exile_letter.lua
+msgid "dealing in harmful potions"
+msgstr "торговлю вредными зельями"
+
+#: exile_letter.lua
+msgid "pickpocketing pious pilgrims"
+msgstr "грабеж благочестивых паломников"
+
+#: exile_letter.lua
+msgid "possession of stolen goods"
+msgstr "владение крадеными вещами"
+
+#: exile_letter.lua
+msgid "rioting"
+msgstr "бунт"
+
+#: exile_letter.lua
+msgid "racketeering"
+msgstr "рэкет"
+
+#: exile_letter.lua
+msgid "arson"
+msgstr "поджог"
+
+#: exile_letter.lua
+msgid "soliciting assassins to commit murder"
+msgstr "подстрекательство убийц к совершению убийства"
+
+#: exile_letter.lua
+msgid "stealing livestock"
+msgstr "кражу скота"
+
+#: exile_letter.lua
+msgid "usury"
+msgstr "ростовщичество"
+
+#: exile_letter.lua
+msgid "aspirations to tyranny"
+msgstr "стремление к тирании"
+
+#: exile_letter.lua
+msgid "improper ambition"
+msgstr "неподобающее честолюбие"
+
+#: exile_letter.lua
+msgid "failing to venerate the gods"
+msgstr "непочитание богов"
+
+#: exile_letter.lua
+msgid "vandalism"
+msgstr "вандализм"
+
+#: exile_letter.lua
+msgid "abidingly uncouth comportment"
+msgstr "постоянное нелюдимое поведение"
+
+#: exile_letter.lua
+msgid "adopting barbarian customs"
+msgstr "принятие варварских обычаев"
+
+#: exile_letter.lua
+msgid "speaking a forbidden tongue"
+msgstr "разговоры на запрещенном языке"
+
+#: exile_letter.lua
+msgid "harassment"
+msgstr "притеснение"
+
+#: exile_letter.lua
+msgid "forgery"
+msgstr "подлог"
+
+#: exile_letter.lua
+msgid "bribery"
+msgstr "взяточничество"
+
+#: exile_letter.lua
+msgid "forsaking our ancestors"
+msgstr "оставление наших предков"
+
+#: exile_letter.lua
+msgid "mocking all that is good"
+msgstr "насмешку над всем хорошим"
+
+#: exile_letter.lua
+msgid "stubborn foolishness"
+msgstr "упрямую глупость"
+
+#: exile_letter.lua
+msgid "persistent idiocy"
+msgstr "стойкий идиотизм"
+
+#: exile_letter.lua
+msgid "failure to exercise one's duty"
+msgstr "неисполнение своего долга"
+
+#: exile_letter.lua
+msgid "disregard of honor"
+msgstr "пренебрежение честью"
+
+#: exile_letter.lua
+msgid "breaking the faith"
+msgstr "нарушение веры"
+
+#: exile_letter.lua
+msgid "touching the forbidden"
+msgstr "прикосновение к запретному"
+
+#: exile_letter.lua
+msgid "seeking banned knowledge"
+msgstr "поиск запретных знаний"
+
+#: exile_letter.lua
+msgid "slander"
+msgstr "клевета"
+
+#: exile_letter.lua
+msgid "rejecting common sense"
+msgstr "отказ от здравого смысла"
+
+#: exile_letter.lua
+msgid "failing to appear for military service"
+msgstr "неявку на военную службу"
+
+#: exile_letter.lua
+msgid "hoarding food during famine"
+msgstr "запасение едой во время голода"
+
+#: exile_letter.lua
+msgid "befouling the good reputation of our people"
+msgstr "порчу доброй репутации нашего народа"
+
+#: exile_letter.lua
+msgid "sowing discord among the populace"
+msgstr "сеяние раздора среди населения"
+
+#: exile_letter.lua
+msgid "sleeping with unclean creatures"
+msgstr "сон с нечистыми существами"
+
+#: exile_letter.lua
+msgid "violating the chastity of the priesthood"
+msgstr "нарушение целомудрия священства"
+
+#: exile_letter.lua
+msgid "marrying outside their caste"
+msgstr "женитьбу вне своей касты"
+
+#: exile_letter.lua
+msgid "cheating at dice"
+msgstr "обман при игре в кости"
+
+#: exile_letter.lua
+msgid "gardening without a permit"
+msgstr "садоводство без разрешения"
+
+#: exile_letter.lua
+msgid "stealing priceless art"
+msgstr "кражу бесценных произведений искусства"
+
+#: exile_letter.lua
+msgid "aiding an adulterous princess"
+msgstr "помощь прелюбодействующей принцессе"
+
+#: exile_letter.lua
+msgid "leading an unauthorised military campaign"
+msgstr "ведение несанкционированной военной кампании"
+
+#: exile_letter.lua
+msgid "claiming that the world is round"
+msgstr "утверждение, что мир круглый"
+
+#: exile_letter.lua
+msgid "claiming that the world is not round"
+msgstr "утверждение, что мир не круглый"
+
+#: exile_letter.lua
+msgid "promoting belief in gravity"
+msgstr "пропаганда веры в гравитацию"
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May his name be forgotten."
+msgstr "Пусть имя его будет забыто."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May her name be forgotten."
+msgstr "Пусть имя ее будет забыто."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "He is proscribed."
+msgstr "Он под запретом."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "She is proscribed."
+msgstr "Она под запретом."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Never suffer him to return."
+msgstr "Никогда не позволяйте ему вернуться."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Never suffer her to return."
+msgstr "Никогда не позволяйте ее вернуться."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May the gods have mercy upon him."
+msgstr "Пусть боги будут милостивы к ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May the gods have mercy upon her."
+msgstr "Пусть боги будут милостивы к ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let none come to his aid."
+msgstr "Пусть никто не придет на помощь его."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let none come to her aid."
+msgstr "Пусть никто не придет на помощь ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May his weeping never cease."
+msgstr "Пусть плач его никогда не прекратится."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May her weeping never cease."
+msgstr "Пусть плач ее никогда не прекратится."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "His life is forfeit."
+msgstr "Жизнь Его потеряна."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Her life is forfeit."
+msgstr "Жизнь Ее потеряна."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "It shall be as if he were never born."
+msgstr "Будет так, как будто он никогда не рождался."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "It shall be as if she were never born."
+msgstr "Будет так, как будто она никогда не рождался."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May his end be swift."
+msgstr "Пусть конец его будет быстрым."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May her end be swift."
+msgstr "Пусть конец ее будет быстрым."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May fortune forgive him."
+msgstr "Пусть судьба простит ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May fortune forgive her."
+msgstr "Пусть судьба простит ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "He shall live so long as he deserves."
+msgstr "Пусть он живет столько, сколько заслуживает он."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "She shall live so long as she deserves."
+msgstr "Пусть она живет столько, сколько заслуживает она."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let the beasts do with him as they wish."
+msgstr "Пусть звери поступают с ему как хотят."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let the beasts do with her as they wish."
+msgstr "Пусть звери поступают с ее как хотят."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "This is justice."
+msgstr "Такова справедливость."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "This is justice."
+msgstr "Такова справедливость."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let none dispute it."
+msgstr "Пусть никто не оспаривает это."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let none dispute it."
+msgstr "Пусть никто не оспаривает это."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May he wander fruitlessly."
+msgstr "Пусть он бесплодно скитается."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May she wander fruitlessly."
+msgstr "Пусть она бесплодно скитается."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May his bones bleach in the sun."
+msgstr "Пусть кости его белеют на солнце."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May her bones bleach in the sun."
+msgstr "Пусть кости ее белеют на солнце."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May the worms feast on his flesh."
+msgstr "Пусть черви пируют на плоти его."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May the worms feast on her flesh."
+msgstr "Пусть черви пируют на плоти ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May his suffering appease the gods."
+msgstr "Пусть страдания его умиротворят богов."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May her suffering appease the gods."
+msgstr "Пусть страдания ее умиротворят богов."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let his struggling be without end."
+msgstr "Пусть борьба его будет без конца."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let her struggling be without end."
+msgstr "Пусть борьба ее будет без конца."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let fate decide his destiny."
+msgstr "Пусть судьба решит его судьбу."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let fate decide her destiny."
+msgstr "Пусть судьба решит ее судьбу."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May the land have pity and bury his disgraceful remains."
+msgstr "Пусть земля сжалится и похоронит его позорные останки."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May the land have pity and bury her disgraceful remains."
+msgstr "Пусть земля сжалится и похоронит ее позорные останки."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Thus we declare."
+msgstr "Так мы заявляем."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Thus we declare."
+msgstr "Так мы заявляем."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "For we are merciful."
+msgstr "Ибо мы милосердны."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "For we are merciful."
+msgstr "Ибо мы милосердны."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let this be our kindness to him."
+msgstr "Пусть это будет нашей добротой к ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let this be our kindness to her."
+msgstr "Пусть это будет нашей добротой к ее."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Begone, evildoer."
+msgstr "Прочь, злодей."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Begone, evildoer."
+msgstr "Прочь, злодей."
+
+#: exile_letter.lua
+msgctxt "male"
+msgid "Thus do we cleanse ourselves."
+msgstr "Так мы очищаем себя."
+
+#: exile_letter.lua
+msgctxt "female"
+msgid "Thus do we cleanse ourselves."
+msgstr "Так мы очищаем себя."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "We wash our hands of him."
+msgstr "Мы умываем руки от ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "We wash our hands of her."
+msgstr "Мы умываем руки от ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Fortune shall be his final judge."
+msgstr "Фортуна будет окончательным судьей его."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Fortune shall be her final judge."
+msgstr "Фортуна будет окончательным судьей ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "He is disowned."
+msgstr "От он отрекаются."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "She is disowned."
+msgstr "От она отрекаются."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "We never knew him."
+msgstr "Мы никогда не знали ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "We never knew her."
+msgstr "Мы никогда не знали ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "He is cut off."
+msgstr "он отрезанный ломоть."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "She is cut off."
+msgstr "Она отрезанный ломоть."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let him live with the beasts."
+msgstr "Пусть ему живет со зверями."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let her live with the beasts."
+msgstr "Пусть ее живет со зверями."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let the barbarians and wild folk have him."
+msgstr "Пусть варвары и дикие люди получат ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let the barbarians and wild folk have her."
+msgstr "Пусть варвары и дикие люди получат ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "He is not fit for civilised lands."
+msgstr "Он не годится для цивилизованных земель."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "She is not fit for civilised lands."
+msgstr "Она не годится для цивилизованных земель."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Thus we ensure our security."
+msgstr "Так мы обеспечиваем свою безопасность."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Thus we ensure our security."
+msgstr "Так мы обеспечиваем свою безопасность."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Only the righteous belong among us."
+msgstr "Среди нас есть только праведники."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Only the righteous belong among us."
+msgstr "Среди нас есть только праведники."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "May he toil in vain."
+msgstr "Пусть он трудится напрасно."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "May she toil in vain."
+msgstr "Пусть она трудится напрасно."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "So it is written. So it is done."
+msgstr "Так написано. Так и есть."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "So it is written. So it is done."
+msgstr "Так написано. Так и есть."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Even the dogs despise him."
+msgstr "Даже собаки презирают ему."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Even the dogs despise her."
+msgstr "Даже собаки презирают ее."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "We break no bread with traitors."
+msgstr "Мы не преломляем хлеб с предателями."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "We break no bread with traitors."
+msgstr "Мы не преломляем хлеб с предателями."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "male"
+msgid "Let this be his journey to cleanse himself."
+msgstr "Пусть это будет путешествие его, чтобы очистить сам."
+
+#: exile_letter.lua
+#, fuzzy
+msgctxt "female"
+msgid "Let this be her journey to cleanse herself."
+msgstr "Пусть это будет путешествие ее, чтобы очистить сама."
+
+#: exile_letter.lua
+msgid "Ochymadion"
+msgstr "Очимадион"
+
+#: exile_letter.lua
+msgid "Aseymedius"
+msgstr "Асеймедиус"
+
+#: exile_letter.lua
+msgid "Eshenadios"
+msgstr "Эшенадиос"
+
+#: exile_letter.lua
+msgid "Uzymandeos"
+msgstr "Узимандеос"
+
+#: exile_letter.lua
+msgid "Isemendion"
+msgstr "Исемендион"
+
+#: exile_letter.lua
+msgid "Zymenios"
+msgstr "Зимениос"
+
+#: exile_letter.lua
+msgid "Hocheemundis"
+msgstr "Хохимундис"
+
+#: exile_letter.lua
+msgid "Otemanediate"
+msgstr "Отемандиат"
+
+#: exile_letter.lua
+msgid "Oisemondas"
+msgstr "Ойсемондас"
+
+#: exile_letter.lua
+msgid "Wazymdis"
+msgstr "Вазимдис"
+
+#: exile_letter.lua
+msgid "Wazhmindas"
+msgstr "Важминдас"
+
+#: exile_letter.lua
+msgid "Okaemanadia"
+msgstr "Окаэманадия"
+
+#: exile_letter.lua
+msgid "Caemandior"
+msgstr "Каемандиор"
+
+#: exile_letter.lua
+msgid "Oshaemediash"
+msgstr "Ошаэмедиаш"
+
+#: exile_letter.lua
+msgid "Otzakantas"
+msgstr "Отзакантас"
+
+#: exile_letter.lua
+msgid "Archanatus"
+msgstr "Арханатус"
+
+#: exile_letter.lua
+msgid "Great Calamity"
+msgstr "Великое бедствие"
+
+#: exile_letter.lua
+msgid "Collapse"
+msgstr "Крах"
+
+#: exile_letter.lua
+msgid "Unending Curse"
+msgstr "Нескончаемое проклятие"
+
+#: exile_letter.lua
+msgid "Ancient Curse"
+msgstr "Древнее проклятие"
+
+#: exile_letter.lua
+msgid "Manifested Curses"
+msgstr "Проявленные проклятия"
+
+#: exile_letter.lua
+msgid "Curse"
+msgstr "Проклятие"
+
+#: exile_letter.lua
+msgid "Catastrophe"
+msgstr "Катастрофа"
+
+#: exile_letter.lua
+msgid "Great Dying"
+msgstr "Великая смерть"
+
+#: exile_letter.lua
+msgid "Mythic Terror"
+msgstr "Мифический ужас"
+
+#: exile_letter.lua
+msgid "Cold Night"
+msgstr "Холодная ночь"
+
+#: exile_letter.lua
+msgid "Night"
+msgstr "Ночь"
+
+#: exile_letter.lua
+msgid "Darkness"
+msgstr "Тьма"
+
+#: exile_letter.lua
+msgid "Shadows"
+msgstr "Тень"
+
+#: exile_letter.lua
+msgid "Woeful Shades"
+msgstr "Ужасные тени"
+
+#: exile_letter.lua
+msgid "Scourge"
+msgstr "Бич"
+
+#: exile_letter.lua
+msgid "Plague"
+msgstr "Чума"
+
+#: exile_letter.lua
+msgid "Eternal Plague"
+msgstr "Вечная чума"
+
+#: exile_letter.lua
+msgid "Sleeping Evil"
+msgstr "Спящее зло"
+
+#: exile_letter.lua
+msgid "Fiery Breath"
+msgstr "Огненное дыхание"
+
+#: exile_letter.lua
+msgid "Great Burning"
+msgstr "Великое горение"
+
+#: exile_letter.lua
+msgid "Great Bleeding"
+msgstr "Великое кровотечение"
+
+#: exile_letter.lua
+msgid "Baneful Blights"
+msgstr "Проклятые ожоги"
+
+#: exile_letter.lua
+msgid "Blight"
+msgstr "Облик"
+
+#: exile_letter.lua
+msgid "Ceaseless Withering"
+msgstr "Бесконечное увядание"
+
+#: exile_letter.lua
+msgid "Ancient Exodus"
+msgstr "Древний исход"
+
+#: exile_letter.lua
+msgid "Fearful Horror"
+msgstr "Страшный ужас"
+
+#: exile_letter.lua
+msgid "Evil Spirits"
+msgstr "Злые духи"
+
+#: exile_letter.lua
+msgid "Ghosts"
+msgstr "Призраки"
+
+#: exile_letter.lua
+msgid "Haunting"
+msgstr "Призрачный"
+
+#: exile_letter.lua
+msgid "Wrathful Spirits"
+msgstr "Гневные духи"
+
+#: exile_letter.lua
+msgid "Grim Fate"
+msgstr "Мрачная судьба"
+
+#: exile_letter.lua
+msgid "Rumbling Earth"
+msgstr "Грохочущая земля"
+
+#: exile_letter.lua
+msgid "Scorched Wastes"
+msgstr "Выжженные пустоши"
+
+#: exile_letter.lua
+msgid "Burning Rock"
+msgstr "Горящая скала"
+
+#: exile_letter.lua
+msgid "Smoldering Soil"
+msgstr "Тлеющая почва"
+
+#: exile_letter.lua
+msgid "Great Folly"
+msgstr "Великая глупость"
+
+#: exile_letter.lua
+msgid "Old Tales"
+msgstr "Старые сказки"
+
+#: exile_letter.lua
+msgid "Evil Wind"
+msgstr "Злой ветер"
+
+#: exile_letter.lua
+msgid "Bitter Waters"
+msgstr "Горькие воды"
+
+#: exile_letter.lua
+msgid "Everlasting Tempest"
+msgstr "Вечный шторм"
+
+#: exile_letter.lua
+msgid "Howling Dust"
+msgstr "Воющая пыль"
+
+#: exile_letter.lua
+msgid "Hateful Sky"
+msgstr "Ненавистное небо"
+
+#: exile_letter.lua
+msgid "Great Confusion"
+msgstr "Великое смятение"
+
+#: exile_letter.lua
+msgid "Twisted Existence"
+msgstr "Искаженное существование"
+
+#: exile_letter.lua
+msgid "Twisted"
+msgstr "Искаженние"
+
+#: exile_letter.lua
+msgid "Warped"
+msgstr "Искривленный"
+
+#: exile_letter.lua
+msgid "Lost"
+msgstr "Потерянные"
+
+#. TR:
+#. @1 is "of a person" like "of the Queen" or "of the King"
+#. @2 is the country's name, random generated name
+#: exile_letter.lua
+msgid "By decree of the @1 of @2:"
+msgstr "По постановлению @1 из @2:"
+
+#. TR:
+#. @1 is player's name
+#. @2 is my origin name, random generated name
+#: exile_letter.lua
+msgid " @1 of @2"
+msgstr " @1 из @2"
+
+#. TR: male version of the text
+#. @1 is a crime, ex: "treason"
+#. @2 is a second crime, ex: leading the youth astray"
+#. @3 is exile land's name, ex: "Ochymadion"
+#: exile_letter.lua
+msgid ""
+" is hereby sentenced to exile for the crimes of \n"
+"\n"
+" @1 \n"
+"\n"
+" and \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" He is hereby banished to the land of @3 \n"
+"\n"
+msgstr ""
+" настоящим приговаривается к изгнанию за преступления \n"
+"\n"
+" @1 \n"
+"\n"
+" и \n"
+"\n"
+" @2 \n"
+"\n"
+" Он настоящим изгоняется в землю @3 \n"
+"\n"
+
+#. TR: female version of the text
+#. @1 is a crime, ex: "treason"
+#. @2 is a second crime, ex: leading the youth astray"
+#. @3 is exile land's name, ex: "Ochymadion"
+#: exile_letter.lua
+msgid ""
+" is hereby sentenced to exile for the crimes of \n"
+"\n"
+" @1 \n"
+"\n"
+" and \n"
+"\n"
+" @2 \n"
+"\n"
+"\n"
+" She is hereby banished to the land of @3 \n"
+"\n"
+msgstr ""
+" настоящим приговаривается к изгнанию за преступления \n"
+"\n"
+" @1 \n"
+"\n"
+" и \n"
+"\n"
+" @2 \n"
+"\n"
+" Она настоящим изгоняется в землю @3 \n"
+"\n"
+
+#. TR: @1 is what happend here, ex: "Great Calamity"
+#. previous text is: "X is hereby banished to the land of Y"
+#: exile_letter.lua
+msgid ""
+" The land of the @1 \n"
+"\n"
+msgstr ""
+" Земля - @1 \n"
+"\n"
+
+#: exile_letter.lua
+msgid "Sentence of Exile"
+msgstr "Приговор изгнания"
+
+#: login.lua
+msgid ""
+"  You can scarcely hear the sound of them reading the list of your crimes over the louder jeering of your kinsmen, but it's already too late to protest your innocence. \n"
+"  You are stripped of all possessions and given a writ describing your assorted crimes and the punishment that is to be given, and then you are pushed through a gateway to die in the cursed land of the Ancients, as an.."
+msgstr ""
+"  Вы едва слышите, как они\n"
+" зачитывают список ваших преступлений под\n"
+" громкие издевательств ваших сородичей, но уже \n"
+" слишком поздно протестовать против своей невиновности.\n"
+" \n"
+"  Вас лишают всего имущества и вручают\n"
+" приказ, в котором описаны все ваши преступления и наказание,\n"
+" которое должно быть назначено, а затем вас\n"
+" вас проталкивают через врата, чтобы вы умерли в\n"
+" проклятой земле древних, как.."
+
+#: login.lua
+msgid ""
+"Message of the Day:\n"
+"\n"
+msgstr ""
+"Сообщение дня:\n"
+"\n"
+
+#: login.lua
+msgid "This command shows the current message of the day."
+msgstr "Эта команда показывает текущее сообщение дня."
+
+#: login.lua
+msgid "This command prints the login queue for all players."
+msgstr ""
+
+#: restart.lua
+msgid "@1 gave up the ghost."
+msgstr "@1 отказался от призрака."
+
+#: restart.lua
+msgid "POP!"
+msgstr "ХОП!"
+
+#: restart.lua
+msgid "Restart in: @1 seconds."
+msgstr "Перезапуск через: @1 секунд."
+
+#: restart.lua
+msgid "You've come to your senses and decided to keep trying"
+msgstr "Вы одумались и решили продолжить попытки."
+
+#: restart.lua
+msgid "You can't use this command more than once per 5 minutes."
+msgstr "Эту команду можно использовать не чаще одного раза в 5 минут."
+
+#: restart.lua
+msgid "Restarting does not leave bones!"
+msgstr "Перезапуск не оставляет костей!"
+
+#: restart.lua
+msgid "Your inventory will be deleted."
+msgstr "Ваш инвентарь будет удален."
+
+#: restart.lua
+msgid "Are you sure?"
+msgstr "Вы уверены?"
+
+#: restart.lua
+msgid "Give up on your current character without leaving a trace. Everything you hold will be lost. Have a new Exile appear in this world in their stead and try your hand at survival again."
+msgstr "Откажитесь от своего текущего персонажа, не оставив ни малейшего следа. Все, чем вы владеете, будет потеряно. Вместо них в этом мире появится новый Изгнанник, и вы сможете снова попробовать свои силы в выживании."
+
+#: restart.lua
+msgid "This command is an alias for /restart. See there for further information."
+msgstr "Эта команда является псевдонимом команды /restart. Дополнительную информацию см. там."
+
+#~ msgid "he"
+#~ msgstr "он"
+
+#~ msgid "she"
+#~ msgstr "она"
+
+#~ msgid "He"
+#~ msgstr "Он"
+
+#~ msgid "Her"
+#~ msgstr "Ее"
+
+#~ msgid "Herself"
+#~ msgstr "Сама"
+
+#~ msgid "Him"
+#~ msgstr "Ему"
+
+#~ msgid "Himself"
+#~ msgstr "Сам"
+
+#~ msgid "His"
+#~ msgstr "Его"
+
+#~ msgid "She"
+#~ msgstr "Она"
+
+#~ msgid "her"
+#~ msgstr "ее"
+
+#~ msgid "herself"
+#~ msgstr "сама"
+
+#~ msgid "him"
+#~ msgstr "ему"
+
+#~ msgid "himself"
+#~ msgstr "сам"
+
+#~ msgid "his"
+#~ msgstr "его"

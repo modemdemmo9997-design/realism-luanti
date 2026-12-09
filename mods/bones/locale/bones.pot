@@ -1,0 +1,50 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-12 00:24+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: init.lua
+msgid "Bones"
+msgstr ""
+
+#: init.lua
+msgid "@1 of @2's bones"
+msgstr ""
+
+#: init.lua
+msgid "@1's fresh bones"
+msgstr ""
+
+#: init.lua
+msgid "@1's old bones"
+msgstr ""
+
+#: init.lua
+msgid "@1's bones"
+msgstr ""
+
+#: init.lua
+msgid "@1 died at @2."
+msgstr ""
+
+#: init.lua
+msgid "@1 died at @2, and dropped their inventory."
+msgstr ""
+
+#: init.lua
+msgid "@1 died at @2, and bones were placed."
+msgstr ""

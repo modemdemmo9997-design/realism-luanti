@@ -1,0 +1,1728 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile tech v4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-22 02:44+0200\n"
+"PO-Revision-Date: 2026-09-16 01:44+0200\n"
+"Last-Translator: lili36 <lili36@noreply.codeberg.org>\n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: backpacks.lua
+msgid "Fabric Bag"
+msgstr "Тканевая сумка"
+
+#: backpacks.lua
+msgid "Wicker Bag"
+msgstr "Плетеная сумка"
+
+#: backpacks.lua
+msgid "Woven Bag"
+msgstr "Вязанная сумка"
+
+#: beds.lua
+msgid "Bed"
+msgstr "Кровать"
+
+#: beds.lua
+msgid "Mattress"
+msgstr "Матрас"
+
+#: beds.lua
+msgid "Primitive Bed"
+msgstr "Примитивная кровать"
+
+#: beds.lua
+msgid "Sleeping Mat"
+msgstr "Спальный коврик"
+
+#: beds.lua
+msgid "Sleeping Spot"
+msgstr "Спальное место"
+
+#: bricks_and_mortar.lua
+msgid "@1 Block with Mortar"
+msgstr "Блок с раствором @1"
+
+#: bricks_and_mortar.lua
+msgid "@1 Block with Mortar Slab"
+msgstr "Плита из блоков с раствором @1"
+
+#: bricks_and_mortar.lua
+msgid "@1 Block with Mortar Stair"
+msgstr "Лестница из блоков с раствором @1"
+
+#: bricks_and_mortar.lua
+msgid "@1 Brick with Mortar"
+msgstr "Кирпич с раствором @1"
+
+#: bricks_and_mortar.lua
+msgid "@1 Brick with Mortar Slab"
+msgstr "Плита из кирпичей с раствором @1"
+
+#: bricks_and_mortar.lua
+msgid "@1 Brick with Mortar Stair"
+msgstr "Лестница из кирпичей с раствором @1"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Basalt"
+msgstr "Базальт"
+
+#: bricks_and_mortar.lua
+msgid "Brick and Mortar"
+msgstr "Кирпич с раствором"
+
+#: bricks_and_mortar.lua
+msgid "Brick and Mortar Slab"
+msgstr "Плита из кирпича и раствора"
+
+#: bricks_and_mortar.lua
+msgid "Brick and Mortar Stair"
+msgstr "Лестница из кирпича и раствора"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Claystone"
+msgstr "Аргиллит"
+
+#: bricks_and_mortar.lua earthen_building.lua fires.lua pottery.lua
+msgid "Combine with another slab"
+msgstr "Соедините с другой плитой"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Conglomerate"
+msgstr "Конгломерат"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Coquina"
+msgstr "Ракушечник"
+
+#: bricks_and_mortar.lua
+msgid "Crushed Lime"
+msgstr "Дробленая известь"
+
+#: bricks_and_mortar.lua
+msgid "Fill with mortar"
+msgstr ""
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Gneiss"
+msgstr "Гнейс"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Granite"
+msgstr "Гранит"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Ironstone"
+msgstr "Железняк"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Jade"
+msgstr "Нефрит"
+
+#: bricks_and_mortar.lua
+msgid "Lime Mortar"
+msgstr "Известковый раствор"
+
+#: bricks_and_mortar.lua
+msgid "Lime Mortar Slab"
+msgstr "Плита с известковым раствором"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Limestone"
+msgstr "Известняк"
+
+#: bricks_and_mortar.lua
+msgid "Loose Brick Slab"
+msgstr ""
+
+#: bricks_and_mortar.lua
+msgid "Loose Brick Stair"
+msgstr ""
+
+#: bricks_and_mortar.lua
+msgid "Loose Bricks"
+msgstr "Обожженные кирпичи"
+
+#: bricks_and_mortar.lua
+msgid "Loose Bricks (unfired)"
+msgstr "Кирпичи (необожженные)"
+
+#: bricks_and_mortar.lua
+msgid "Loose Roof Tile"
+msgstr "Кровельная черепица"
+
+#: bricks_and_mortar.lua
+msgid "Loose Roof Tile (unfired)"
+msgstr "Кровельная черепица (необожженная)"
+
+#: bricks_and_mortar.lua
+msgid "Mortar board"
+msgstr ""
+
+#: bricks_and_mortar.lua
+msgid "Place mortar"
+msgstr ""
+
+#: bricks_and_mortar.lua
+msgid "Quicklime"
+msgstr "Негашеная известь"
+
+#: bricks_and_mortar.lua
+msgid "Roof Tile"
+msgstr "Кровельная плитка"
+
+#: bricks_and_mortar.lua
+msgid "Roof Tile (inner corner)"
+msgstr "Кровельная плитка (внутренний угол)"
+
+#: bricks_and_mortar.lua
+msgid "Roof Tile (outer corner)"
+msgstr "Кровельная плитка (внешний угол)"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Sandstone"
+msgstr "Песчаник"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Scoria"
+msgstr "Шлак"
+
+#. TR: in ""@1 Brick with mortar" or  ""@1 Block with mortar"
+#: bricks_and_mortar.lua
+#, fuzzy
+msgctxt "tech:brick"
+msgid "Siltstone"
+msgstr "Алевролит"
+
+#: bricks_and_mortar.lua
+msgid "Slaked Lime"
+msgstr "Гашеная известь"
+
+#: bricks_and_mortar.lua
+msgid "Slaked Lime (ruined)"
+msgstr "Гашеная известь (испорченная)"
+
+#: bricks_and_mortar.lua
+msgid "Tile Block"
+msgstr "Плиточный блок"
+
+#: bricks_and_mortar.lua
+msgid "Tile Block (Loose)"
+msgstr "Плиточный блок (рыхлый)"
+
+#: bricks_and_mortar.lua
+msgid "Tile Block (unfired)"
+msgstr "Плиточный блок (необожженный)"
+
+#: bricks_and_mortar.lua
+msgid "Tile Slab"
+msgstr "Плиточная плита"
+
+#: bricks_and_mortar.lua
+msgid "Tile Slab (Loose)"
+msgstr ""
+
+#: bricks_and_mortar.lua
+msgid "Tile Stair"
+msgstr "Плиточная лестница"
+
+#: bricks_and_mortar.lua
+msgid "Tile Stair (Loose)"
+msgstr ""
+
+#: chairs.lua
+msgid "Sitting Mat"
+msgstr "Коврик для сидения"
+
+#: chairs.lua
+msgid "Stool"
+msgstr "Лавка"
+
+#: clothing.lua
+msgid "Light Fabric Cape"
+msgstr "Плащ из легкой ткани"
+
+#: clothing.lua
+msgid "Light Fabric Hat"
+msgstr "Шляпа из легкой ткани"
+
+#: clothing.lua
+msgid "Light Fabric Trousers"
+msgstr "Брюки из легкой ткани"
+
+#: clothing.lua
+msgid "Light Fabric Tunic"
+msgstr "Туника из легкой ткани"
+
+#: clothing.lua
+msgid "Sun Hat"
+msgstr "Солнечная шляпа"
+
+#: clothing.lua
+msgid "Thick Fabric Cape"
+msgstr "Плащ из плотной ткани"
+
+#: clothing.lua
+msgid "Thick Fabric Hat"
+msgstr "Шляпа из плотной ткани"
+
+#: clothing.lua
+msgid "Thick Fabric Trousers"
+msgstr "Брюки из плотной ткани"
+
+#: clothing.lua
+msgid "Thick Fabric Tunic"
+msgstr "Туника из плотной ткани"
+
+#: clothing.lua
+msgid "Woven Blanket"
+msgstr "Вязаное одеяло"
+
+#: clothing.lua
+msgid "Woven Cape"
+msgstr "Вязаный плащ"
+
+#: clothing.lua
+msgid "Woven Hat"
+msgstr "Вязаная шляпа"
+
+#: clothing.lua
+msgid "Woven Leggings"
+msgstr "Вязаные леггинсы"
+
+#: clothing.lua
+msgid "Woven Poncho"
+msgstr "Вязаное пончо"
+
+#: clothing.lua
+msgid "Woven Sandals"
+msgstr "Вязаные сандалии"
+
+#. TR: @1 is the first ingredient of the soup
+#. example : "Zufani Soup"
+#: cooking_pot.lua
+msgid "@1 Soup"
+msgstr ""
+
+#. TR: @1 is the first ingredient of the stew
+#. example : "Zufani Stew"
+#: cooking_pot.lua
+msgid "@1 Stew"
+msgstr ""
+
+#. TR: name of the group description for bowls
+#: cooking_pot.lua
+msgid "Bowl"
+msgstr "Миска"
+
+#. TR: description of unfired bowl
+#: cooking_pot.lua
+msgid "Bowl (unfired)"
+msgstr "Миска (необожженная)"
+
+#. TR: @1 is soup or stew description
+#. example: "Bowl of Zufani Soup"
+#. TR: @1 is the content of the Bowl's description
+#. example of @1 : "Marshman's Salad"
+#: cooking_pot.lua
+msgid "Bowl of @1"
+msgstr "Миска с @1"
+
+#: cooking_pot.lua
+#, fuzzy
+msgid "Bowl of Soup"
+msgstr "Миска с супом"
+
+#: cooking_pot.lua
+#, fuzzy
+msgid "Bowl of Stew"
+msgstr "Миска с похлёбкой"
+
+#. TR: content of cooking pot is empty
+#: cooking_pot.lua
+msgid "Contents: <EMPTY>"
+msgstr "Содержимое: <ПУСТО>"
+
+#. TR: @1 is what the pot is containing, it is a list of ingredients
+#. example: "Water, Ingredient A, Ingredient B"
+#. TR: @1 is the content of the Cooking Pot
+#. example: "Zufani Soup"
+#: cooking_pot.lua
+msgid "Contents: @1"
+msgstr "Содержимое: @1"
+
+#: cooking_pot.lua
+#, fuzzy
+msgid "Cooked"
+msgstr "Готов"
+
+#: cooking_pot.lua
+#, fuzzy
+msgid "Cooking"
+msgstr "Готовится"
+
+#. TR: Cooking pot for soups and stews
+#: cooking_pot.lua
+msgid "Cooking Pot"
+msgstr "Горшок для приготовления пищи"
+
+#. TR: description of unfired cooking pot
+#: cooking_pot.lua
+msgid "Cooking Pot (unfired)"
+msgstr "Горшок для приготовления пищи (необожженный)"
+
+#: cooking_pot.lua
+msgid "Empty Bowl"
+msgstr "Пустая Миска"
+
+#: cooking_pot.lua
+#, fuzzy
+msgid "Filled and uncooked"
+msgstr "Наполненные и готовые к приготовлению"
+
+#. TR: leftover is what is left in the pot as % of soup/stew
+#: cooking_pot.lua
+msgid "Leftover: @1%"
+msgstr "Осталось: @1%"
+
+#: cooking_pot.lua
+msgid "Note: Add food to the pot to make soup"
+msgstr "Примечание: Добавьте продукты в горшок, чтобы приготовить суп"
+
+#: cooking_pot.lua
+msgid "Note: Add water to pot to make soup"
+msgstr "Примечание: Добавьте воды в горшок, чтобы приготовить суп"
+
+#. TR: display to the player that a bowl is needed to get the soup/stew from the cooking pot
+#: cooking_pot.lua
+msgid "Note: Use a Bowl to Get!"
+msgstr "Примечание: используйте миску, чтобы взять суп."
+
+#: cooking_pot.lua
+msgid "Soup Pot"
+msgstr "Горшок для супа"
+
+#: cooking_pot.lua lantern.lua
+msgid "Status: "
+msgstr "Состояние: "
+
+#: cooking_pot.lua
+msgid "This pot is full and heavy. Spill it?"
+msgstr "Этот горшок полный и тяжелый. Вылить его?"
+
+#: cooking_pot.lua
+msgid "Unprepared Pot"
+msgstr "Неподготовленный горшок"
+
+#. TR: will be displayed as ingredient in soup pot
+#: cooking_pot.lua
+msgid "Water"
+msgstr "Вода"
+
+#: craft_stations.lua
+msgid "Agriculture"
+msgstr "Агрокультура"
+
+#: craft_stations.lua
+msgid "Anvil"
+msgstr "Наковальня"
+
+#: craft_stations.lua
+msgid "Basalt Grinding Stone"
+msgstr "Базальтовый шлифовальный камень"
+
+#: craft_stations.lua
+msgid "Basalt Mortar and pestle"
+msgstr "Базальт Ступка и пестик"
+
+#: craft_stations.lua
+msgid "Breadmaking"
+msgstr "Хлебопечение"
+
+#: craft_stations.lua
+msgid "Brick Maker's Bench"
+msgstr "Верстак кирпичника"
+
+#. TR: @1 is the description of the block type,
+#. Ex: "dry ground" or "hard stone, masonry, or sandstone"
+#: craft_stations.lua
+msgid "Cannot place here! Needs a whole block of: @1."
+msgstr "Невозможно установить здесь! Нужен целый блок: @1."
+
+#: craft_stations.lua
+msgid "Carpentry Bench"
+msgstr "Верстак столяра"
+
+#: craft_stations.lua
+msgid "Chopping Block"
+msgstr "Разделочный блок"
+
+#: craft_stations.lua
+msgid "Crafting"
+msgstr "Создание"
+
+#: craft_stations.lua
+msgid "Crafting Spot"
+msgstr "Место создания"
+
+#: craft_stations.lua
+msgid "Glass furnace"
+msgstr "Стеклянная печь"
+
+#: craft_stations.lua
+msgid "Granite Grinding Stone"
+msgstr "Гранитный шлифовальный камень"
+
+#: craft_stations.lua
+msgid "Granite Mortar and pestle"
+msgstr "Гранит Ступка и пестик"
+
+#: craft_stations.lua
+msgid "Grinding Spot"
+msgstr "Точильное место"
+
+#: craft_stations.lua
+msgid "Grinding stone"
+msgstr "Точильный камень"
+
+#: craft_stations.lua
+msgid "Hammering Block"
+msgstr "Ударный блок"
+
+#: craft_stations.lua
+msgid "Hammering Spot"
+msgstr "Ударное место"
+
+#: craft_stations.lua
+msgid "Limestone Grinding Stone"
+msgstr "Известковый шлифовальный камень"
+
+#: craft_stations.lua
+msgid "Limestone Mortar and pestle"
+msgstr "Известняк Ступка и пестик"
+
+#: craft_stations.lua
+msgid "Loom"
+msgstr "Ткацкий станок"
+
+#: craft_stations.lua
+msgid "Masonry Bench"
+msgstr "Верстак каменщика"
+
+#: craft_stations.lua
+msgid "Mixing"
+msgstr "Смешивание"
+
+#: craft_stations.lua
+msgid "Mixing Spot"
+msgstr "Место смешивания"
+
+#: craft_stations.lua
+msgid "Mortar and Pestle"
+msgstr "Ступка и пестик"
+
+#: craft_stations.lua
+msgid "Mortar and pestle"
+msgstr "Ступка и пестик"
+
+#: craft_stations.lua
+msgid "Pickaxe"
+msgstr "Кирка"
+
+#: craft_stations.lua
+msgid "Pottery"
+msgstr "Керамика"
+
+#: craft_stations.lua
+msgid "Spinning Wheel"
+msgstr "Прядильное колесо"
+
+#: craft_stations.lua
+msgid "Stations"
+msgstr "Станции"
+
+#: craft_stations.lua
+msgid "Threshing Spot"
+msgstr "Молотильное место"
+
+#: craft_stations.lua
+msgid "Tools"
+msgstr "Инструменты"
+
+#: craft_stations.lua earthen_building.lua
+msgid "Wattle"
+msgstr "Плетень"
+
+#: craft_stations.lua
+msgid "Weaving"
+msgstr "Ткачество"
+
+#: craft_stations.lua
+msgid "Weaving Frame"
+msgstr "Ткацкая рама"
+
+#: craft_stations.lua
+msgid "Weaving Spot"
+msgstr "Ткацкое место"
+
+#: craft_stations.lua
+msgid "Wooden Mortar and Pestle"
+msgstr "Деревянная ступка и пестик"
+
+#. TR: to be used in "Cannot place here! Needs a whole block of: @1"
+#: craft_stations.lua
+msgid "dry ground"
+msgstr ""
+
+#. TR: to be used in "Cannot place here! Needs a whole block of: @1"
+#: craft_stations.lua
+msgid "hard stone, masonry, or sandstone"
+msgstr ""
+
+#. TR: to be used in "Cannot place here! Needs a whole block of: @1"
+#: craft_stations.lua
+msgid "stone, masonry, tree, or a log"
+msgstr ""
+
+#: doors.lua
+msgid "Clear Glass Door"
+msgstr "Дверь из прозрачного стекла"
+
+#: doors.lua
+msgid "Clear Glass Trapdoor"
+msgstr "Люк из прозрачного стекла"
+
+#: doors.lua
+msgid "Glass Door"
+msgstr "Стеклянная дверь"
+
+#: doors.lua
+msgid "Glass Trapdoor"
+msgstr "Стеклянный люк"
+
+#: doors.lua
+msgid "Iron Door"
+msgstr "Железная дверь"
+
+#: doors.lua
+msgid "Iron Trapdoor"
+msgstr "Железный люк"
+
+#: doors.lua
+msgid "Wattle Door"
+msgstr "Плетеная дверь"
+
+#: doors.lua
+msgid "Wattle Trapdoor"
+msgstr "Плетеный люк"
+
+#: doors.lua
+msgid "Wooden Door"
+msgstr "Деревянная дверь"
+
+#: doors.lua
+msgid "Wooden Trapdoor"
+msgstr "Деревянный люк"
+
+#: drugs.lua
+msgid "Drink"
+msgstr "Выпить"
+
+#: drugs.lua food_crafts.lua
+msgid "Eat"
+msgstr "Съесть"
+
+#: drugs.lua
+msgid "Herbal Medicine"
+msgstr "Травы"
+
+#: drugs.lua
+msgid "Infect Other Pots"
+msgstr "Заразить другие горшки"
+
+#: drugs.lua
+msgid "Mother of Tang"
+msgstr "Матка Танга"
+
+#: drugs.lua
+msgid "Tang"
+msgstr "Танг"
+
+#: drugs.lua
+msgid "Tang (unfermented)"
+msgstr "Танг (неферментированный)"
+
+#: drugs.lua
+msgid "Tang Vinegar"
+msgstr "Танговый уксус"
+
+#: drugs.lua
+msgid "Tang Vinegar with Mother"
+msgstr "Танговый уксус с маткой"
+
+#: drugs.lua
+msgid "Tiku (stimulant)"
+msgstr "Тику (стимулятор)"
+
+#: drugs.lua
+msgid "Vinegar"
+msgstr "Уксус"
+
+#: earthen_building.lua
+msgid "Drystack"
+msgstr "Сухой штабель"
+
+#: earthen_building.lua
+msgid "Drystack Slab"
+msgstr "Плита из сухого штабеля"
+
+#: earthen_building.lua
+msgid "Drystack Stair"
+msgstr "Лестница из сухого штабеля"
+
+#: earthen_building.lua
+msgid "Loose Wattle"
+msgstr "Плетень с прорезями"
+
+#: earthen_building.lua
+msgid "Mudbrick"
+msgstr "Глинобитный кирпич"
+
+#: earthen_building.lua
+msgid "Mudbrick Slab"
+msgstr "Глинобитная плита"
+
+#: earthen_building.lua
+msgid "Mudbrick Stair"
+msgstr "Лестница из глинобитного кирпича"
+
+#: earthen_building.lua
+msgid "Rammed Earth"
+msgstr "Утрамбованная земля"
+
+#: earthen_building.lua
+msgid "Rammed Earth Slab"
+msgstr "Плита из утрамбованной земли"
+
+#: earthen_building.lua
+msgid "Rammed Earth Stair"
+msgstr "Лестница из утрамбованной земли"
+
+#: earthen_building.lua
+msgid "Reinforce a well wall"
+msgstr "Укрепление стен колодца"
+
+#: earthen_building.lua
+msgid "Salty wet wicker well lining"
+msgstr "Соленая мокрая плетеная облицовка колодца"
+
+#: earthen_building.lua
+msgid "Thatch"
+msgstr "Солома"
+
+#: earthen_building.lua
+msgid "Thatch Slab"
+msgstr "Плита из соломы"
+
+#: earthen_building.lua
+msgid "Thatch Stair"
+msgstr "Лестница из соломы"
+
+#: earthen_building.lua
+msgid "Wattle Door Frame"
+msgstr "Дверная рама из плетня"
+
+#: earthen_building.lua
+msgid "Wattle and Daub"
+msgstr ""
+
+#: earthen_building.lua
+msgid "Wet wicker well lining"
+msgstr "Мокрая плетеная облицовка колодца"
+
+#: earthen_building.lua
+msgid "Wicker well lining"
+msgstr "Плетеная облицовка колодца"
+
+#: fibreworking.lua
+msgid "Coarse Fabric"
+msgstr "Грубая ткань"
+
+#: fibreworking.lua
+msgid "Coarse Fibre"
+msgstr "Грубое волокно"
+
+#: fibreworking.lua
+msgid "Fine Fabric"
+msgstr "Тонкая ткань"
+
+#: fibreworking.lua
+msgid "Fine Fibre"
+msgstr "Тонкое волокно"
+
+#: fibreworking.lua
+msgid "Retted Cana Bundle"
+msgstr "Рафинированный тростник"
+
+#: fibreworking.lua
+msgid "Unretted Cana Bundle"
+msgstr "Нерафинированный тростник"
+
+#: fires.lua
+msgid "Charcoal"
+msgstr "Древесный уголь"
+
+#: fires.lua
+msgid "Charcoal Block"
+msgstr "Блок древесного угля"
+
+#: fires.lua
+msgid "Large Charcoal Fire"
+msgstr "Большой костер из древесного угля"
+
+#: fires.lua
+msgid "Large Charcoal Fire (extinguished)"
+msgstr "Большой костер из древесного угля (потушен)"
+
+#: fires.lua
+msgid "Large Charcoal Fire (smoldering)"
+msgstr "Большой костер из древесного угля (тлеющий)"
+
+#: fires.lua
+msgid "Large Wood Fire"
+msgstr "Большой дровяной костер"
+
+#: fires.lua
+msgid "Large Wood Fire (extinguished)"
+msgstr "Большой дровяной костер (потушен)"
+
+#: fires.lua
+msgid "Large Wood Fire (smoldering)"
+msgstr "Большой дровяной костер (тлеющий)"
+
+#: fires.lua
+msgid "Large Wood Fire (unlit)"
+msgstr "Большой дровяной костер (не горит)"
+
+#: fires.lua
+msgid "Small Charcoal Fire"
+msgstr "Малый костер из древесного угля"
+
+#: fires.lua
+msgid "Small Charcoal Fire (extinguished)"
+msgstr "Малый костер из древесного угля (потушен)"
+
+#: fires.lua
+msgid "Small Charcoal Fire (smoldering)"
+msgstr "Малый костер из древесного угля (тлеющий)"
+
+#: fires.lua
+msgid "Small Wood Fire"
+msgstr "Малый дровяной костер"
+
+#: fires.lua
+msgid "Small Wood Fire (extinguished)"
+msgstr "Малый дровяной костер (потушен)"
+
+#: fires.lua
+msgid "Small Wood Fire (smoldering)"
+msgstr "Малый дровяной костер (тлеющий)"
+
+#: fires.lua
+msgid "Small Wood Fire (unlit)"
+msgstr "Малый дровяной костер (не горит)"
+
+#: fires.lua
+msgid "Wood Ash"
+msgstr "Древесная зола"
+
+#: fires.lua
+msgid "Wood Ash Block"
+msgstr "Блок древесной золы"
+
+#: food_crafts.lua
+msgid "All-Purpose Dough"
+msgstr "Тесто из универсальной муки"
+
+#: food_crafts.lua
+msgid "All-Purpose Flour"
+msgstr "Универсальная мука"
+
+#: food_crafts.lua
+msgid "Barshocha Dough"
+msgstr "Тесто из баршоча"
+
+#: food_crafts.lua
+msgid "Basic Crackerbread"
+msgstr "Простая лепёшка"
+
+#: food_crafts.lua
+msgid "Bitter Maraka Flour"
+msgstr "Мука из горького марака"
+
+#: food_crafts.lua
+msgid "Black Bread"
+msgstr "Черный хлеб"
+
+#: food_crafts.lua
+msgid "Bread Dough"
+msgstr "Тесто для хлеба"
+
+#: food_crafts.lua
+msgid "Bread Flour"
+msgstr "Мука для хлеба"
+
+#: food_crafts.lua
+msgid "Burned Anperla"
+msgstr "Сгоревшая анперла"
+
+#: food_crafts.lua
+msgid "Burned Anperla Tuber"
+msgstr "Сгоревший клубень анперлы"
+
+#: food_crafts.lua
+msgid "Burned Bread"
+msgstr "Подгоревший хлеб"
+
+#: food_crafts.lua
+msgid "Burnt Rhuya Flour"
+msgstr "Подгоревшая мука из руйи"
+
+#: food_crafts.lua
+msgid "Cake Dough"
+msgstr "Тесто для выпечки"
+
+#: food_crafts.lua
+msgid "Cake Flour"
+msgstr "Мука для выпечки"
+
+#: food_crafts.lua
+msgid "Cooked Anperla Tuber"
+msgstr "Приготовленный клубень анперлы"
+
+#: food_crafts.lua
+msgid "Cracked Egg"
+msgstr "Разбитое яйцо"
+
+#: food_crafts.lua
+msgid "Crumbly Bread"
+msgstr "Рассыпчатый хлеб"
+
+#: food_crafts.lua
+msgid "Cured Barshocha Flour"
+msgstr "Обработанная мука из баршоча"
+
+#: food_crafts.lua
+msgid "Dough"
+msgstr "Тесто"
+
+#. TR: used in Fermented Doughs, ex: "Fermented Maraka Dough"
+#: food_crafts.lua
+msgid "Fermented @1"
+msgstr "Ферментированное @1"
+
+#: food_crafts.lua
+msgid "Flour"
+msgstr "Мука"
+
+#: food_crafts.lua
+msgid "Fluffy Unleavened Bread"
+msgstr "Мягкий бездрожжевой хлеб"
+
+#: food_crafts.lua
+msgid "Fried Egg"
+msgstr "Яичница"
+
+#: food_crafts.lua
+msgid "Hardy Rhuya Dough"
+msgstr "Тесто из зимней руйи"
+
+#: food_crafts.lua
+msgid "Hardy Rhuya Flour"
+msgstr "Мука из зимней руйи"
+
+#: food_crafts.lua
+msgid "Ikippe Yeast"
+msgstr "Дрожжи Икиппе"
+
+#: food_crafts.lua
+msgid "Infect Dough"
+msgstr ""
+
+#: food_crafts.lua
+msgid "Maraka Cake"
+msgstr "Лепёшка из марака"
+
+#: food_crafts.lua
+msgid "Maraka Cake Burned"
+msgstr "Сгоревшая лепёшка из марака"
+
+#: food_crafts.lua
+msgid "Maraka Dough"
+msgstr "Тесто из марака"
+
+#: food_crafts.lua
+msgid "Maraka Flour"
+msgstr "Мука из марака"
+
+#: food_crafts.lua
+msgid "Mashed Anperla"
+msgstr "Пюре из анперлы"
+
+#: food_crafts.lua
+msgid "Mashed Anperla (uncooked)"
+msgstr "Пюре из анперлы (не приготовленно)"
+
+#: food_crafts.lua
+msgid "Peeled Anperla Tuber"
+msgstr "Очищенный клубень анперлы"
+
+#: food_crafts.lua
+msgid "Raw Hardy Rhuya Flour"
+msgstr "Необработанная мука из зимней руйи"
+
+#: food_crafts.lua
+msgid "Raw Rhuya Flour"
+msgstr "Необработанная мука из руйи"
+
+#: food_crafts.lua
+msgid "Rhuya Dough"
+msgstr "Тесто из руйи"
+
+#: food_crafts.lua
+msgid "Rhuya Flour"
+msgstr "Мука из руйи"
+
+#: food_crafts.lua
+msgid "Sea Salt"
+msgstr ""
+
+#: food_crafts.lua
+msgid "Soft Bread"
+msgstr "Мягкий хлеб"
+
+#: food_crafts.lua
+msgid "Unbaked Maraka Cake"
+msgstr "Невыпеченная лепёшка из марака"
+
+#: food_crafts.lua
+msgid "Uncured Barshocha Flour"
+msgstr "Необработанная мука из баршоча"
+
+#: food_crafts.lua
+msgid "Unleavened Bread"
+msgstr "Бездрожжевой хлеб"
+
+#: glassworking.lua
+msgid "Burnt Wood with Potash"
+msgstr ""
+
+#: glassworking.lua
+msgid "Clay Water Pot With Potash"
+msgstr "Глиняный горшок для воды с калием"
+
+#: glassworking.lua
+msgid "Clay Water Pot with Potash Solution"
+msgstr "Глиняный горшок для воды с раствором калия"
+
+#: glassworking.lua
+msgid "Clear Glass Ingot"
+msgstr "Слиток прозрачного стекла"
+
+#: glassworking.lua
+msgid "Clear Glass Pane"
+msgstr "Прозрачное стекло"
+
+#: glassworking.lua
+msgid "Clear Glass Sand Mix"
+msgstr "Песчаная смесь прозрачного стекла"
+
+#: glassworking.lua
+msgid "Clear Glass Window"
+msgstr "Прозрачное стеклянное окно"
+
+#: glassworking.lua
+msgid "Flowing Potash Solution"
+msgstr "Текучий раствор калия"
+
+#: glassworking.lua
+msgid "Green Glass Ingot"
+msgstr "Слиток зеленого стекла"
+
+#: glassworking.lua
+msgid "Green Glass Pane"
+msgstr "Зеленое стекло"
+
+#: glassworking.lua
+msgid "Green Glass Sand Mix"
+msgstr "Песчаная смесь зеленого стекла"
+
+#: glassworking.lua
+msgid "Green Glass Window"
+msgstr "Зеленое стеклянное окно"
+
+#: glassworking.lua
+msgid "Pane Casting Tray"
+msgstr "Лоток для литья стекла"
+
+#: glassworking.lua
+msgid "Pane Casting Tray With Clear Glass Pane"
+msgstr "Лоток для литья стекла с прозрачным стеклом"
+
+#: glassworking.lua
+msgid "Pane Casting Tray With Green Glass Pane"
+msgstr "Лоток для литья стекла с зеленым стеклом"
+
+#: glassworking.lua
+msgid "Pile of burnt Wood"
+msgstr ""
+
+#: glassworking.lua
+msgid "Potash"
+msgstr "Калий"
+
+#: glassworking.lua
+msgid "Potash Block"
+msgstr "Блок калия"
+
+#: glassworking.lua
+msgid "Potash Solution Source"
+msgstr "Источник раствора калия"
+
+#: glassworking.lua
+msgid "Wooden Water Pot with Potash Solution"
+msgstr "Деревянный горшок для воды с раствором калия"
+
+#: grafitti.lua
+msgid "Flip to stone knife"
+msgstr "Перевернуть на каменный нож"
+
+#: grafitti.lua
+msgid "Painting Kit (glow paint)"
+msgstr "Набор для рисования (светящаяся краска)"
+
+#: grafitti.lua
+msgid "Painting Kit (lime white)"
+msgstr "Набор для рисования (белая известь)"
+
+#: grafitti.lua
+msgid "Painting Kit (ochre red)"
+msgstr "Набор для росписи (охристо-красный)"
+
+#: grafitti.lua
+msgid "Stone Etcher"
+msgstr "Каменный резчик"
+
+#: ironworking.lua
+msgid "Crushed Iron Ore"
+msgstr "Дробленая железная руда"
+
+#: ironworking.lua
+msgid "Flowing Molten Slag"
+msgstr "Текущий расплавленный шлак"
+
+#: ironworking.lua
+msgid "Grant key owner access."
+msgstr "Предоставление доступа владельцу ключа."
+
+#: ironworking.lua
+msgid "Iron Bloom"
+msgstr "Железная мелочь"
+
+#: ironworking.lua
+msgid "Iron Fittings"
+msgstr "Железная арматура"
+
+#: ironworking.lua
+msgid "Iron Ingot"
+msgstr "Железный слиток"
+
+#: ironworking.lua
+msgid "Iron Key"
+msgstr "Железный ключ"
+
+#: ironworking.lua
+msgid "Iron Smelting Mix"
+msgstr "Смесь для плавки железа"
+
+#: ironworking.lua
+msgid "Iron and Slag"
+msgstr "Железо и шлак"
+
+#: ironworking.lua
+msgid "Molten Slag"
+msgstr "Расплавленный шлак"
+
+#: ironworking.lua
+msgid "Protect Item"
+msgstr "Защищает элемент"
+
+#: ironworking.lua
+msgid "Protection Nails"
+msgstr "Защитные гвозди"
+
+#: ironworking.lua
+msgid "Roasted Iron Ore"
+msgstr "Обожженная железная руда"
+
+#: ironworking.lua
+msgid "Roasted Iron Ore Powder"
+msgstr "Порошок из обожженной железной руды"
+
+#: ironworking.lua
+msgid "Slag"
+msgstr "Шлак"
+
+#: ironworking.lua
+msgid "Slag Slab"
+msgstr "Шлаковая плита"
+
+#: ironworking.lua
+msgid "Slag Stair"
+msgstr "Шлаковая лестница"
+
+#: lantern.lua
+msgid "Lantern Case"
+msgstr "Корпус фонаря"
+
+#: lantern.lua
+msgid "Lantern Case with Glass"
+msgstr "Корпус фонаря со стеклом"
+
+#: lantern.lua
+msgid "Lantern Case with a wick"
+msgstr "Корпус фонаря с фитилем"
+
+#: lantern.lua
+msgid "Lit Lantern"
+msgstr "Зажженный фонарь"
+
+#: lantern.lua
+msgid "Unlit Lantern"
+msgstr "Незажженный фонарь"
+
+#. TR: @1 is the translation of "Clear Glass Pane"
+#. @2 is the translation of "Coarse Fibre"
+#: lantern.lua
+msgid "needs a @1 and a wick (@2)!"
+msgstr "требуется @1 и фитиль (@2)!"
+
+#. TR: @1 is the translation of "Clear Glass Pane"
+#: lantern.lua
+msgid "needs a @1!"
+msgstr "требуется @1!"
+
+#. TR: @1 is the translation of "Coarse Fibre"
+#: lantern.lua
+msgid "needs a wick (@1)!"
+msgstr "нужен фитиль (@1)!"
+
+#. TR: name/description of the tool
+#: lever.lua
+msgid "Alignment tool"
+msgstr "Инструмент выравнивания"
+
+#: lever.lua
+msgid "Apply facing to another node"
+msgstr "Применить облицовку к другому узлу"
+
+#: lever.lua
+msgid "Flip to aligner"
+msgstr "Переворачивание на выравниватель"
+
+#: lever.lua
+msgid "Flip to lever"
+msgstr "Перевернуть на рычаг"
+
+#. TR: name/description of the tool
+#: lever.lua
+msgid "Lever"
+msgstr "Рычаг"
+
+#: lever.lua
+msgid "Pick up a node's facing"
+msgstr "Выбор грани узла"
+
+#: lever.lua
+msgid "Rotate axis"
+msgstr "Повернуть ось"
+
+#: lever.lua
+msgid "Rotate face"
+msgstr "Поворот лицевой стороны"
+
+#: lightsource_api.lua
+msgid "@1% fuel left"
+msgstr "Осталось @1% топлива"
+
+#: lightsource_api.lua
+msgid "Empty"
+msgstr "Пустой"
+
+#: lightsource_api.lua
+msgid "Status: @1"
+msgstr "Состояние: @1"
+
+#: plant_crafts.lua
+msgid "Plant Fibre"
+msgstr "Растительное волокно"
+
+#: plant_crafts.lua
+msgid "Stick"
+msgstr "Палка"
+
+#: plant_crafts.lua
+msgid "Vegetable Oil"
+msgstr "Растительное масло"
+
+#: pottery.lua
+msgid "Broken Pottery"
+msgstr "Разбитая керамика"
+
+#: pottery.lua
+msgid "Broken Pottery Slab"
+msgstr "Плита из разбитой керамики"
+
+#: pottery.lua
+msgid "Clay Oil Lamp"
+msgstr "Глиняная масляная лампа"
+
+#: pottery.lua
+msgid "Clay Oil Lamp (Lit)"
+msgstr "Глиняная масляная лампа (горит)"
+
+#: pottery.lua
+msgid "Clay Oil Lamps (x4)"
+msgstr "Глиняные масляные лампы (x4)"
+
+#: pottery.lua
+msgid "Clay Oil Lamps (x4) (unfired)"
+msgstr "Глиняные масляные лампы (x4) (необожженные)"
+
+#: pottery.lua
+msgid "Clay Storage Pot (unfired)"
+msgstr "Глиняный горшок для хранения (необожженный)"
+
+#: pottery.lua
+msgid "Clay Water Pot (unfired)"
+msgstr "Глиняный горшок для воды (необожженный)"
+
+#: pottery.lua
+msgid "Clay Watering Can (unfired)"
+msgstr "Глиняная лейка (необожженная)"
+
+#: pottery.lua
+msgid "Hanging Oil Lamp"
+msgstr "Подвесная масляная лампа"
+
+#: pottery.lua
+msgid "Hanging Oil Lamp (Lit)"
+msgstr "Подвесная масляная лампа (горит)"
+
+#: storage.lua
+msgid "Clay Storage Pot"
+msgstr "Глиняный горшок для хранения"
+
+#: storage.lua
+msgid "Iron Chest"
+msgstr "Железный сундук"
+
+#: storage.lua
+msgid "Primitive Wooden Chest"
+msgstr "Примитивный деревянный сундук"
+
+#: storage.lua
+msgid "Wicker Storage Basket"
+msgstr "Плетеная корзина для хранения"
+
+#: storage.lua
+msgid "Wooden Chest"
+msgstr "Деревянный сундук"
+
+#: storage.lua
+msgid "Woven Storage Basket"
+msgstr "Вязаная корзина для хранения"
+
+#. TR: @1 is a material like "Basalt"
+#. ex of full string: "Basalt Adze"
+#: tools.lua
+msgid "@1 Adze"
+msgstr "Лопатка @1"
+
+#. TR: @1 is a material like "Basalt"
+#. ex of full string: "Basalt Hammer"
+#: tools.lua
+msgid "@1 Hammer"
+msgstr "Молоток @1"
+
+#: tools.lua
+msgid "Bare Hands"
+msgstr "Голые руки"
+
+#. TR: to be used in "Basalt Adze" and "Placed Basalt Adze"
+#. TR: to be used in "Basalt Hammer" and "Placed Basalt Hammer"
+#: tools.lua
+msgid "Basalt"
+msgstr "Базальт"
+
+#: tools.lua
+msgid "Cut any wood"
+msgstr "Резать любое дерево"
+
+#: tools.lua
+msgid "Cut plants faster than bare hands"
+msgstr "Срезайте растения быстрее, чем голыми руками"
+
+#: tools.lua
+msgid "Cut softwood logs"
+msgstr "Рубка бревен мягких пород древесины"
+
+#: tools.lua
+msgid "Dig earth quickly"
+msgstr "Быстро копать землю"
+
+#: tools.lua
+msgid "Dig hard earth"
+msgstr "Копайте твердую землю"
+
+#: tools.lua
+msgid "Dig stone"
+msgstr "Копать камень"
+
+#: tools.lua
+msgid "Digging Stick"
+msgstr "Палка для копания"
+
+#: tools.lua
+msgid "Flat Surface"
+msgstr "Плоская поверхность"
+
+#: tools.lua
+msgid "Flip to stone etcher"
+msgstr "Перевернуть на каменный резчик"
+
+#. TR: to be used in "Granite Adze" and "Placed Granite Adze"
+#. TR: to be used in "Granite Hammer" and "Placed Granite Hammer"
+#: tools.lua
+msgid "Granite"
+msgstr "Гранит"
+
+#: tools.lua
+msgid "Iron Axe"
+msgstr "Железный топор"
+
+#: tools.lua
+msgid "Iron Hoe"
+msgstr "Железная мотыга"
+
+#: tools.lua
+msgid "Iron Mace"
+msgstr "Железная булава"
+
+#: tools.lua
+msgid "Iron Pickaxe"
+msgstr "Железная кирка"
+
+#: tools.lua
+msgid "Iron Shovel"
+msgstr "Железная лопата"
+
+#. TR: to be used in "Jade Adze" and "Placed Jade Adze"
+#: tools.lua
+msgid "Jade"
+msgstr "Нефрит"
+
+#: tools.lua
+msgid "Place tool for cutting crafts"
+msgstr "Положить инструмент для обработки резанием"
+
+#: tools.lua
+msgid "Place tool for farming crafts"
+msgstr "Положить инструмент для обработки растений"
+
+#: tools.lua
+msgid "Place tool for hammering crafts"
+msgstr "Положить инструмент для обработки ударением"
+
+#: tools.lua
+msgid "Place tool for woodworking crafts"
+msgstr "Положить инструмент для деревообработки"
+
+#. TR: @1 is a material like "Basalt"
+#. ex of full string: "Placed Basalt Hammer"
+#: tools.lua
+msgid "Placed @1 Hammer"
+msgstr "Молоток @1"
+
+#. TR: @1 is a material like "Basalt"
+#. ex of full string: "Placed Basalt Adze"
+#: tools.lua
+msgid "Placed @1 adze"
+msgstr "Лопатка @1"
+
+#: tools.lua
+msgid "Placed Digging Stick"
+msgstr "Палка для копания"
+
+#: tools.lua
+msgid "Placed Iron Axe"
+msgstr "Железный топор"
+
+#: tools.lua
+msgid "Placed Iron Hoe"
+msgstr "Железная мотыга"
+
+#: tools.lua
+msgid "Placed Iron Pickaxe"
+msgstr "Железная кирка"
+
+#: tools.lua
+msgid "Placed Iron Shovel"
+msgstr "Железная лопата"
+
+#: tools.lua
+msgid "Placed Stone Knife"
+msgstr "Каменный нож"
+
+#: tools.lua
+msgid "Stone Club"
+msgstr "Каменная дубина"
+
+#: tools.lua
+msgid "Stone Knife"
+msgstr "Каменный нож"
+
+#: tools.lua
+msgid "Strike"
+msgstr "Ударить"
+
+#: tools.lua
+msgid "Stun animals"
+msgstr "Оглушать животных"
+
+#: tools.lua
+msgid "Till soil"
+msgstr "Обрабатывать почву"
+
+#: tools.lua
+msgid "Till soil quickly"
+msgstr "Быстро обработайте почву"
+
+#: tools.lua
+msgid "Till soil slowly"
+msgstr "Медленно обрабатывайте почву"
+
+#: torch.lua
+msgid "Torch"
+msgstr "Факел"
+
+#: ucsigns.lua
+msgid "@1 Sign"
+msgstr "Табличка из @1"
+
+#: ucsigns.lua
+msgid "Iron Sign"
+msgstr "Железная табличка"
+
+#: ucsigns.lua
+msgid "Oiled Sign"
+msgstr "Лакированая деревянная табличка"
+
+#: ucsigns.lua
+msgid "Signs"
+msgstr "Таблички"
+
+#: waterworking.lua
+#, fuzzy
+msgid "Clay Water Pot"
+msgstr "Глиняный горшок для воды"
+
+#: waterworking.lua
+#, fuzzy
+msgid "Clay Watering Can"
+msgstr "Глиняная лейка"
+
+#: waterworking.lua
+msgid "Clear Glass Bottle"
+msgstr "Прозрачная стеклянная бутылка"
+
+#: waterworking.lua
+msgid "Freshwater"
+msgstr "Пресной водой"
+
+#: waterworking.lua
+msgid "Green Glass Bottle"
+msgstr "Зеленая стеклянная бутылка"
+
+#: waterworking.lua
+msgid "Salt Water"
+msgstr "Соленой водой"
+
+#. TR: Clay Water Pot that contained salty water that evaporated from it
+#. The salt can then be collected from it
+#: waterworking.lua
+msgid "Salty Clay Water Pot"
+msgstr "Горшок для воды с солью"
+
+#: waterworking.lua
+msgid "Water Pot"
+msgstr "Горшок для воды"
+
+#: waterworking.lua
+#, fuzzy
+msgid "Wooden Water Pot"
+msgstr "Деревянный горшок для воды"
+
+#: waterworking.lua
+#, fuzzy
+msgid "Wooden Watering Can"
+msgstr "Деревянная лейка"
+
+#: woodworking.lua
+msgid "Wooden Floor Boards"
+msgstr "Деревянные доски пола"
+
+#: woodworking.lua
+msgid "Wooden Ladder"
+msgstr "Деревянная лестница"
+
+#: woodworking.lua
+msgid "Wooden Stairs"
+msgstr "Деревянные ступеньки"
+
+#~ msgid "Blocks"
+#~ msgstr "Блоки"
+
+#~ msgid "Bricks"
+#~ msgstr "Кирпичи"
+
+#~ msgid "Clay Water Pot with Freshwater"
+#~ msgstr "Глиняный горшок с пресной водой"
+
+#~ msgid "Clay Water Pot with Salt Water"
+#~ msgstr "Глиняный горшок с соленой водой"
+
+#~ msgid "Clay Watering Can with Freshwater"
+#~ msgstr "Глиняная лейка с пресной водой"
+
+#~ msgid "Clay Watering Can with Salt Water"
+#~ msgstr "Глиняная лейка с соленой водой"
+
+#~ msgid "Claystone"
+#~ msgstr "Аргиллит"
+
+#~ msgid "Clear Glass Bottle With Freshwater"
+#~ msgstr "Прозрачная стеклянная бутылка с пресной водой"
+
+#~ msgid "Clear Glass Bottle With Salt Water"
+#~ msgstr "Прозрачная стеклянная бутылка с соленой водой"
+
+#~ msgid "Conglomerate"
+#~ msgstr "Конгломерат"
+
+#~ msgid "Coquina"
+#~ msgstr "Ракушечник"
+
+#~ msgid "Empty Clay Water Pot"
+#~ msgstr "Пустой глиняный горшок для воды"
+
+#~ msgid "Empty Clay Watering Can"
+#~ msgstr "Пустая глиняная лейка"
+
+#~ msgid "Empty Wooden Water Pot"
+#~ msgstr "Пустой деревянный горшок для воды"
+
+#~ msgid "Empty Wooden Watering Can"
+#~ msgstr "Пустая деревянная лейка"
+
+#~ msgid "Gneiss"
+#~ msgstr "Гнейс"
+
+#~ msgid "Green Glass Bottle With Freshwater"
+#~ msgstr "Зеленая стеклянная бутылка с пресной водой"
+
+#~ msgid "Green Glass Bottle With Salt Water"
+#~ msgstr "Зеленая стеклянная бутылка с соленой водой"
+
+#~ msgid "Ironstone"
+#~ msgstr "Железняк"
+
+#~ msgid "Limestone"
+#~ msgstr "Известняк"
+
+#~ msgid "Sandstone"
+#~ msgstr "Песчаник"
+
+#~ msgid "Scoria"
+#~ msgstr "Шлак"
+
+#~ msgid "Siltstone"
+#~ msgstr "Алевролит"
+
+#, fuzzy
+#~| msgid "Soup Pot"
+#~ msgid "Soup pot"
+#~ msgstr "Горшок для супа"
+
+#, fuzzy
+#~| msgid "Status: @1 pot (cooking)"
+#~ msgid "Status: @1 (cooking)"
+#~ msgstr "Статус: Готовится - @1"
+
+#, fuzzy
+#~| msgid "Status: @1 pot (finished)"
+#~ msgid "Status: @1 (finished)"
+#~ msgstr "Статус: Готов - @1"
+
+#~ msgid "Status: @1 pot"
+#~ msgstr "Статус: Содержит - @1"
+
+#~ msgid "Wooden Water Pot with Freshwater"
+#~ msgstr "Деревянный горшок с пресной водой"
+
+#~ msgid "Wooden Water Pot with Salt Water"
+#~ msgstr "Деревянный горшок с соленой водой"
+
+#~ msgid "Wooden Watering Can with Freshwater"
+#~ msgstr "Деревянная лейка с пресной водой"
+
+#~ msgid "Wooden Watering Can with Salt Water"
+#~ msgstr "Деревянная лейка с соленой водой"

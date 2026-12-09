@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 16:52+0200\n"
+"PO-Revision-Date: 2026-10-09 19:43+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: api.lua
+msgid "Select your gender"
+msgstr "Wählen Sie Ihr Geschlecht"
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Male"
+msgstr "Mann"
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Female"
+msgstr "Frau"
+
+#: clothing/cloth_composing.lua
+msgid "Naked"
+msgstr "Nackt"
+
+#: clothing/cloth_definitions.lua
+msgid "Head"
+msgstr "Kopf"
+
+#: clothing/cloth_definitions.lua
+msgid "Upper"
+msgstr "Oberteil"
+
+#: clothing/cloth_definitions.lua
+msgid "Lower"
+msgstr "Unterteil"
+
+#: clothing/cloth_definitions.lua
+msgid "Footwear"
+msgstr "Schuhwerk"
+
+#: clothing/cloth_definitions.lua
+msgid "Cape"
+msgstr "Umhang"
+
+#: clothing/cloth_definitions.lua
+msgid "Keeps you warm in bed"
+msgstr "Hält Sie im Bett warm"
+
+#: clothing/cloth_definitions.lua
+msgid "Unisex"
+msgstr "Unisex"
+
+#: clothing/cloth_definitions.lua
+msgid "Wear clothing"
+msgstr "Kleidung tragen"
+
+#: clothing/cloth_definitions.lua
+msgid "Purple Stripe Summer T-shirt"
+msgstr "Violett gestreiftes Sommer-T-Shirt"
+
+#: clothing/cloth_definitions.lua
+msgid "Fresh Summer Denim Shorts"
+msgstr "Sommerliche Jeansshorts"
+
+#: clothing/cloth_definitions.lua
+msgid "Common Black Shoes"
+msgstr "Gewöhnliche schwarze Schuhe"
+
+#: clothing/cloth_definitions.lua
+msgid "Pink Bow"
+msgstr "Rosa Schleife"
+
+#: clothing/cloth_definitions.lua
+msgid "Classic Green Sweater"
+msgstr "Klassischer grüner Pullover"
+
+#: clothing/cloth_definitions.lua
+msgid "Fine Blue Pants"
+msgstr "Fine blaue Hose"
+
+#: clothing/equip.lua
+msgid "Clothing"
+msgstr "Kleidung"
+
+#: clothing/equip.lua
+msgid "Min Temperature Tolerance: @1"
+msgstr "Min. Temperaturtoleranz: @1"
+
+#: clothing/equip.lua
+msgid "Max Temperature Tolerance: @1"
+msgstr "Max. Temperaturtoleranz: @1"
+
+#: clothing/equip.lua
+msgid "You can't equip a blanket outside of a bed."
+msgstr "Man kann eine Decke nicht außerhalb eines Bettes nutzen."
+
+#: clothing/equip.lua
+msgid "You already wear that!"
+msgstr "Das tragen Sie bereits!"
+
+#: clothing/equip.lua
+msgid "@1 equipped!"
+msgstr "@1 wurde angezogen!"
+
+#: hand.lua
+msgid "Your hand"
+msgstr "Ihre Hand"
+
+#: hand.lua
+msgid "Dig / Punch / Stun small animals / Grab animals"
+msgstr "Graben / Schlagen / kleine Tiere betäuben / Tiere greifen"
+
+#: hand.lua
+msgid "Split certain blocks"
+msgstr "Bestimmte Blöcke teilen"
+
+#: hand.lua
+msgid "Select a place for crafting / Drink"
+msgstr "Einen Platz zum Fertigen wählen / Trinken"
+
+#: hand.lua
+msgid "You were given a hand!"
+msgstr "Ihnen wurde eine Hand gegeben!"
+
+#: hand.lua
+msgid "Check your inventory!"
+msgstr "Prüfen Sie Ihr Inventar!"

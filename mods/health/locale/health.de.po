@@ -1,0 +1,188 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 17:13+0200\n"
+"PO-Revision-Date: 2026-10-07 13:40+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#: effects/drunk.lua
+msgid "Drunk"
+msgstr "Betrunken"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(extreme)"
+msgstr "(extrem)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(mild)"
+msgstr "(mild)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(moderate)"
+msgstr "(mäßig)"
+
+#: effects/drunk.lua effects/hepatotoxicity.lua effects/metastim.lua
+#: effects/neurotoxicity.lua effects/photosensitivity.lua effects/tiku_high.lua
+msgid "(severe)"
+msgstr "(schwer)"
+
+#: effects/dust_fever.lua
+msgid "Dust Fever"
+msgstr "Staubfieber"
+
+#: effects/food_poisoning.lua
+msgid "Food poisoning"
+msgstr "Lebensmittelvergiftung"
+
+#: effects/fungal_infection.lua
+msgid "Fungal Infection"
+msgstr "Pilzinfektion"
+
+#: effects/hangover.lua
+msgid "Hangover"
+msgstr "Kater"
+
+#: effects/hepatotoxicity.lua
+msgid "Hepatotoxicity"
+msgstr "Hepatotoxizität"
+
+#: effects/metastim.lua
+msgid "Meta-stim"
+msgstr "Meta-Stim"
+
+#: effects/neurotoxicity.lua
+msgid "Neurotoxicity"
+msgstr "Neurotoxizität"
+
+#: effects/parasites.lua
+msgid "Intestinal Parasites"
+msgstr "Darmparasiten"
+
+#: effects/photosensitivity.lua
+msgid "Photosensitivity"
+msgstr "Lichtempfindlichkeit"
+
+#: effects/tiku_high.lua
+msgid "Tiku High"
+msgstr "Tiku-Hoch"
+
+#: food.lua
+msgid "This is inedible."
+msgstr "Dies ist ungenießbar."
+
+#: food.lua
+msgid "Eat"
+msgstr "Essen"
+
+#: health_states.lua
+msgid "Hypothermia"
+msgstr "Hypothermie"
+
+#: health_states.lua
+msgid "Hyperthermia"
+msgstr "Hyperthermie"
+
+#: health_states.lua
+msgid "Exhausted"
+msgstr "Erschöpft"
+
+#: health_states.lua
+msgid "Weary"
+msgstr "Erschöpft"
+
+#: health_states.lua
+msgid "Tired"
+msgstr "Müde"
+
+#: health_states.lua
+msgid "Well-rested"
+msgstr "Gut ausgeruht"
+
+#: health_states.lua
+msgid "Emaciated"
+msgstr ""
+
+#: health_states.lua
+msgid "Starving"
+msgstr "Verhungernd"
+
+#: health_states.lua
+msgid "Thin"
+msgstr "Dünn"
+
+#: health_states.lua
+msgid "Well-fed"
+msgstr "Gut ernährt"
+
+#: health_states.lua
+msgid "Dying of thirst"
+msgstr "Verdurstend"
+
+#: health_states.lua
+msgid "Parched"
+msgstr ""
+
+#: health_states.lua
+msgid "Very thirsty"
+msgstr "Sehr durstig"
+
+#: health_states.lua
+msgid "Thirsty"
+msgstr "Durstig"
+
+#: health_states.lua
+msgid "Resting"
+msgstr "Ruhend"
+
+#: health_states.lua
+msgid "(Shivering)"
+msgstr "(Zitternd)"
+
+#: health_states.lua
+msgid "poorly"
+msgstr "schlecht"
+
+#: health_states.lua
+msgid "(Sweating)"
+msgstr "(Schwitzend)"
+
+#: health_states.lua
+msgid "comfortably"
+msgstr "komfortabel"
+
+#~ msgid "Caveman in ice"
+#~ msgstr "Höhlenmensch im Eis"
+
+#~ msgid "Frozen"
+#~ msgstr "Eingefroren"
+
+#~ msgid "Frostbitten"
+#~ msgstr "Frostig"
+
+#~ msgid "Chilled"
+#~ msgstr "Kühl"
+
+#~ msgid "Too warm"
+#~ msgstr "Zu warm"
+
+#~ msgid "Heat stroke"
+#~ msgstr "Hitzschlag"
+
+#~ msgid "Cooked"
+#~ msgstr "Gekocht"
+
+#~ msgid "Bones and ash"
+#~ msgstr "Knochen und Asche"
+
+#~ msgid "body temp"
+#~ msgstr "Körpertemp."

@@ -1,0 +1,91 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 12:39+0200\n"
+"PO-Revision-Date: 2026-08-30 16:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: ltt_convert 0.2.1\n"
+
+#. TR: @1 is "Dump or pack" or "Pack"
+#: init.lua
+msgid "@1 contents into storage"
+msgstr "Inhalte in Lager @1"
+
+#. TR: @1 is the number of empty slots of the bag
+#: init.lua
+msgid "@1 empty"
+msgstr "@1 leer"
+
+#. TR: @1 is the number of full slots of the bag
+#: init.lua
+msgid "@1 full"
+msgstr "@1 voll"
+
+#. TR: @1 is the number of partially filled slots of the bag
+#: init.lua
+msgid "@1 partial"
+msgstr "@1 zum Teil"
+
+#. TR: @1 is a player's name, @2 is the description of the bag
+#. ex: Lili's Wowen Bag
+#: init.lua
+msgid "@1's @2"
+msgstr "@1s @2"
+
+#. TR: Dump the content of your bag to targeted storage
+#: init.lua
+msgid "Dump Into Storage"
+msgstr "In Lagerplatz abladen"
+
+#: init.lua
+msgid "Dump or pack"
+msgstr "Abladen oder packen"
+
+#. TR: applies to a backpack
+#. ex: "Woven Bag (Empty)"
+#: init.lua
+msgid "Empty"
+msgstr "Leer"
+
+#. TR: @1 is the description of the bag
+#. Ex: "Empty Woven Bag"
+#: init.lua
+msgid "Empty @1"
+msgstr "Leere @1"
+
+#. TR: applies to a backpack
+#. ex: "Woven Bag (Full)"
+#: init.lua
+msgid "Full"
+msgstr "Voll"
+
+#. TR: @1 is the description of the bag
+#. Ex: "Full Woven Bag"
+#: init.lua
+msgid "Full @1"
+msgstr "Volle @1"
+
+#: init.lua
+msgid "Pack"
+msgstr "Packen"
+
+#. TR: Move the content of the storage to your bag
+#: init.lua
+msgid "Pack Up Storage"
+msgstr "Lagerplatz einpacken"
+
+#. TR: Slots are bag's slot to display filled states
+#. ex: "Slots: 1 full, 3 partial, 2 empty"
+#: init.lua
+msgid "Slots: "
+msgstr "Plätze: "
+
+#~ msgid "Dump"
+#~ msgstr "Abladen"

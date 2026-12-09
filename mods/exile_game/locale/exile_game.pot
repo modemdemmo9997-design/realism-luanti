@@ -1,0 +1,392 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 23:21+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: currentrevision.lua
+msgid "Display the current git revision"
+msgstr ""
+
+#: currentrevision.lua
+msgid "This server is currently running git revision"
+msgstr ""
+
+#: interface/infotext.lua
+msgid "Owner:"
+msgstr ""
+
+#: interface/infotext.lua
+msgid "Label:"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "'Save this'"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "'Use this'"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Recipe hints require pressing a button"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Enable wide HUDbar"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Show numeric stats"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Enable Break-taker popup"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Allow digging with a full inventory"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Crafting mode"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Keep fixed order for recipes"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Disable music"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "Temperature scale"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "GUI theme"
+msgstr ""
+
+#: interface/playersettings.lua
+msgid "HUD Opacity"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Default"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Antiglass"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Antiblue"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Legacy Grey"
+msgstr ""
+
+#: interface/themes.lua
+msgid "New Grey"
+msgstr ""
+
+#: interface/themes.lua
+msgid "Coal Black"
+msgstr ""
+
+#: protection.lua
+msgid "Access List"
+msgstr ""
+
+#: protection.lua
+msgid "Delete"
+msgstr ""
+
+#: protection.lua
+msgid "Close"
+msgstr ""
+
+#: protection.lua
+msgid "Access list empty."
+msgstr ""
+
+#: protection.lua
+msgid "Deleted @1 from access list."
+msgstr ""
+
+#: protection.lua
+msgid "Can't grant access to items you don't own"
+msgstr ""
+
+#: protection.lua
+msgid "@1 already has access"
+msgstr ""
+
+#: protection.lua
+msgid "@1 has been granted access"
+msgstr ""
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Label"
+msgstr ""
+
+#: storage_api.lua triggers.lua zones.lua
+msgid "Set"
+msgstr ""
+
+#: storage_api.lua
+msgid "Crafted by"
+msgstr ""
+
+#: storage_api.lua
+msgid "Burnt Storage Pile"
+msgstr ""
+
+#: triggers.lua
+msgid "Invalid teleport vector, must be '(x,y,z)'"
+msgstr ""
+
+#: triggers.lua
+msgid "Reset player"
+msgstr ""
+
+#: triggers.lua
+msgid "Will reset player stats to full"
+msgstr ""
+
+#: triggers.lua
+msgid "Hits player for <value> damage, 1-20"
+msgstr ""
+
+#: triggers.lua
+msgid "Hurt player"
+msgstr ""
+
+#: triggers.lua
+msgid "Set energy"
+msgstr ""
+
+#: triggers.lua
+msgid "Set player energy to <value> percent"
+msgstr ""
+
+#: triggers.lua
+msgid "Set HP"
+msgstr ""
+
+#: triggers.lua
+msgid "Set player hp to <value>, 0-20"
+msgstr ""
+
+#: triggers.lua
+msgid "Set hunger"
+msgstr ""
+
+#: triggers.lua
+msgid "Set player hunger to <value> percent"
+msgstr ""
+
+#: triggers.lua
+msgid "Set player thirst to <value> percent"
+msgstr ""
+
+#: triggers.lua
+msgid "Set thirst"
+msgstr ""
+
+#: triggers.lua
+msgid "Send player to an exact xyz position"
+msgstr ""
+
+#: triggers.lua
+msgid "Teleport"
+msgstr ""
+
+#: triggers.lua
+msgid "Relaport"
+msgstr ""
+
+#: triggers.lua
+msgid "Send player a relative xyz distance"
+msgstr ""
+
+#: triggers.lua
+msgid "Clear inventory"
+msgstr ""
+
+#: triggers.lua
+msgid "Empties main inventory"
+msgstr ""
+
+#: triggers.lua
+msgid "Set inventory"
+msgstr ""
+
+#: triggers.lua
+msgid "Overwrite player inv with contents"
+msgstr ""
+
+#: triggers.lua
+msgid "Give item"
+msgstr ""
+
+#: triggers.lua
+msgid "Gives an item, in itemstring format"
+msgstr ""
+
+#: triggers.lua
+msgid "This requires a unique label."
+msgstr ""
+
+#: triggers.lua
+msgid "Changes weather displayed to player"
+msgstr ""
+
+#: triggers.lua
+msgid "Set weather"
+msgstr ""
+
+#: triggers.lua
+msgid "Use /set_weather help to list available weather."
+msgstr ""
+
+#: triggers.lua
+msgid "Reset weather"
+msgstr ""
+
+#: triggers.lua
+msgid "Restores normal weather for player"
+msgstr ""
+
+#: triggers.lua
+msgid "Hide hud elements"
+msgstr ""
+
+#: triggers.lua
+msgid "Hide health/energy/thirst/hunger/temp/"
+msgstr ""
+
+#: triggers.lua
+msgid "/enviro_temp/effects by names, or all"
+msgstr ""
+
+#: triggers.lua
+msgid "Restore all hidden hud elements"
+msgstr ""
+
+#: triggers.lua
+msgid "Show hud elements"
+msgstr ""
+
+#: triggers.lua
+msgid ""
+"Display an image and text\n"
+"<icon name.png>,<text>"
+msgstr ""
+
+#: triggers.lua
+msgid "Show hud splash"
+msgstr ""
+
+#: triggers.lua
+msgid "Value:"
+msgstr ""
+
+#: triggers.lua
+msgid "False"
+msgstr ""
+
+#: triggers.lua
+msgid "True"
+msgstr ""
+
+#: triggers.lua zones.lua
+msgid "Unset"
+msgstr ""
+
+#: triggers.lua
+msgid "Exile trigger node"
+msgstr ""
+
+#: triggers.lua
+msgid "Configured trigger"
+msgstr ""
+
+#: utility/general.lua
+msgid "Yes"
+msgstr ""
+
+#: utility/general.lua
+msgid "No"
+msgstr ""
+
+#: utility/node.lua
+msgid "@1's @2"
+msgstr ""
+
+#: zones.lua
+msgid "Error in zone def ranges"
+msgstr ""
+
+#: zones.lua
+msgid "Upper corner"
+msgstr ""
+
+#: zones.lua
+msgid "( North / Up / East )"
+msgstr ""
+
+#: zones.lua
+msgid "Here"
+msgstr ""
+
+#: zones.lua
+msgid "Lower corner"
+msgstr ""
+
+#: zones.lua
+msgid "( South / Down / West )"
+msgstr ""
+
+#: zones.lua
+msgid "Range type:"
+msgstr ""
+
+#: zones.lua
+msgid "( Absolute is either inside or out. )"
+msgstr ""
+
+#: zones.lua
+msgid "( Radial and cubic fade towards the edge. )"
+msgstr ""
+
+#: zones.lua
+msgid "Range"
+msgstr ""
+
+#: zones.lua
+msgid "Copy"
+msgstr ""
+
+#: zones.lua
+msgid "Values"
+msgstr ""
+
+#: zones.lua
+msgid "Exile zone trigger node"
+msgstr ""

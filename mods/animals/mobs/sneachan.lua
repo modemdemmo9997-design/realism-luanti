@@ -1,0 +1,271 @@
+----------------------------------------------------------------------
+-- Sneachan
+--small insect.
+--[[
+    Land living
+    Dislikes bright light, eats sediment, plants,
+]]
+---------------------------------------------------------------------
+
+-- Internationalization
+local S = animals.S
+
+local random = math.random
+
+
+-----------------------------------
+local function brain(self)
+    -- calculate instantanious effects
+    animals.core_hp(self)
+
+    if mobkit.timer(self,1) then
+
+        local pos = mobkit.get_stand_pos(self)
+
+        --die from exhaustion or age
+        if not animals.core_life(self, pos) then
+            return
+        end
+
+        ------------------
+        --Emergency actions
+
+
+        local prty = mobkit.get_queue_priority(self)
+        -------------------
+        --High priority actions
+        local pred
+
+        if prty < 50 then
+
+
+            --Threats
+            local plyr = animals.get_nearby_player(self)
+            if plyr then
+                animals.fight_or_flight(self, plyr)
+            end
+
+            pred = animals.predator_avoid(self)
+
+        end
+
+
+        ----------------------
+        --Low priority actions
+
+        if prty < 20 then
+
+            --territorial behaviour
+            local rival = animals.territorial(self, true)
+
+
+            --feeding
+            local light = (core.get_node_light(pos) or 0)
+
+            if light <= 12 then
+                --hungry eat stuff in the dark
+                if self.energy < self.energy_max then
+                    if  animals.eat_flora(pos, 0.005) == true then
+                        self:modify('energy',10)
+                    elseif animals.eat_grassy_sediment_under(pos, 0.008) == true then
+                        self:modify('energy',5)
+                    else
+                        --wander random
+                        animals.animate(self,'walk')
+                        --mobkit.hq_roam(self,10)
+                        animals.hq_roam_surface_group(self, 'spreading', 20)
+                    end
+                else
+                    --full
+                    mobkit.hq_roam(self,1)
+                end
+            elseif random()<0.5 and self.energy < self.energy_max then
+                --slower, less effective feeding during day
+                if  animals.eat_flora(pos, 0.001) then
+                    self:modify('energy',4)
+                elseif animals.eat_grassy_sediment_under(pos, 0.001) then
+                    self:modify('energy',1)
+                else
+                    --wander random
+                    animals.animate(self,'walk')
+                    animals.hq_roam_dark(self,10)
+                end
+            else
+                --get out of the light
+                animals.hq_roam_dark(self,15)
+            end
+
+
+
+
+            --reproduction
+            --asexual parthogenesis, eggs
+            -- full health, no rival or pred
+            if self.hp >= self.max_hp and not (rival or pred) then
+                local age = self.age
+                -- energy over 140% of energy_max and on 0.8% chance
+                if self.energy >= self.energy_egg * 1.4 and random() < 0.008 then
+                    animals.place_egg(self, pos)
+                -- higher chance of laying eggs near death
+                elseif self.energy > self.energy_egg * 1.05
+                    and age >= self.lifespan * 0.8 and random() < 0.05 then
+
+                    animals.place_egg(self, pos)
+                -- don't even depend on checking own energy
+                elseif self.energy > 25 and age >= self.lifespan * 0.935 then
+                  -- 15% for over 93.5% lifespan, 35% for over 96% lifespan,
+                  -- 80% for over 98% lifespan
+                  local lay_chance = age > self.lifespan * 0.98 and 0.8
+                      or age > self.lifespan * 0.96 and 0.35 or 0.15
+                      animals.emergency_egg(self, pos, nil, lay_chance)
+                end
+            end
+
+        end
+
+        -------------------
+        --generic behaviour
+        if mobkit.is_queue_empty_high(self) then
+            animals.animate(self,'walk')
+            animals.hq_roam_dark(self,10,1)
+        end
+    end
+end
+
+
+
+
+
+
+---------------
+-- the CREATURE
+---------------
+
+----------------------------------------------
+-- SETTING OF SNEACHAN INTERACTOR SETTINGS
+animals.add_interactors("animals:sneachan","predators",
+                        "animals:pegasun", "animals:pegasun_male",
+                        "animals:chichasa", "animals:chichasa_male",
+                        "animals:kubwakubwa", "animals:darkasthaan")
+-- don't need to tell impethu we're a rival of them
+animals.add_interactors("animals:sneachan","rivals", "self", "animals:impethu", false)
+
+-- Animal Data
+local self_data -- define earlier for utilization in functions
+self_data = {
+    initial_properties = {
+        max_hp = 3,
+        physical = true,
+        collide_with_objects = true,
+        collisionbox = {-0.1, -0.01, -0.1, 0.1, 0.15, 0.1},
+        visual = "mesh",
+        mesh = "animals_sneachan.b3d",
+        textures = {"animals_sneachan.png"},
+        visual_size = {x = 1, y = 1},
+        makes_footstep_sound = true,
+    },
+    _desc = S("Sneachan"),
+    timeout = 0,
+
+    -- animal stats
+    lung_capacity = 10,
+    -- comfort temps
+    min_temp = 1,
+    max_temp = 50,
+    -- is it land-borne (1), sea-borne (2), or amphibious (3)?
+    class = 1,
+    -- energy
+    energy_max = 5000,--secs it can survive without food
+    energy_egg = "energy_max*0.5",--(self_data.energy_max*0.5)
+    --energy that goes to egg
+    egg_time = 60*10,
+    young_per_egg = {3,7}, --will get this/energy_egg starting energy
+    emergency_egg_chance = 0.9,
+    -- lifespan
+    lifespan = "energy_max*2",
+    mature_age = "energy_max*0.24",
+    -- interactions
+    -- predators + rivals automatically defined in registration
+    consume_predators = false,
+    player_interaction = 0.01,
+    predator_interactions = 0.01, -- fight chance against preds
+    capture_interactions = {
+        hand = 0.85,
+        club = 1,
+    },
+    -- logic for mobkit
+    logic = brain,
+    --movement
+    springiness=0,
+    buoyancy = 1.01,
+    max_speed = 1,                                       -- m/s
+    jump_range=1.8,                                      -- nodes/meters
+    -- attack, used as argument `tool_capabilities`
+    attack={range=0.15, damage_groups={fleshy=1}},
+    -- position of jaws, will be scaled with visual_size
+    attack_orig={x=0.15,y=0.05},
+    armor_groups = {fleshy=100},
+    -- settings
+    max_pop = 20,
+    animation = {
+        walk={range={x=0, y=20}, speed=20, loop=true},
+        fast={range={x=0, y=20}, speed=40, loop=true},
+        stand={range={x=0, y=20}, speed=10, loop=true},
+        dead = {range ={x=0, y=0},speed = 0,loop=false},
+    },
+    sounds = {
+        warn = {
+            name = "animals_sneachan_warn",
+            gain={0.05, 0.2},
+            fade={0.5, 1.5},
+            pitch={0.6, 1.3},
+        },
+    },
+    --on actions
+    drops = "animals:carcass_invert_small",
+    on_rightclick = function(self, clicker)
+        -- show some reaction
+        animals.fight_or_flight(self, clicker)
+    end,
+    _on_death = function(self, pos)
+        -- emergency eggs, to avoid extinction during cold days (e.g. Hunger):
+        -- lay an egg unless too young and only if it is cold
+
+        -- Allow eggs if creature survived at least one day and one night.
+        -- In connection with temps required for hatching this can be expected
+        -- to happen frequently enough to avoid extinction.
+        if self.age < self.mature_age then -- 1200 secs or 1 day in-game
+            return  -- too young
+        end
+        -- skip unless it is cold
+        local good_temp,temp_status = animals.temp_comfy(self)
+        if good_temp or temp_status ~= "cold" then
+            return
+        end
+        animals.emergency_egg(self, pos)
+    end,
+    -- eggs
+    egg = {
+        tiles = {"animals_sneachan_eggs.png"},
+        egg_conditions_correct = function(pos,data)
+            data = data or EXILE.get_nodedef(pos)
+            if not data then return false,true end -- break egg
+            local egg_time = data.egg_time
+            local temp = climate.get_point_temp(pos)
+            local light = (core.get_node_light(pos) or 0)
+            local comflight = light <= 10 -- comfortable light
+            -- comfortable temp: if not bright daylight > 9C, > 18C otherwise
+            local comftemp = comflight and temp > 9 or temp > 18
+            -- if temp comfy: chance for hatching of 30% if "day", 100 otherwise
+            -- if not temp comfy: try later -> return an increased timeout
+            local hatch = comftemp and (comflight or 0.3) or false
+            local new_egg_time
+            if not comftemp then
+                new_egg_time = random(egg_time*2, egg_time*4)
+            end
+            return hatch, new_egg_time
+        end,
+    },
+    -- spawnegg (live animal) handled in animal registration
+}
+animals.register_animal("animals:sneachan",self_data)

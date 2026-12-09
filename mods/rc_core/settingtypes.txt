@@ -1,0 +1,9 @@
+[rc_core]
+
+# Time budget per server step for simulation jobs, in milliseconds.
+# Lower = smoother on weak devices, but simulation runs slower.
+rc_core_budget_ms (Simulation budget per step (ms)) float 4.0 0.5 20.0
+
+# Target server step length in seconds.
+# The budget shrinks automatically when steps run longer than this.
+rc_core_target_step (Target step length (s)) float 0.1 0.03 0.5

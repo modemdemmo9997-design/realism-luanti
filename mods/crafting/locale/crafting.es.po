@@ -1,0 +1,158 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-13 21:23+0200\n"
+"PO-Revision-Date: 2026-09-20 14:41+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#. TR: @1: creator of @2: a tool, bag or chest, ...
+#. Ex: "Thor's Hammer"
+#: api.lua
+msgid "@1's @2"
+msgstr "@2 de @1"
+
+#: api.lua gui/recipes_panel.lua
+msgid "Missing required items!"
+msgstr "¡Faltan productos necesarios!"
+
+#: groups.lua
+msgid "@1 (@2)"
+msgstr "@1 (@2)"
+
+#: groups.lua
+msgid "Any @1"
+msgstr "Cualquier @1"
+
+#: groups.lua
+#, fuzzy
+#| msgid "Any empty @1"
+msgid "Any Empty @1"
+msgstr "Cualquier @1 vacío"
+
+#: groups.lua
+msgid "Bioluminescent"
+msgstr "Bioluminiscente"
+
+#: groups.lua
+msgid "Bundleable Fiber"
+msgstr "Fibra Agrupable"
+
+#: groups.lua
+msgid "Compostable"
+msgstr "Compostable"
+
+#: groups.lua
+msgid "Fibrous Plant"
+msgstr "Planta Fibrosa"
+
+#: groups.lua
+msgid "Fruit"
+msgstr "Fruta"
+
+#: groups.lua
+#, fuzzy
+#| msgid "Hard wood"
+msgid "Hard Wood"
+msgstr "Madera dura"
+
+#: groups.lua
+msgid "Log"
+msgstr "Tronco"
+
+#: groups.lua
+msgid "Pottery"
+msgstr "Cerámica"
+
+#: groups.lua
+msgid "Seed"
+msgstr "Semilla"
+
+#: groups.lua
+msgid "Woodslab"
+msgstr "Tabla de Madera"
+
+#: groups.lua
+msgid "Woody Plant"
+msgstr "Planta Leñosa"
+
+#: gui/crafting_FS.lua
+msgid "Filter"
+msgstr "Filtrar"
+
+#: gui/crafting_FS.lua
+msgid "Hint"
+msgstr "Pista"
+
+#: gui/crafting_FS.lua
+msgid "Reset"
+msgstr "Reiniciar"
+
+#: gui/crafting_FS.lua
+msgid "Save this"
+msgstr "Guardar esto"
+
+#: gui/recipes_panel.lua
+msgid "@1:"
+msgstr "@1:"
+
+#. TR: @1:item description, @2@3: calculated amount
+#. Ex: "Stick: Craft 5 x 2."
+#: gui/recipes_panel.lua
+msgid "@1: Craft @2@3."
+msgstr "@1: Elaborar @2@3."
+
+#: gui/recipes_panel.lua
+msgid "First, select an item to craft."
+msgstr "Selecciona primero un producto a elaborar."
+
+#: gui/recipes_panel.lua
+msgid "Not enough room to transfer everything"
+msgstr "No hay espacio suficiente para transferir todo"
+
+#: gui/recipes_panel.lua
+msgid "Tool ("
+msgstr "Herramienta ("
+
+#: gui/recipes_panel.lua
+msgid "Will be crafted @1 times"
+msgstr "Será elaborado @1 veces"
+
+#: gui/recipes_panel.lua
+msgid "or"
+msgstr "o"
+
+#: gui/recipes_panel.lua
+msgid "will not be consumed"
+msgstr "no será consumido"
+
+#: gui/station_FS.lua
+msgid "Crafted by: @1"
+msgstr "Elaborado por: @1"
+
+#: gui/station_FS.lua
+msgid "Flat, clear Surface"
+msgstr "Superficie plana, despejada"
+
+#: gui/station_FS.lua
+msgid "You are using: @1"
+msgstr "Estás utilizando: @1"
+
+#: gui/tools_and_types.lua
+msgid "Tool used"
+msgstr "Herramientas utilizadas"
+
+# in commented code
+#~ msgid "Ingredients"
+#~ msgstr "Ingredientes"
+
+# formerly used as a unit
+#~ msgid "Pot"
+#~ msgstr "Vasija"

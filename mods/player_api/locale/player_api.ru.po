@@ -1,0 +1,134 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 16:52+0200\n"
+"PO-Revision-Date: 2026-09-24 19:17+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: api.lua
+msgid "Select your gender"
+msgstr "Выберите свой пол"
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Male"
+msgstr "Мужчина"
+
+#: api.lua clothing/cloth_definitions.lua
+msgid "Female"
+msgstr "Женщина"
+
+#: clothing/cloth_composing.lua
+msgid "Naked"
+msgstr "Голый"
+
+#: clothing/cloth_definitions.lua
+msgid "Head"
+msgstr "Голова"
+
+#: clothing/cloth_definitions.lua
+msgid "Upper"
+msgstr "Верхняя"
+
+#: clothing/cloth_definitions.lua
+msgid "Lower"
+msgstr "Нижняя"
+
+#: clothing/cloth_definitions.lua
+msgid "Footwear"
+msgstr "Обувь"
+
+#: clothing/cloth_definitions.lua
+msgid "Cape"
+msgstr "Накидка"
+
+#: clothing/cloth_definitions.lua
+msgid "Keeps you warm in bed"
+msgstr "Сохраняет тепло в постели"
+
+#: clothing/cloth_definitions.lua
+msgid "Unisex"
+msgstr "Унисекс"
+
+#: clothing/cloth_definitions.lua
+msgid "Wear clothing"
+msgstr ""
+
+#: clothing/cloth_definitions.lua
+msgid "Purple Stripe Summer T-shirt"
+msgstr "Летняя футболка в фиолетовую полоску"
+
+#: clothing/cloth_definitions.lua
+msgid "Fresh Summer Denim Shorts"
+msgstr "Легкие летние джинсовые шорты"
+
+#: clothing/cloth_definitions.lua
+msgid "Common Black Shoes"
+msgstr "Обычные черные туфли"
+
+#: clothing/cloth_definitions.lua
+msgid "Pink Bow"
+msgstr "Розовый бант"
+
+#: clothing/cloth_definitions.lua
+msgid "Classic Green Sweater"
+msgstr "Классический зеленый свитер"
+
+#: clothing/cloth_definitions.lua
+msgid "Fine Blue Pants"
+msgstr "Изящные синие брюки"
+
+#: clothing/equip.lua
+msgid "Clothing"
+msgstr "Одежда"
+
+#: clothing/equip.lua
+msgid "Min Temperature Tolerance: @1"
+msgstr "Мин. допустимая температура: @1"
+
+#: clothing/equip.lua
+msgid "Max Temperature Tolerance: @1"
+msgstr "Макс. допустимая температура: @1"
+
+#: clothing/equip.lua
+msgid "You can't equip a blanket outside of a bed."
+msgstr "Вы не можете использовать одеяло вне кровати."
+
+#: clothing/equip.lua
+msgid "You already wear that!"
+msgstr "Вы уже носите это!"
+
+#: clothing/equip.lua
+msgid "@1 equipped!"
+msgstr "@1 Экипировано!"
+
+#: hand.lua
+msgid "Your hand"
+msgstr "Ваша рука"
+
+#: hand.lua
+msgid "Dig / Punch / Stun small animals / Grab animals"
+msgstr "Рыть / Ударить / Оглушить маленькое животное / Схватить животное"
+
+#: hand.lua
+msgid "Split certain blocks"
+msgstr "Разделить некоторые блоки"
+
+#: hand.lua
+msgid "Select a place for crafting / Drink"
+msgstr "Выбрать место для создания / Выпить"
+
+#: hand.lua
+msgid "You were given a hand!"
+msgstr "Вам дали руку!"
+
+#: hand.lua
+msgid "Check your inventory!"
+msgstr "Проверьте ваш инвентарь!"

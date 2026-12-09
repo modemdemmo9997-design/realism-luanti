@@ -1,0 +1,158 @@
+[[[        functions        ]]]
+----------- interface ---------
+EXILE.send_message(playername, message, duration)
+                - Displays 'message' above the hotbar
+                - duration is optional; # of seconds to display, defaults to 1
+EXILE.warn_message(playername, message, duration)
+                - Play the failure sound and display 'message' above the hotbar
+
+EXILE.warn_inv_full(player)
+		- Blinks the hotbar and plays the failure sound
+EXILE.stop_on_inv_full(player)
+		- Runs warn_inv_full() and returns the player or global
+		   settings for whether to drop items or refuse to dig;
+		   true means don't drop items
+
+EXILE.hotbar_blink(player, color)
+		- Make the hotbar flash the `ColorString` for 0.5 seconds
+triggers.hud_splash(player, icon_name, text_line, <player_name>)
+                - Display icon and text on the center of the hud
+
+----------- utility -----------
+EXILE.concat_tables(numeric_t1, numeric_t2)
++EXILE.merge_tables(keyval_t1, ...)
+		- Splices table t1 and other specified tables together (...),
+			numeric or key/value indexed
+EXILE.get_pointed_thing(player/playername, range, objects, liquids)
+		- Get pointed thing for player via player object, or player name
+		- range is 5 if nil, objects/liquids are not returned by default
+		- players have non-standard type of "player" instead of "object"
+EXILE.invlists2string(lists)
++EXILE.string2invlists(string)
+		- Convert inventory lists into a serialized string and back
+        
+function EXILE.is_group(name, group_name)
+        - Custom alternative to core.get_item_group(name, group_name)
+        -   * `name` is the name of the item to test, 
+            * `group_name` the name of the group
+        - returns:
+            * nil if item is not in group or if the value is <= 0
+            * returns the group value if > 0
+        - As comparison: core.get_item_group(name, group_name) returns:
+            * the value even if negative (range is [-32767, 32767])
+            * 0 if not in group
+        
+EXILE.item_pickup(clicker, pointed_thing)
+		- Used inside a custom on_use so held items don't block pickup
+		- See artifacts/tools.lua for examples
+EXILE.math_clamp(number, min, max)
+		- Clamps any input number to a value inbetween min and max
+EXILE.sanitize_string(string)
+		- Removes dangerous/disallowed chars
+EXILE.swap_tool(player, wielded_item, toolname)
+		- Changes the wielded tool into toolname, preserves wear & meta
+EXILE.yes_or_no(pname, question, function_call, attached_data_table)
+		- Sends yes/no formspec to the player, see utility.lua for more
+EXILE.sound_play(target, spec)
+		- adds more functionality to minetest's "sound_play",
+                  inspired by mobkit's "make_sound" function
+		any table with numbers will be randomized (e.g. gain, fade,
+		pitch, start_time) to choose a singular result between both
+		e.g. gain={0.5,1.5} may produce a gain of 0.95839
+
+		option for multiple players to be specified for to_player
+		and exclude_player within a table
+		exclude_player={"player1","player2"}
+		can be plural - "to_players={}", "exclude_players={}"
+
+		returns sound ID, if multiple players are specified,
+		returns the first played sound's ID and a table of
+		sound IDs as so: sound1,soundIDs
+--------- utilitynode ---------
+EXILE.dig_up(pos, node, digger)
+		- Digs identical nodes up, ignoring lit versions. Used in on_dig
+EXILE.pointed_thing_on_rightclick(itemstack, placer, pointed_thing)
+		- Helper for custom on_place() callbacks and mintest.item_place() to
+		  check whether calling EXILE.on_rightclick() takes precedence over
+		  placing an item. Returns the result of EXILE.on_rightclick() or
+		  false if it was not called.
+EXILE.on_rightclick(itemstack, user, pointed_thing, aboveorunder)
+		- looks for a rightclick function, runs it. Returns false
+		  if there is none, or passes the itemstack/etc of on_rightclick
+EXILE.pos_group(pos, group) - returns group value (or nil) of the node at pos
+EXILE.safe_landing_spot(pos, scan_range)
+		- returns true if it's safe for a player to be placed here
+                  scan_range is how far down to look for safe ground, default 20
+EXILE.slabs_combine(player, itemstack, pointed_thing, swap_node)
++EXILE.slabs_split_hand(player, pointed_node, pointed_thing, wielded_item)
+		- for slabs that can be split/joined by hand. example: see snow
+EXILE.switch_node(pos, node, after_place_table)
+		- Swap a node, preserves meta but runs on_construct.
+		- node argument can be string (node's name)
+        - re-build description/short_description meta if we had some
+		- optional "after_place_table", expects in order;
+			* player, itemstack, pointed_thing
+			itemstack will be derived from player if incorrectly provided
+---------- utilityvm ----------
+EXILE.vmanip_subregion(pos1,pos2, p1, p2)
+		- Create params to a for loop that covers a subregion of a VM
+		   pos1/2 define the subregion, p1/2 the full VoxelManip area
+		   See EXILE.utility_vm.lua for full documentation
+----------- player -----------
+EXILE.player_in_creative(player/playername)
+		- Returns true if the player object or name is in creative
+
+[[[ Custom node definitions ]]]
+---------- callbacks ----------
+_on_use_node = function(player, pointed_node, pointed_thing, wielded_item)
+	Called when the player presses the "use" key while pointing at the node
+	pointed_node holds the name/param2 of the node at pointed_thing.under
+    must return the new wielded_item if it was modified
+    or we want to stop checking following use function
+
+_on_use_object = function(player, intersection_point, wielded_item)
+	Called when the player presses the "use" key while pointing at an object
+	intersection_point is the absolute pos where the player is pointing
+    must return the new wielded_item if it was modified
+    or we want to stop checking following use function
+
+_on_use_item = function(player, wielded_item, pointed_thing)
+	Called when the player is holding the item and presses "use"
+	_on_use_node and _on_use_object takes precedence over this
+    must return the new wielded item if we need to update it
+
+	^ functions for these should return false if the item/node isn't used.
+
+on_infotext = function(pos, nodedef, meta, params)
+	Called if EXILE.infotext_set is called on the provided
+	position (usually by protection nails or internal functions)
+
+        Params is a table sent by the caller for interpretation by the
+        node, if not issued by caller then there will be one
+        created. Do not expect params to contain all the information
+        you need, you should call
+        `EXILE.infotext_update_params(meta, params)` for this
+
+	Expects string or boolean `false` return.
+        `False` prevents infotext writing, otherwise if not given
+	string then will default to base infotext setting
+
+------------ data ------------
+_till_speed = the rate at which this tool tills soil, higher is better
+_splits_by_hand = node can be split into this with EXILE.slabs_split_hand
+
+ Item descriptions for tooltips:
+      _orig_desc = the description as it was before tooltips were added
+      _dig_tip = What this item/node does when used to dig
+      _use_tip = Same for AUX1/"Use" key
+      _place_tip = And on a right click
+      Note: Keep them to a single line, imperative tense, like
+       "Cut softwood trees", as if you were telling the tool what to do.
+
+witt_extra = if defined, exile_witt will check the node's metadata for
+           extra information, and read a table of strings
+
+
+[[[ Custom entity definitions ]]]
+witt_extra = if addedm exile_witt will read it as a table of extra
+           strings to be displayed in the entity's WITT popup

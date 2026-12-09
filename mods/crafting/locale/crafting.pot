@@ -1,0 +1,150 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the Exile package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-13 21:23+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. TR: @1: creator of @2: a tool, bag or chest, ...
+#. Ex: "Thor's Hammer"
+#: api.lua
+msgid "@1's @2"
+msgstr ""
+
+#: api.lua gui/recipes_panel.lua
+msgid "Missing required items!"
+msgstr ""
+
+#: groups.lua
+msgid "Log"
+msgstr ""
+
+#: groups.lua
+msgid "Fibrous Plant"
+msgstr ""
+
+#: groups.lua
+msgid "Compostable"
+msgstr ""
+
+#: groups.lua
+msgid "Hard Wood"
+msgstr ""
+
+#: groups.lua
+msgid "Woody Plant"
+msgstr ""
+
+#: groups.lua
+msgid "Woodslab"
+msgstr ""
+
+#: groups.lua
+msgid "Bioluminescent"
+msgstr ""
+
+#: groups.lua
+msgid "Pottery"
+msgstr ""
+
+#: groups.lua
+msgid "Bundleable Fiber"
+msgstr ""
+
+#: groups.lua
+msgid "Fruit"
+msgstr ""
+
+#: groups.lua
+msgid "Seed"
+msgstr ""
+
+#: groups.lua
+msgid "Any Empty @1"
+msgstr ""
+
+#: groups.lua
+msgid "@1 (@2)"
+msgstr ""
+
+#: groups.lua
+msgid "Any @1"
+msgstr ""
+
+#: gui/crafting_FS.lua
+msgid "Filter"
+msgstr ""
+
+#: gui/crafting_FS.lua
+msgid "Reset"
+msgstr ""
+
+#: gui/crafting_FS.lua
+msgid "Hint"
+msgstr ""
+
+#: gui/crafting_FS.lua
+msgid "Save this"
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "@1:"
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "Will be crafted @1 times"
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "Tool ("
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "will not be consumed"
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "or"
+msgstr ""
+
+#. TR: @1:item description, @2@3: calculated amount
+#. Ex: "Stick: Craft 5 x 2."
+#: gui/recipes_panel.lua
+msgid "@1: Craft @2@3."
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "First, select an item to craft."
+msgstr ""
+
+#: gui/recipes_panel.lua
+msgid "Not enough room to transfer everything"
+msgstr ""
+
+#: gui/station_FS.lua
+msgid "Flat, clear Surface"
+msgstr ""
+
+#: gui/station_FS.lua
+msgid "You are using: @1"
+msgstr ""
+
+#: gui/station_FS.lua
+msgid "Crafted by: @1"
+msgstr ""
+
+#: gui/tools_and_types.lua
+msgid "Tool used"
+msgstr ""

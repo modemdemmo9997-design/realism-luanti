@@ -1,0 +1,73 @@
+name: Android debug APK
+
+on:
+  workflow_dispatch:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: read
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-24.04
+    env:
+      ENGINE_DIR: ${{ runner.temp }}/luanti
+    steps:
+      - name: Checkout Realism
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install gettext
+        run: sudo apt-get update && sudo apt-get install -y gettext
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK packages
+        run: sdkmanager "platform-tools" "platforms;android-36" "build-tools;36.0.0" "ndk;30.0.16248370" "cmake;3.22.1"
+
+      - name: Clone Luanti engine
+        run: git clone --depth 1 https://github.com/luanti-org/luanti.git "$ENGINE_DIR"
+
+      - name: Embed Realism game and brand Android app
+        shell: bash
+        run: |
+          set -euo pipefail
+          rm -rf "$ENGINE_DIR/games/realism"
+          mkdir -p "$ENGINE_DIR/games/realism"
+          cp -a ./. "$ENGINE_DIR/games/realism/"
+          rm -rf "$ENGINE_DIR/games/realism/.git" "$ENGINE_DIR/games/realism/.gitmodules"
+          rm -rf "$ENGINE_DIR/games/realism/relay"
+
+          cd "$ENGINE_DIR/android"
+          sed -i "s/applicationId 'net.minetest.minetest'/applicationId 'com.g32.realism'/" app/build.gradle
+          sed -i "s/namespace 'net.minetest.minetest'/namespace 'com.g32.realism'/" app/build.gradle
+          grep -rl 'net.minetest.minetest' app/src | xargs -r sed -i 's/net\.minetest\.minetest/com.g32.realism/g'
+          mkdir -p app/src/main/java/com/g32/realism
+          if [ -d app/src/main/java/net/minetest/minetest ]; then
+            mv app/src/main/java/net/minetest/minetest/*.java app/src/main/java/com/g32/realism/
+            rmdir -p app/src/main/java/net/minetest/minetest 2>/dev/null || true
+          fi
+          sed -i 's#<string name="label">Luanti</string>#<string name="label">Realism</string>#' app/src/main/res/values/strings.xml
+          cp "$ENGINE_DIR/games/realism/menu/icon.png" app/src/main/res/mipmap/ic_launcher.png
+          printf 'sdk.dir=%s\n' "$ANDROID_HOME" > local.properties
+
+      - name: Build debug APKs
+        working-directory: ${{ env.ENGINE_DIR }}/android
+        run: ./gradlew --no-daemon app:assembleDebug
+
+      - name: Upload APK artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: realism-debug-apks
+          path: ${{ env.ENGINE_DIR }}/android/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error

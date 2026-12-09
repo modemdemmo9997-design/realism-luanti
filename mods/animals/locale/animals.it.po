@@ -1,0 +1,131 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-11 13:45+0200\n"
+"PO-Revision-Date: 2026-09-11 11:15+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: it\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: ltt_convert 0.2.1\n"
+
+#. TR: @1 is the animal's description
+#. ex: "Kubwakubwa Eggs"
+#: api.lua
+msgid "@1 Eggs"
+msgstr "Uova di @1"
+
+#. TR: @1 is the animal's description
+#. ex: "Live Kubwakubwa"
+#: api_capture.lua
+msgid "Live @1"
+msgstr "@1 Vivo"
+
+#: api_capture.lua
+msgid "Slaughter the animal"
+msgstr "Macellare l'animale"
+
+#. TR: @1 is a description
+#. ex: "small bird Carcass" or "fish Carcass"
+#: crafts.lua
+msgid "@1 Carcass"
+msgstr "Carcassa di @1"
+
+#. TR: @1 is a description
+#. ex: "Burned small bird" or "Burned fish"
+#: crafts.lua
+msgid "Burned @1"
+msgstr "@1 Bruciato"
+
+#. TR: @1 is a description
+#. ex: "Cooked small bird" or "Cooked fish"
+#: crafts.lua
+msgid "Cooked @1"
+msgstr "@1 Cotto"
+
+#: crafts.lua
+msgid "large fish"
+msgstr "grande pesce"
+
+#: crafts.lua
+msgid "large invertebrate"
+msgstr "grande invertebrato"
+
+#: crafts.lua
+msgid "small bird"
+msgstr "piccolo uccello"
+
+#: crafts.lua
+msgid "small fish"
+msgstr "piccolo pesce"
+
+#: crafts.lua
+msgid "small invertebrate"
+msgstr "piccolo invertebrato"
+
+#: mobs/chichasa.lua
+msgid "Chichasa Egg"
+msgstr ""
+
+#: mobs/chichasa.lua
+msgid "Female Chichasa"
+msgstr ""
+
+#: mobs/chichasa.lua
+msgid "Live Female Chichasa"
+msgstr ""
+
+#: mobs/chichasa.lua
+msgid "Male Chichasa"
+msgstr ""
+
+#: mobs/darkasthaan.lua
+msgid "Darkasthaan"
+msgstr ""
+
+#: mobs/darkasthaan.lua
+msgid "Live Darkasthaan"
+msgstr ""
+
+#: mobs/gundu.lua
+msgid "Gundu"
+msgstr ""
+
+#: mobs/impethu.lua
+msgid "Impethu"
+msgstr ""
+
+#: mobs/kubwakubwa.lua
+msgid "Kubwakubwa"
+msgstr ""
+
+#: mobs/pegasun.lua
+msgid "Female Pegasun"
+msgstr "Pegasun femmina"
+
+#: mobs/pegasun.lua
+msgid "Live Female Pegasun"
+msgstr "Pegasun femmina Viva"
+
+#: mobs/pegasun.lua
+msgid "Male Pegasun"
+msgstr "Pegasun maschio"
+
+#: mobs/pegasun.lua
+msgid "Pegasun Egg"
+msgstr "Uovo di Pegasun"
+
+#: mobs/sarkamos.lua
+msgid "Sarkamos"
+msgstr ""
+
+#: mobs/sneachan.lua
+msgid "Sneachan"
+msgstr ""
+
+#~ msgid "large bird"
+#~ msgstr "grande uccello"

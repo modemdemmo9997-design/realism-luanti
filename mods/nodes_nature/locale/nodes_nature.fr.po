@@ -1,0 +1,850 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-19 13:49+0200\n"
+"PO-Revision-Date: 2026-09-19 13:57+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: compost.lua sediment_api.lua
+msgid "@1 Slab"
+msgstr "Dalle de @1"
+
+#: compost.lua sediment_api.lua
+msgid "@1 Stair"
+msgstr "Escalier en @1"
+
+#: compost.lua
+msgid "Compost"
+msgstr "Compost"
+
+#: compost.lua
+msgid "Fertilize and soak soil"
+msgstr "Fertiliser et tremper le sol"
+
+#: compost.lua
+msgid "Fertilize soil"
+msgstr "Fertiliser le sol"
+
+#: compost.lua
+msgid "Set to decompose"
+msgstr "Mis à décomposer"
+
+#: compost.lua
+msgid "Undecomposed Compost"
+msgstr "Compost non décomposé"
+
+#: compost.lua
+msgid "Wet Compost"
+msgstr "Compost humide"
+
+#: compost.lua
+msgid "Wet Undecomposed Compost"
+msgstr "Compost non décomposé humide"
+
+#: data_plant.lua
+msgid "Amma"
+msgstr "Amma"
+
+#: data_plant.lua
+msgid "Amma Nut"
+msgstr "Noix d'Amma"
+
+#: data_plant.lua
+msgid "Aongao"
+msgstr "Aongao"
+
+#: data_plant.lua
+msgid "Daoja"
+msgstr "Daoja"
+
+#: data_plant.lua
+msgid "Daoja Berry"
+msgstr "Baie de Daoja"
+
+#: data_plant.lua
+msgid "Imoaru"
+msgstr "Imoaru"
+
+#: data_plant.lua
+msgid "Kagum"
+msgstr "Kagum"
+
+#: data_plant.lua
+msgid "Kagum Pod"
+msgstr "Gousse de Kagum"
+
+#: data_plant.lua
+msgid "Koaeako"
+msgstr "Koaeako"
+
+#: data_plant.lua
+msgid "Maraka"
+msgstr "Maraka"
+
+#: data_plant.lua
+msgid "Maraka Nut"
+msgstr "Noix de Maraka"
+
+#: data_plant.lua
+msgid "Nagaeo"
+msgstr "Nagaeo"
+
+#: data_plant.lua
+msgid "Opaeko"
+msgstr "Opaeko"
+
+#: data_plant.lua
+msgid "Panasee"
+msgstr "Panasee"
+
+#: data_plant.lua
+msgid "Riraemu"
+msgstr "Riraemu"
+
+#: data_plant.lua
+msgid "Sasaran"
+msgstr "Sasaran"
+
+#: data_plant.lua
+msgid "Sasaran Cone"
+msgstr "Pomme de pin de Sasaran"
+
+#: data_plant.lua
+msgid "Tangkal"
+msgstr "Tangkal"
+
+#: data_plant.lua
+msgid "Tulatula"
+msgstr "Tulatula"
+
+#: data_plant.lua
+msgid "Tulatula Pods"
+msgstr ""
+
+#: data_plant.lua
+msgid "Warungaree"
+msgstr "Warungaree"
+
+#: data_plant.lua
+msgid "Warungaree Seed"
+msgstr ""
+
+#: data_plant.lua
+msgid "Yalovy"
+msgstr "Yalovy"
+
+#: data_plant.lua
+msgid "Yalovy Cone"
+msgstr "Cône de Yalovy"
+
+#: data_plant.lua
+msgid "Yalovy Shrub"
+msgstr "Arbuste Yalovy"
+
+#: data_rock.lua sediment_data.lua
+msgid "Barren Grassland Soil"
+msgstr "Sol de prairie stérile"
+
+#: data_rock.lua
+msgid "Basalt"
+msgstr "Basalte"
+
+#: data_rock.lua sediment_data.lua
+msgid "Clay"
+msgstr "Argile"
+
+#: data_rock.lua
+msgid "Clay Agricultural Soil"
+msgstr "Sol agricole argileux"
+
+#: data_rock.lua
+msgid "Claystone"
+msgstr "Argilite"
+
+#: data_rock.lua sediment_data.lua
+msgid "Coastal Grassland Soil"
+msgstr "Sol de prairie côtière"
+
+#: data_rock.lua sediment_data.lua
+msgid "Coastal Shrubland Soil"
+msgstr "Sol de maquis côtier"
+
+#: data_rock.lua
+msgid "Conglomerate"
+msgstr "Conglomérat"
+
+#: data_rock.lua
+msgid "Coquina"
+msgstr ""
+
+#: data_rock.lua sediment_data.lua
+msgid "Dry Woodland Soil"
+msgstr "Sol boisé sec"
+
+#: data_rock.lua sediment_data.lua
+msgid "Duneland Soil"
+msgstr "Sol de dune"
+
+#: data_rock.lua sediment_data.lua
+msgid "Forest Soil"
+msgstr "Sol forestier"
+
+#: data_rock.lua
+msgid "Gneiss"
+msgstr "Gneiss"
+
+#: data_rock.lua
+msgid "Granite"
+msgstr "Granite"
+
+#: data_rock.lua sediment_data.lua
+msgid "Grassland Soil"
+msgstr "Sol de prairie"
+
+#: data_rock.lua sediment_data.lua
+msgid "Gravel"
+msgstr "Gravier"
+
+#: data_rock.lua sediment_data.lua
+msgid "Highland Soil"
+msgstr "Sol de montagne"
+
+#: data_rock.lua
+msgid "Ironstone"
+msgstr "Fer"
+
+#: data_rock.lua
+msgid "Jade"
+msgstr "Jade"
+
+#: data_rock.lua
+msgid "Limestone"
+msgstr "Calcaire"
+
+#: data_rock.lua sediment_data.lua
+msgid "Loam"
+msgstr "Glaise"
+
+#: data_rock.lua
+msgid "Loamy Agricultural Soil"
+msgstr "Sol agricole glaiseux"
+
+#: data_rock.lua sediment_data.lua
+msgid "Marshland Soil"
+msgstr "Sol marécageux"
+
+#: data_rock.lua sediment_data.lua
+msgid "Open Woodland Soil"
+msgstr ""
+
+#: data_rock.lua sediment_data.lua
+msgid "Red Ochre"
+msgstr "Ocre rouge"
+
+#: data_rock.lua sediment_data.lua
+msgid "Rich Forest Soil"
+msgstr "Sol forestier riche"
+
+#: data_rock.lua sediment_data.lua
+msgid "Rich Woodland Soil"
+msgstr "Sol boisé riche"
+
+#: data_rock.lua sediment_data.lua
+msgid "Sand"
+msgstr "Sable"
+
+#: data_rock.lua
+msgid "Sandstone"
+msgstr "Grès"
+
+#: data_rock.lua
+msgid "Sandy Agricultural Soil"
+msgstr "Sol agricole sablonneux"
+
+#: data_rock.lua
+msgid "Scoria"
+msgstr ""
+
+#: data_rock.lua sediment_data.lua
+msgid "Shrubland Soil"
+msgstr "Sol de maquis"
+
+#: data_rock.lua sediment_data.lua
+msgid "Silt"
+msgstr "Limon"
+
+#: data_rock.lua
+msgid "Siltstone"
+msgstr "Siltite"
+
+#: data_rock.lua
+msgid "Silty Agricultural Soil"
+msgstr "Sol agricole limoneux"
+
+#: data_rock.lua
+msgid "Stony Agricultural Soil"
+msgstr "Sol agricole pierreux"
+
+#: data_rock.lua sediment_data.lua
+msgid "Swamp Forest Soil"
+msgstr "Sol forestier de marais"
+
+#: data_rock.lua sediment_data.lua
+msgid "Upland Forest Soil"
+msgstr "Sol forestier d'altitude"
+
+#: data_rock.lua sediment_data.lua
+msgid "Upland Woodland Soil"
+msgstr "Sol boisé d'altitude"
+
+#: data_rock.lua sediment_data.lua
+msgid "Woodland Soil"
+msgstr "Sol boisé"
+
+#: dripping_water.lua
+msgid "Water drop"
+msgstr "Goutte d'eau"
+
+#: init.lua
+msgid "Blocks"
+msgstr "Blocs"
+
+#: init.lua
+msgid "Blocks & Mortar"
+msgstr "Blocs et Mortier"
+
+#: init.lua
+msgid "Bricks"
+msgstr "Briques"
+
+#: init.lua
+msgid "Bricks & Mortar"
+msgstr "Briques et Mortier"
+
+#: init.lua
+msgid "Crafting"
+msgstr "Artisanat"
+
+#: init.lua
+msgid "Mixing"
+msgstr "Mélange"
+
+#: init.lua
+msgid "Threshing"
+msgstr "Battage"
+
+#: leaf_mark.lua
+msgid "Leaf Marker"
+msgstr "Marqueur de feuille"
+
+#: life.lua
+msgid "Glow Worm"
+msgstr "Ver luisant"
+
+#: life.lua
+msgid "Node is protected"
+msgstr "Le nœud est protégé"
+
+#: liquids.lua
+msgid "@1 Flowing"
+msgstr "@1 Coulant"
+
+#: liquids.lua
+msgid "@1 Source"
+msgstr "Source de @1"
+
+#: liquids.lua
+msgid ""
+"Combine with another slab\n"
+" or eat if you're desperate"
+msgstr ""
+"Combinez avec une autre dalle\n"
+"ou mangez si vous êtes désespéré"
+
+#: liquids.lua
+msgid "Eat if you're desperate"
+msgstr "Mangez si vous êtes désespéré"
+
+#: liquids.lua
+msgid "Flowing Lava"
+msgstr "Lave coulante"
+
+#: liquids.lua
+msgid "Freshwater"
+msgstr "Eau douce"
+
+#: liquids.lua
+msgid "Ice"
+msgstr "Glace"
+
+#: liquids.lua
+msgid "Lava Source"
+msgstr "Source de lave"
+
+#: liquids.lua
+msgid "Salt Water"
+msgstr "Eau salée"
+
+#: liquids.lua
+msgid "Salt water is not safe to drink."
+msgstr "L'eau salée n'est pas potable."
+
+#: liquids.lua
+msgid "Sea Ice"
+msgstr "Glace de mer"
+
+#: liquids.lua
+msgid "Snow"
+msgstr "Neige"
+
+#: liquids.lua
+msgid "Snow Block"
+msgstr "Bloc de neige"
+
+#: plant_api.lua
+msgid "@1 Dry Fruit"
+msgstr "Fruit sec de @1"
+
+#: plant_api.lua trees.lua
+msgid "@1 Fruit"
+msgstr "Fruit de @1"
+
+#: plant_api.lua plants_and_mushrooms.lua
+msgid "@1 Root"
+msgstr "Racine de @1"
+
+#: plant_api.lua
+msgid "@1 Seeds"
+msgstr "Graines de @1"
+
+#: plant_api.lua
+msgid "@1 Spores"
+msgstr "Spores de @1"
+
+#: plant_api.lua
+msgid "Dead @1"
+msgstr "@1 mort"
+
+#: plant_api.lua
+msgid "Dead Fruiting @1"
+msgstr "@1 en fruit mort"
+
+#: plant_api.lua
+msgid "Dead Fruitless @1"
+msgstr "@1 stérile mort"
+
+#: plant_api.lua
+msgid "Flowering @1"
+msgstr "@1 en fleur"
+
+#: plant_api.lua
+msgid "Fruiting @1"
+msgstr "@1 en fruit"
+
+#: plant_api.lua
+msgid "Fruitless @1"
+msgstr "@1 sans fruit"
+
+#: plant_api.lua
+msgid "Young @1"
+msgstr "Jeune @1"
+
+#: plants_and_mushrooms.lua
+msgid "Alaf"
+msgstr "Alaf"
+
+#: plants_and_mushrooms.lua
+msgid "Anperla"
+msgstr "Anperla"
+
+#: plants_and_mushrooms.lua
+msgid "Anperla tuber"
+msgstr "Tubercule d'Anperla"
+
+#: plants_and_mushrooms.lua
+msgid "Badyl"
+msgstr "Badyl"
+
+#: plants_and_mushrooms.lua
+msgid "Barshocha"
+msgstr "Barshocha"
+
+#: plants_and_mushrooms.lua
+msgid "Bronach"
+msgstr "Bronach"
+
+#: plants_and_mushrooms.lua
+msgid "Cana"
+msgstr "Cana"
+
+#: plants_and_mushrooms.lua
+msgid "Cantapo"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Chalin"
+msgstr "Chalin"
+
+#: plants_and_mushrooms.lua
+msgid "Damo"
+msgstr "Damo"
+
+#: plants_and_mushrooms.lua
+msgid "Drapacho"
+msgstr "Drapacho"
+
+#: plants_and_mushrooms.lua
+msgid "Fretin"
+msgstr "Fretin"
+
+#: plants_and_mushrooms.lua
+msgid "Galanta"
+msgstr "Galanta"
+
+#: plants_and_mushrooms.lua
+msgid "Gemedi"
+msgstr "Gemedi"
+
+#: plants_and_mushrooms.lua
+msgid "Gevaari"
+msgstr "Gevaari"
+
+#: plants_and_mushrooms.lua
+msgid "Gitiri"
+msgstr "Gitiri"
+
+#: plants_and_mushrooms.lua
+msgid "Hakimi"
+msgstr "Hakimi"
+
+#: plants_and_mushrooms.lua
+msgid "Hardy Rhuya"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Jalakin"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Jarno"
+msgstr "Jarno"
+
+#: plants_and_mushrooms.lua
+msgid "Jepiha"
+msgstr "Jepiha"
+
+#: plants_and_mushrooms.lua
+msgid "Jogalan"
+msgstr "Jogalan"
+
+#: plants_and_mushrooms.lua
+msgid "Kemta"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Lambakap"
+msgstr "Lambakap"
+
+#: plants_and_mushrooms.lua
+msgid "Mahal"
+msgstr "Mahal"
+
+#: plants_and_mushrooms.lua
+msgid "Malina"
+msgstr "Malina"
+
+#: plants_and_mushrooms.lua
+msgid "Malinka"
+msgstr "Malinka"
+
+#: plants_and_mushrooms.lua
+msgid "Marbhan"
+msgstr "Marbhan"
+
+#: plants_and_mushrooms.lua
+msgid "Merki"
+msgstr "Merki"
+
+#: plants_and_mushrooms.lua
+msgid "Momo"
+msgstr "Momo"
+
+#: plants_and_mushrooms.lua
+msgid "Momo Pepper"
+msgstr "Poivre de Momo"
+
+#: plants_and_mushrooms.lua
+msgid "Moss"
+msgstr "Mousse"
+
+#: plants_and_mushrooms.lua
+msgid "Muhle"
+msgstr "Muhle"
+
+#: plants_and_mushrooms.lua
+msgid "Muhle Berries"
+msgstr "Baies de Muhle"
+
+#: plants_and_mushrooms.lua
+msgid "Nebiyi"
+msgstr "Nebiyi"
+
+#: plants_and_mushrooms.lua
+msgid "Obesa"
+msgstr "Obesa"
+
+#: plants_and_mushrooms.lua
+msgid "Orom"
+msgstr "Orom"
+
+#: plants_and_mushrooms.lua
+msgid "Orylsar"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Reshedaar"
+msgstr "Reshedaar"
+
+#: plants_and_mushrooms.lua
+msgid "Rhuya"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Saguati"
+msgstr "Saguati"
+
+#: plants_and_mushrooms.lua
+msgid "Salia"
+msgstr "Salia"
+
+#: plants_and_mushrooms.lua
+msgid "Sari"
+msgstr "Sari"
+
+#: plants_and_mushrooms.lua
+msgid "Serebro"
+msgstr "Serebro"
+
+#: plants_and_mushrooms.lua
+msgid "Tanai"
+msgstr "Tanai"
+
+#: plants_and_mushrooms.lua
+msgid "Tashvish"
+msgstr "Tashvish"
+
+#: plants_and_mushrooms.lua
+msgid "This plant has a foul musty flavor."
+msgstr "Cette plante a un goût de moisi."
+
+#: plants_and_mushrooms.lua
+msgid "Thoka"
+msgstr "Thoka"
+
+#: plants_and_mushrooms.lua
+msgid "Tiken"
+msgstr "Tiken"
+
+#: plants_and_mushrooms.lua
+msgid "Tikusati"
+msgstr "Tikusati"
+
+#: plants_and_mushrooms.lua
+msgid "Tsaplop"
+msgstr "Tsaplop"
+
+#: plants_and_mushrooms.lua
+msgid "Urimi"
+msgstr ""
+
+#: plants_and_mushrooms.lua
+msgid "Vansano"
+msgstr "Vansano"
+
+#: plants_and_mushrooms.lua
+msgid "Veke"
+msgstr "Veke"
+
+#: plants_and_mushrooms.lua
+msgid "Vortecha"
+msgstr "Vortecha"
+
+#: plants_and_mushrooms.lua
+msgid "Wiha"
+msgstr "Wiha"
+
+#: plants_and_mushrooms.lua
+msgid "Wiha Berries"
+msgstr "Baies de Wiha"
+
+#: plants_and_mushrooms.lua
+msgid "Yellow Malina"
+msgstr "Malina jaune"
+
+#: plants_and_mushrooms.lua
+msgid "Your stomach hurts terribly."
+msgstr "Votre estomac vous fait terriblement mal."
+
+#: plants_and_mushrooms.lua
+msgid "Zufani"
+msgstr "Zufani"
+
+#: plants_and_mushrooms.lua
+msgid "Zufani Amber"
+msgstr "Ambre de Zufani"
+
+#: rock.lua
+msgid "@1 Block"
+msgstr "Bloc de @1"
+
+#: rock.lua
+msgid "@1 Block Slab"
+msgstr "Dalle en bloc de @1"
+
+#: rock.lua
+msgid "@1 Block Stair"
+msgstr "Escalier en bloc de @1"
+
+#: rock.lua
+msgid "@1 Boulder"
+msgstr "Rocher de @1"
+
+#: rock.lua
+msgid "@1 Brick"
+msgstr "Brique de @1"
+
+#: rock.lua
+msgid "@1 Brick Slab"
+msgstr "Dalle en brique de @1"
+
+#: rock.lua
+msgid "@1 Brick Stair"
+msgstr "Escalier en brique de @1"
+
+#: rock.lua
+msgid "@1 Cobble"
+msgstr "Caillou de @1"
+
+#: seasons.lua
+msgid "<day>"
+msgstr "<jour>"
+
+#: seasons.lua
+msgid "Date change requested!"
+msgstr "Changement de date demandé!"
+
+#: seasons.lua
+msgid "I'm setting day, wait!"
+msgstr "Je définis le jour, attendez!"
+
+#: seasons.lua
+msgid "Nothing to change, the date stays as is."
+msgstr "Rien à changer, la date reste telle quelle."
+
+#: seasons.lua
+msgid "Sets date."
+msgstr "Définit la date."
+
+#: seasons.lua
+msgid "Wrong argument, needs a number!"
+msgstr "Mauvais argument, il faut un nombre!"
+
+#: sediment_api.lua
+msgid "@1 Agricultural Soil"
+msgstr "Sol agricole @1"
+
+#: sediment_api.lua
+msgid "@1 Fertile Agricultural Soil"
+msgstr "Sol agricole fertile @1"
+
+#: sediment_api.lua
+msgid "@1 Fertile Soil"
+msgstr "Sol fertile @1"
+
+#: sediment_api.lua
+msgid "Depleted @1"
+msgstr "@1 Appauvri"
+
+#: sediment_api.lua
+msgid "Frosty Winter @1"
+msgstr "@1 Hivernal glacial"
+
+#: sediment_api.lua
+msgid "Frosty Winter Wet @1"
+msgstr "@1 Hivernal glacial humide"
+
+#: sediment_api.lua
+msgid "Salty Wet @1"
+msgstr "@1 Humide et salé"
+
+#: sediment_api.lua
+msgid "Wet @1"
+msgstr "@1 Humide"
+
+#: sediment_api.lua
+msgid "Wet Depleted @1"
+msgstr "@1 Humide et appauvri"
+
+#: sediment_data.lua
+msgid "@1 With Roots"
+msgstr "@1 avec racines"
+
+#: sediment_data.lua
+msgid "Coastal Barren Grassland Soil"
+msgstr "Sol de prairie côtière stérile"
+
+#: sediment_data.lua
+msgid "Coastal Duneland Soil"
+msgstr "Sol de dune côtière"
+
+#: sediment_data.lua
+msgid "Upland Barren Grassland Soil"
+msgstr "Sol de prairie d'altitude stérile"
+
+#: sediment_data.lua
+msgid "Upland Duneland Soil"
+msgstr "Sol de dune d'altitude"
+
+#: sediment_data.lua
+msgid "Upland Grassland Soil"
+msgstr "Sol de prairie d'altitude"
+
+#: sediment_data.lua
+msgid "Upland Shrubland Soil"
+msgstr "Sol de maquis d'altitude"
+
+#: sediment_data.lua
+msgid "Volcanic ash"
+msgstr "Cendre volcanique"
+
+#: trees.lua
+msgid "@1 Leaves"
+msgstr "Feuilles de @1"
+
+#: trees.lua
+msgid "@1 Log"
+msgstr "Bûche de @1"
+
+#: trees.lua
+msgid "@1 Log Slab"
+msgstr "Dalle en bûche de @1"
+
+#: trees.lua
+msgid "@1 Log Stair"
+msgstr "Escalier en bûche de @1"
+
+#: trees.lua
+msgid "@1 Tree"
+msgstr "Arbre @1"
+
+#: trees.lua
+msgid "Tree Marker"
+msgstr "Marqueur d'arbre"

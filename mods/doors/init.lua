@@ -1,0 +1,791 @@
+-- doors/init.lua
+
+local c_alpha = EXILE.compat_alpha
+
+-- our API object
+doors = {}
+
+doors.registered_doors = {}
+doors.registered_trapdoors = {}
+
+-- Load support for MT game translation.
+local S = core.get_translator("doors")
+
+
+-- returns an object to a door object or nil
+function doors.get(pos)
+    local node_name = core.get_node(pos).name
+    if doors.registered_doors[node_name] then
+        -- A normal upright door
+        return {
+            pos = pos,
+            open = function(self, player)
+                if self:state() then
+                    return false
+                end
+                return doors.door_toggle(self.pos, nil, player)
+            end,
+            close = function(self, player)
+                if not self:state() then
+                    return false
+                end
+                return doors.door_toggle(self.pos, nil, player)
+            end,
+            toggle = function(self, player)
+                return doors.door_toggle(self.pos, nil, player)
+            end,
+            state = function(self)
+                local state = core.get_meta(self.pos):get_int("state")
+                return state %2 == 1
+            end
+        }
+    elseif doors.registered_trapdoors[node_name] then
+        -- A trapdoor
+        return {
+            pos = pos,
+            open = function(self, player)
+                if self:state() then
+                    return false
+                end
+                return doors.trapdoor_toggle(self.pos, nil, player)
+            end,
+            close = function(self, player)
+                if not self:state() then
+                    return false
+                end
+                return doors.trapdoor_toggle(self.pos, nil, player)
+            end,
+            toggle = function(self, player)
+                return doors.trapdoor_toggle(self.pos, nil, player)
+            end,
+            state = function(self)
+                return core.get_node(self.pos).name:sub(-5) == "_open"
+            end
+        }
+    else
+        return nil
+    end
+end
+
+-- this hidden node is placed on top of the bottom, and prevents
+-- nodes from being placed in the top half of the door.
+core.register_node(
+    "doors:hidden", {
+        description = S("Hidden Door Segment"),
+        -- can't use airlike otherwise falling nodes will turn to entities
+        -- and will be forever stuck until door is removed.
+        drawtype = "nodebox",
+        paramtype = "light",
+        paramtype2 = "facedir",
+        use_texture_alpha = c_alpha.clip,
+        sunlight_propagates = false,
+        -- has to be walkable for falling nodes to stop falling.
+        walkable = true,
+        pointable = false,
+        diggable = false,
+        buildable_to = false,
+        floodable = false,
+        drop = "",
+        groups = {not_in_creative_inventory = 1},
+        on_blast = function() end,
+        tiles = {"doors_blank.png"},
+        -- 1px transparent block inside door hinge near node top.
+        node_box = {
+            type = "fixed",
+            fixed = {-15/32, 13/32, -15/32, -13/32, 1/2, -13/32},
+        },
+        -- collision_box needed otherise selection box would be full node size
+        collision_box = {
+            type = "fixed",
+            fixed = {-15/32, 13/32, -15/32, -13/32, 1/2, -13/32},
+        },
+})
+
+-- table used to aid door opening/closing
+local transform = {
+    {
+        {v = "_a", param2 = 3},
+        {v = "_a", param2 = 0},
+        {v = "_a", param2 = 1},
+        {v = "_a", param2 = 2},
+    },
+    {
+        {v = "_b", param2 = 1},
+        {v = "_b", param2 = 2},
+        {v = "_b", param2 = 3},
+        {v = "_b", param2 = 0},
+    },
+    {
+        {v = "_b", param2 = 1},
+        {v = "_b", param2 = 2},
+        {v = "_b", param2 = 3},
+        {v = "_b", param2 = 0},
+    },
+    {
+        {v = "_a", param2 = 3},
+        {v = "_a", param2 = 0},
+        {v = "_a", param2 = 1},
+        {v = "_a", param2 = 2},
+    },
+}
+
+function doors.door_toggle(pos, node, clicker, itemstack)
+    local meta = core.get_meta(pos)
+    node = node or core.get_node(pos)
+    local def = core.registered_nodes[node.name]
+    local name = def.door.name
+    local cname = clicker:get_player_name()
+
+    local state = meta:get_string("state")
+    if state == "" then
+        -- fix up lvm-placed right-hinged doors, default closed
+        if node.name:sub(-2) == "_b" then
+            state = 2
+        else
+            state = 0
+        end
+    else
+        state = tonumber(state)
+    end
+
+    if def.protected and core.is_protected(pos, cname) then
+        core.chat_send_player(cname,S("You can't open this door."),cname)
+        return itemstack
+    end
+
+    local cdir = core.dir_to_facedir(clicker:get_look_dir())
+    cdir = (cdir + 2) % 4 -- < reverse facing to match doors
+    local barred = meta:get_int("barred")
+
+    if barred and barred == 1 then
+        if cdir == node.param2 and state == 0 then
+            -- ^^ are we behind a closed, barred door? Unbar it
+            meta:set_int("barred", 0)
+            if not EXILE.player_in_creative(clicker) then
+                if itemstack and ( itemstack:is_empty() or
+                                   itemstack:get_name() == "tech:stick" ) then
+                    itemstack:add_item("tech:stick")
+                else
+                    core.item_drop(ItemStack("tech:stick"), clicker, pos)
+                end
+            end
+
+            core.chat_send_player(cname, S("You unbar the door."))
+            if not def.protected then -- unprotected only gets temporary owner
+                meta:set_string("owner", "")
+            end
+        else
+            core.chat_send_player(cname,
+                                  S("This door is barred from the inside."))
+        end
+        return
+    end
+    if itemstack and itemstack:get_name() == "tech:stick" then
+        if cdir == node.param2 and state == 0 then
+            meta:set_int("barred", 1)
+            core.chat_send_player(cname, S("You bar the door."))
+            if not (EXILE.player_in_creative(clicker)) then
+                itemstack:take_item()
+            end
+            if not def.protected then -- ensure the door can't be dug
+                meta:set_string("owner", cname)
+            end
+            return
+        end
+    end
+
+    -- until Lua-5.2 we have no bitwise operators :(
+    if state % 2 == 1 then
+        state = state - 1
+    else
+        state = state + 1
+    end
+
+    local dir = node.param2
+
+    -- It's possible param2 is messed up, so, validate before using
+    -- the input data. This indicates something may have rotated
+    -- the door, even though that is not supported.
+    if not transform[state + 1] or not transform[state + 1][dir + 1] then
+        return false
+    end
+
+    if state % 2 == 0 then
+        core.sound_play(def.door.sounds[1],
+                        {pos = pos, gain = 0.3, max_hear_distance = 10})
+    else
+        core.sound_play(def.door.sounds[2],
+                        {pos = pos, gain = 0.3, max_hear_distance = 10})
+    end
+
+    core.swap_node(pos, {
+                       name = name .. transform[state + 1][dir+1].v,
+                       param2 = transform[state + 1][dir+1].param2
+    })
+    meta:set_int("state", state)
+
+    return true
+end
+
+
+local function on_place_node(place_to, newnode,
+                             placer, oldnode, itemstack, pointed_thing)
+    -- Run script hook
+    for _, callback in ipairs(core.registered_on_placenodes) do
+        -- Deepcopy pos, node and pointed_thing because callback can modify them
+        local place_to_copy =
+            vector.new(place_to.x, place_to.y, place_to.z)
+        local newnode_copy =
+            {name = newnode.name, param1 = newnode.param1, param2 = newnode.param2}
+        local oldnode_copy =
+            {name = oldnode.name, param1 = oldnode.param1, param2 = oldnode.param2}
+        local pointed_thing_copy = {
+            type  = pointed_thing.type,
+            above = vector.new(pointed_thing.above),
+            under = vector.new(pointed_thing.under),
+            ref   = pointed_thing.ref,
+        }
+        callback(place_to_copy, newnode_copy, placer,
+                 oldnode_copy, itemstack, pointed_thing_copy)
+    end
+end
+
+function doors.register(name, def)
+    if not name:find(":") then
+        name = "doors:" .. name
+    end
+
+    core.register_craftitem(
+        ":" .. name, {
+            description = def.description,
+            inventory_image = def.inventory_image,
+            groups = table.copy(def.groups),
+            stack_max = def.stack_max or EXILE.stack_max_bulky,
+
+            on_place = function(itemstack, placer, pointed_thing)
+                local pos
+
+                if not (pointed_thing.type == "node") then
+                    return itemstack
+                end
+
+                local node = core.get_node(pointed_thing.under)
+                local pdef = core.registered_nodes[node.name]
+                if pdef and pdef.on_rightclick and
+                    not (placer and placer:is_player() and
+                         placer:get_player_control().sneak) then
+                    return pdef.on_rightclick(pointed_thing.under,
+                                              node, placer, itemstack, pointed_thing)
+                end
+
+                if pdef and pdef.buildable_to then
+                    pos = pointed_thing.under
+                else
+                    pos = pointed_thing.above
+                    node = core.get_node(pos)
+                    pdef = core.registered_nodes[node.name]
+                    if not pdef or not pdef.buildable_to then
+                        return itemstack
+                    end
+                end
+
+                local above = vector.new(pos.x, pos.y + 1, pos.z)
+                local top_node = core.get_node_or_nil(above)
+                local topdef = top_node and core.registered_nodes[top_node.name]
+
+                if not topdef or not topdef.buildable_to then
+                    return itemstack
+                end
+
+                local pn = placer and placer:get_player_name() or ""
+                if core.is_protected(pos, pn)
+                    or core.is_protected(above, pn) then
+
+                    return itemstack
+                end
+
+                local dir = placer
+                    and core.dir_to_facedir(placer:get_look_dir()) or 0
+
+                local ref = {
+                    vector.new(-1,0,0),
+                    vector.new(0,0,1),
+                    vector.new(1,0,0),
+                    vector.new(0,0,-1),
+                }
+
+                local aside = { -- check left
+                    x = pos.x + ref[dir + 1].x,
+                    y = pos.y + ref[dir + 1].y,
+                    z = pos.z + ref[dir + 1].z,
+                }
+                aside = core.get_node(aside)
+                local other_aside = { -- check right
+                    x = pos.x - ref[dir + 1].x,
+                    y = pos.y - ref[dir + 1].y,
+                    z = pos.z - ref[dir + 1].z,
+                }
+                other_aside = core.get_node(other_aside)
+
+                local state = 0
+                if ( (core.get_item_group(aside.name, "door") == 1
+                      and string.match(aside.name,"_b$") ~= "_b")
+                    -- if door on left isn't a left-knob door (_b)
+                    or (core.get_item_group(other_aside.name,"door") == 1
+                        and string.match(other_aside.name,"_a$"))) then
+                    -- if door on right is a right-knob door (_a)
+
+                    -- the "$" at the end of the string.match pattern indicates that
+                    --  it should be at the very end, so that a door named like
+                    --  "wooden_adoor" won't mess it up
+                    state = state + 2
+                    core.set_node(pos, {name = name .. "_b", param2 = dir})
+                    core.set_node(above, {name = "doors:hidden",
+                                              param2 = (dir + 3) % 4})
+                else
+                    core.set_node(pos, {name = name .. "_a", param2 = dir})
+                    core.set_node(above, {name = "doors:hidden", param2 = dir})
+                end
+
+                local meta = core.get_meta(pos)
+                meta:set_int("state", state)
+
+                if def.protected then
+                    meta:set_string("owner", pn)
+                    EXILE.infotext_set_new(pos,meta)
+                end
+
+                if not (EXILE.player_in_creative(placer)) then
+                    itemstack:take_item()
+                end
+
+                core.sound_play(def.sounds.place, {pos = pos})
+
+                on_place_node(pos, core.get_node(pos),
+                              placer, node, itemstack, pointed_thing)
+
+                return itemstack
+            end
+    })
+    def.inventory_image = nil
+
+    --[[
+        if def.recipe then
+        core.register_craft({
+        output = name,
+        recipe = def.recipe,
+        })
+        end
+        def.recipe = nil
+
+        if not def.sounds then
+        def.sounds = default.node_sound_wood_defaults()
+        end
+    ]]--
+    if not def.sound_open then
+        def.sound_open = "doors_door_open"
+    end
+
+    if not def.sound_close then
+        def.sound_close = "doors_door_close"
+    end
+
+    def.groups.not_in_creative_inventory = 1
+    def.groups.door = 1
+    def.drop = name
+    def.door = {
+        name = name,
+        sounds = { def.sound_close, def.sound_open },
+    }
+    if not def.on_rightclick then
+        def.on_rightclick = function(pos, node, clicker, itemstack)
+            doors.door_toggle(pos, node, clicker, itemstack)
+            return itemstack
+        end
+    end
+    def.after_dig_node = function(pos, _node, _meta, _digger)
+        core.remove_node(vector.new(pos.x, pos.y + 1, pos.z))
+        core.check_for_falling(vector.new(pos.x, pos.y + 1, pos.z))
+    end
+    def.on_rotate = function(_pos, _node, _user, _mode, _new_param2)
+        return false
+    end
+
+    if def.protected then
+        def.on_blast = function() end
+        def.on_key_use = function(pos, player)
+            local door = doors.get(pos)
+            door:toggle(player)
+        end
+        def.on_skeleton_key_use = function(pos, player, newsecret)
+            local meta = core.get_meta(pos)
+            local owner = meta:get_string("owner")
+            local pname = player:get_player_name()
+
+            -- verify placer is owner of lockable door
+            if owner ~= pname then
+                core.record_protection_violation(pos, pname)
+                core.chat_send_player(pname,
+                                      S("You do not own this locked door."))
+                return nil
+            end
+
+            local secret = meta:get_string("key_lock_secret")
+            if secret == "" then
+                secret = newsecret
+                meta:set_string("key_lock_secret", secret)
+            end
+
+            return secret, S("a locked door"), owner
+        end
+        def.node_dig_prediction = ""
+    else
+        def.on_blast = function(pos, _intensity)
+            core.remove_node(pos)
+            -- hidden node doesn't get blasted away.
+            core.remove_node(vector.new(pos.x, pos.y + 1, pos.z))
+            return {name}
+        end
+    end
+
+    def.on_destruct = function(pos)
+        core.remove_node(vector.new(pos.x, pos.y + 1, pos.z))
+    end
+
+    def.drawtype = "mesh"
+    def.paramtype = "light"
+    def.paramtype2 = "facedir"
+    def.use_texture_alpha = def.use_texture_alpha or c_alpha.clip
+    def.sunlight_propagates = false
+    def.walkable = true
+    def.is_ground_content = false
+    def.buildable_to = false
+    def.selection_box = {type = "fixed", fixed = {-1/2,-1/2,-1/2,1/2,3/2,-6/16}}
+    def.collision_box = {type = "fixed", fixed = {-1/2,-1/2,-1/2,1/2,3/2,-6/16}}
+
+    def.mesh = "door_a.obj"
+    core.register_node(":" .. name .. "_a", def)
+
+    local def_opened = table.copy(def)
+
+    def_opened.mesh = "door_b.obj"
+    def_opened.groups.temp_pass = 1
+    def_opened.groups.temp_flow = 100
+    def_opened.sunlight_propagates = true
+
+    core.register_node(":" .. name .. "_b", def_opened)
+
+    doors.registered_doors[name .. "_a"] = true
+    doors.registered_doors[name .. "_b"] = true
+end
+
+
+----trapdoor----
+
+function doors.trapdoor_toggle(pos, node, clicker)
+    node = node or core.get_node(pos)
+
+
+    --[[
+        if clicker and not default.can_interact_with_node(clicker, pos) then
+        return false
+        end
+    ]]--
+    local def = core.registered_nodes[node.name]
+    local cname = clicker:get_player_name()
+    if def.protected and core.is_protected(pos, cname) then
+        core.chat_send_player(cname,S("You can't open this door."),cname)
+        return false
+    end
+
+    if string.sub(node.name, -5) == "_open" then
+        core.sound_play(def.sound_close,
+                        {pos = pos, gain = 0.3, max_hear_distance = 10})
+        core.swap_node(pos, {name = string.sub(node.name, 1,
+                                                   string.len(node.name) - 5),
+                                 param1 = node.param1, param2 = node.param2})
+    else
+        core.sound_play(def.sound_open,
+                        {pos = pos, gain = 0.3, max_hear_distance = 10})
+        core.swap_node(pos, {name = node.name .. "_open",
+                             param1 = node.param1, param2 = node.param2})
+    end
+end
+
+local function Seek(pos, node, clicker, change, func, skip)
+    local npos = pos
+    if skip == true then npos = vector.add(pos, change) end
+    local newnode = core.get_node(npos)
+    while ( newnode.param2 == node.param2 and
+            newnode.name == node.name ) do
+        func(npos, newnode, clicker)
+        npos = vector.add(npos, change)
+        newnode = core.get_node(npos)
+    end
+end
+
+function doors.register_trapdoor(name, def)
+    if not name:find(":") then
+        name = "doors:" .. name
+    end
+
+    local name_closed = name
+    local name_opened = name.."_open"
+
+    def.on_rightclick = function(pos, node, clicker, itemstack, _pointed_thing)
+        local cname = clicker:get_player_name()
+        if def.protected and core.is_protected(pos, cname) then
+            core.chat_send_player(cname,S("You can't open this door."),cname)
+            return itemstack
+        end
+
+        --0,2,6, 8 = X;  1,3,15,17 Z
+        if node.param2 % 2 == 1 then -- Z
+            Seek(pos, node, clicker, vector.new(0,0,1),
+                 doors.trapdoor_toggle, true)
+            Seek(pos, node, clicker, vector.new(0,0,-1),
+                 doors.trapdoor_toggle)
+        else
+            Seek(pos, node, clicker, vector.new(1,0,0),
+                 doors.trapdoor_toggle, true)
+            Seek(pos, node, clicker, vector.new(-1,0,0),
+                 doors.trapdoor_toggle)
+        end
+        return itemstack
+    end
+
+    -- Common trapdoor configuration
+    def.stack_max = def.stack_max or EXILE.stack_max_bulky *2
+    def.drawtype = "nodebox"
+    def.paramtype = "light"
+    def.paramtype2 = "facedir"
+    def.is_ground_content = false
+
+    if def.protected then
+        def.after_place_node = function(pos, placer, _itemstack, _pointed_thing)
+            local pn = placer:get_player_name()
+            local meta = core.get_meta(pos)
+            meta:set_string("owner", pn)
+            EXILE.infotext_set_new(pos,meta)
+
+            return EXILE.player_in_creative(placer)
+        end
+
+        def.on_blast = function() end
+        def.on_key_use = function(pos, player)
+            local door = doors.get(pos)
+            door:toggle(player)
+        end
+        def.on_skeleton_key_use = function(pos, player, newsecret)
+            local meta = core.get_meta(pos)
+            local owner = meta:get_string("owner")
+            local pname = player:get_player_name()
+
+            -- verify placer is owner of lockable door
+            if owner ~= pname then
+                core.record_protection_violation(pos, pname)
+                core.chat_send_player(pname, S("You do not own this trapdoor."))
+                return nil
+            end
+
+            local secret = meta:get_string("key_lock_secret")
+            if secret == "" then
+                secret = newsecret
+                meta:set_string("key_lock_secret", secret)
+            end
+
+            return secret, S("a locked trapdoor"), owner
+        end
+        def.node_dig_prediction = ""
+    else
+        def.on_blast = function(pos, _intensity)
+            core.remove_node(pos)
+            return {name}
+        end
+    end
+
+    --[[ if not def.sounds then
+        def.sounds = default.node_sound_wood_defaults()
+        end
+    ]]
+
+    if not def.sound_open then
+        def.sound_open = "doors_door_open"
+    end
+
+    if not def.sound_close then
+        def.sound_close = "doors_door_close"
+    end
+
+    local def_opened = table.copy(def)
+    local def_closed = table.copy(def)
+
+    def_closed.node_box = {
+        type = "fixed",
+        fixed = {-0.5, -0.5, -0.5, 0.5, -6/16, 0.5}
+    }
+    def_closed.selection_box = {
+        type = "fixed",
+        fixed = {-0.5, -0.5, -0.5, 0.5, -6/16, 0.5}
+    }
+    def_closed.tiles = {
+        def.tile_front,
+        def.tile_front .. '^[transformFY',
+        { name = def.tile_side, backface_culling = false },
+        { name = def.tile_side, backface_culling = false },
+        { name = def.tile_side, backface_culling = false },
+        { name = def.tile_side, backface_culling = false },
+    }
+
+    def_opened.node_box = {
+        type = "fixed",
+        fixed = {-0.5, -0.5, 6/16, 0.5, 0.5, 0.5}
+    }
+    def_opened.selection_box = {
+        type = "fixed",
+        fixed = {-0.5, -0.5, 6/16, 0.5, 0.5, 0.5}
+    }
+    def_opened.tiles = {
+        def.tile_side,
+        def.tile_side .. '^[transform2',
+        def.tile_side .. '^[transform3',
+        def.tile_side .. '^[transform1',
+        def.tile_front .. '^[transform46',
+        def.tile_front .. '^[transform6'
+    }
+
+    def_opened.drop = name_closed
+    def_opened.groups.not_in_creative_inventory = 1
+    def_opened.groups.temp_pass = 1
+    def_opened.groups.temp_flow = 100
+    def_opened.sunlight_propagates = true
+
+    core.register_node(name_opened, def_opened)
+    core.register_node(name_closed, def_closed)
+
+    doors.registered_trapdoors[name_opened] = true
+    doors.registered_trapdoors[name_closed] = true
+end
+
+
+
+
+--[[--no current need for this
+    ----fence gate----
+
+
+    local fence_collision_extra = core.settings:get_bool("enable_fence_tall") and 3/8 or 0
+
+    function doors.register_fencegate(name, def)
+    local fence = {
+    description = def.description,
+    drawtype = "mesh",
+    tiles = {},
+    paramtype = "light",
+    paramtype2 = "facedir",
+    sunlight_propagates = true,
+    is_ground_content = false,
+    drop = name .. "_closed",
+    connect_sides = {"left", "right"},
+    groups = def.groups,
+    sounds = def.sounds,
+    on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+    local node_def = core.registered_nodes[node.name]
+    core.swap_node(pos, {name = node_def.gate, param2 = node.param2})
+    core.sound_play(node_def.sound, {pos = pos, gain = 0.3,
+    max_hear_distance = 8})
+    return itemstack
+    end,
+    selection_box = {
+    type = "fixed",
+    fixed = {-1/2, -1/2, -1/4, 1/2, 1/2, 1/4}
+    },
+    }
+
+
+    if type(def.texture) == "string" then
+    fence.tiles[1] = {name = def.texture, backface_culling = true}
+    elseif def.texture.backface_culling == nil then
+    fence.tiles[1] = table.copy(def.texture)
+    fence.tiles[1].backface_culling = true
+    else
+    fence.tiles[1] = def.texture
+    end
+
+    if not fence.sounds then
+    fence.sounds = default.node_sound_wood_defaults()
+    end
+
+    fence.groups.fence = 1
+
+    local fence_closed = table.copy(fence)
+    fence_closed.mesh = "doors_fencegate_closed.obj"
+    fence_closed.gate = name .. "_open"
+    fence_closed.sound = "doors_fencegate_open"
+    fence_closed.collision_box = {
+    type = "fixed",
+    fixed = {-1/2, -1/2, -1/8, 1/2, 1/2 + fence_collision_extra, 1/8}
+    }
+
+    local fence_open = table.copy(fence)
+    fence_open.mesh = "doors_fencegate_open.obj"
+    fence_open.gate = name .. "_closed"
+    fence_open.sound = "doors_fencegate_close"
+    fence_open.groups.not_in_creative_inventory = 1
+    fence_open.collision_box = {
+    type = "fixed",
+    fixed = {{-1/2, -1/2, -1/8, -3/8, 1/2 + fence_collision_extra, 1/8},
+    {-1/2, -3/8, -1/2, -3/8, 3/8,                         0  }}
+    }
+
+    core.register_node(":" .. name .. "_closed", fence_closed)
+    core.register_node(":" .. name .. "_open", fence_open)
+
+    core.register_craft({
+    output = name .. "_closed",
+    recipe = {
+    {"group:stick", def.material, "group:stick"},
+    {"group:stick", def.material, "group:stick"}
+    }
+    })
+    end
+
+]]
+
+--[[
+    doors.register_fencegate("doors:gate_wood", {
+    description = ("Apple Wood Fence Gate"),
+    texture = "default_wood.png",
+    material = "default:wood",
+    groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 2}
+    })
+
+    doors.register_fencegate("doors:gate_acacia_wood", {
+    description = ("Acacia Wood Fence Gate"),
+    texture = "default_acacia_wood.png",
+    material = "default:acacia_wood",
+    groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 2}
+    })
+
+    doors.register_fencegate("doors:gate_junglewood", {
+    description = ("Jungle Wood Fence Gate"),
+    texture = "default_junglewood.png",
+    material = "default:junglewood",
+    groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 2}
+    })
+
+    doors.register_fencegate("doors:gate_pine_wood", {
+    description = ("Pine Wood Fence Gate"),
+    texture = "default_pine_wood.png",
+    material = "default:pine_wood",
+    groups = {choppy = 3, oddly_breakable_by_hand = 2, flammable = 3}
+    })
+
+    doors.register_fencegate("doors:gate_aspen_wood", {
+    description = ("Aspen Wood Fence Gate"),
+    texture = "default_aspen_wood.png",
+    material = "default:aspen_wood",
+    groups = {choppy = 3, oddly_breakable_by_hand = 2, flammable = 3}
+    })
+
+]]

@@ -1,0 +1,543 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-15 20:19+0200\n"
+"PO-Revision-Date: 2026-09-24 22:33+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: airboat.lua
+msgid "Airboat"
+msgstr "Luftboot"
+
+#: airboat.lua
+msgid "[airboat] Cruise off"
+msgstr "[Luftboot] Reisen aus"
+
+#: airboat.lua
+msgid "[airboat] Cruise on"
+msgstr "[Luftboot] Reisen ein"
+
+#. TR: @1 is a material:
+#. ex: "Gold Sculpture"
+#: art.lua
+msgid "@1 Sculpture"
+msgstr "@1skulptur"
+
+#: art.lua
+msgid "Drumming Stone"
+msgstr "Trommelnder Stein"
+
+#: art.lua
+msgid "Gamepiece (black)"
+msgstr "Spielstein (schwarz)"
+
+#: art.lua
+msgid "Gamepiece (white)"
+msgstr "Spielstein (weiß)"
+
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Gold Sculpture"
+#: art.lua
+msgid "Gold"
+msgstr "Gold"
+
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Jade Sculpture"
+#: art.lua
+msgid "Jade"
+msgstr "Jade"
+
+#. TR: description of a Moon Glass block
+#. TR: will be used to describe the material of a sculpture,
+#. ex: "Moon Glass Sculpture"
+#: art.lua materials.lua
+msgid "Moon Glass"
+msgstr "Mondglas"
+
+#: art.lua
+msgid "Singing Stone"
+msgstr "Singender Stein"
+
+#: bell.lua
+msgid "Automated Bell"
+msgstr "Auomatisierte Glocke"
+
+#: map.lua
+msgid ""
+"Geosurveyor\n"
+"Use with 'Minimap' key"
+msgstr ""
+"Geovermesser\n"
+"Verwendung mit \"Minikarten\"-Taste"
+
+#: materials.lua
+msgid "@1 Door"
+msgstr "@1tür"
+
+#: materials.lua
+msgid "@1 Ladder"
+msgstr "@1leiter"
+
+#: materials.lua
+msgid "@1 Trapdoor"
+msgstr "@1falltür"
+
+#: materials.lua storage.lua tools.lua
+msgid "Antiquorium"
+msgstr "Antiquorium"
+
+#: materials.lua
+msgid "Conveyor"
+msgstr "Förderband"
+
+#: materials.lua
+msgid "Moon Stone"
+msgstr "Mondstein"
+
+#: materials.lua
+msgid "Star Stone"
+msgstr "Sternstein"
+
+#: materials.lua
+msgid "Sun Stone"
+msgstr "Sonnenstein"
+
+#: materials.lua
+msgid "Trampoline"
+msgstr "Trampolin"
+
+#: pandora.lua
+msgid "Meta-Stim Injector"
+msgstr "Meta-Stim-Injektor"
+
+#: pandora.lua
+msgid "Void Space"
+msgstr "Leerer Raum"
+
+#: storage.lua
+msgid "@1 chest"
+msgstr "@1truhe"
+
+#: tools.lua
+msgid "1 day old"
+msgstr "1 Tag alt"
+
+#: tools.lua
+msgid "1 year old"
+msgstr "1 Jahr alt"
+
+#: tools.lua
+msgid "@1 CONDITION:"
+msgstr "@1-ZUSTAND:"
+
+#: tools.lua
+msgid "@1 Chisel"
+msgstr "@1 Meißel"
+
+#: tools.lua
+msgid "@1 days old"
+msgstr "@1 Tage alt"
+
+#: tools.lua
+msgid "@1 seconds"
+msgstr "@1 Sekunden"
+
+#: tools.lua
+msgid "@1 units"
+msgstr "@1-Einheiten"
+
+#: tools.lua
+msgid "@1 years old"
+msgstr "@1 Jahre alt"
+
+#: tools.lua
+msgid "ANIMAL"
+msgstr "TIER"
+
+#: tools.lua
+msgid "Admin's Probe"
+msgstr "Admin-Sonde"
+
+#: tools.lua
+msgid "Age: @1"
+msgstr "Alter: @1"
+
+#: tools.lua
+msgid "Animal Probe"
+msgstr "Tiersonde"
+
+#: tools.lua
+msgid "BURN UNITS REMAINING:"
+msgstr "VERBLEIBENDE BRENNEINHEITEN:"
+
+#: tools.lua
+msgid "Body Temp: @1"
+msgstr "Körpertemperatur: @1"
+
+#: tools.lua
+msgid "COOKING UNITS REMAINING:"
+msgstr "VERBLEIBENDE KOCHEINHEITEN:"
+
+#: tools.lua
+msgid "Chef's Probe"
+msgstr "Chefkoch-Sonde"
+
+#: tools.lua
+msgid "Domesticated"
+msgstr "Domestiziert"
+
+#: tools.lua
+msgid "EGG"
+msgstr "EI"
+
+#: tools.lua
+msgid "EGG IS DEAD"
+msgstr "EI IST TOT"
+
+#: tools.lua
+msgid "Effects: @1"
+msgstr "Effekte: @1"
+
+#: tools.lua
+msgid "Energy: @1"
+msgstr "Energie: @1"
+
+#: tools.lua
+msgid "Energy: @1%"
+msgstr "Energie: @1%"
+
+#: tools.lua
+msgid "FERTILITY:"
+msgstr "FRUCHTBARKEIT:"
+
+#: tools.lua
+msgid "FIRING UNITS REMAINING:"
+msgstr "VERBLEIBENDE FEUERUNGSEINHEITEN:"
+
+#: tools.lua
+msgid "Farmer's Probe"
+msgstr "Landwirtschaftliche Sonde"
+
+#: tools.lua
+msgid "Fuel Probe"
+msgstr "Brennstoffsonde"
+
+#: tools.lua
+msgid "GROUPS:"
+msgstr "Gruppen:"
+
+#: tools.lua
+msgid "GROWTH UNITS REMAINING:"
+msgstr "VERBLEIBENDE WACHSTUMSEINHEITEN:"
+
+#: tools.lua
+msgid "Gestation: @1%"
+msgstr "Reifung: @1"
+
+#: tools.lua
+msgid "Half-wild"
+msgstr "Halbwild"
+
+#: tools.lua
+msgid "Health:"
+msgstr "Gesundheit:"
+
+#: tools.lua
+msgid "Health: @1"
+msgstr "Gesundheit: @1"
+
+#: tools.lua
+msgid "Hunger: @1%"
+msgstr "Hunger: @1%"
+
+#: tools.lua
+msgid "Inspect self"
+msgstr "Sich selbst inspizieren"
+
+#: tools.lua
+msgid "LIGHT LEVEL = @1"
+msgstr "Lichtstärke = @1"
+
+#: tools.lua
+msgid "LIGHT MEASUREMENT:"
+msgstr "LICHTMESSUNG:"
+
+#: tools.lua
+msgid "Light Meter"
+msgstr "Lichtmesser"
+
+#: tools.lua
+msgid "List fuel units of node"
+msgstr "Brennstoffeinheiten des Blocks auflisten"
+
+#: tools.lua
+msgid "List groups of pointed node"
+msgstr "Gruppen anvisierter Blöcke auflisten"
+
+#: tools.lua
+msgid "List light level of node or self"
+msgstr "Lichtstärke von Blöcken oder sich auflisten"
+
+#: tools.lua
+msgid "List remaining cooking units of pointed food"
+msgstr "Verbleibende Kocheinheiten von Nahrung auflisten"
+
+#: tools.lua
+msgid "List remaining firing units of unfired clay"
+msgstr "Verbleibende Brenneinheiten für ungebrannten Ton auflisten"
+
+#: tools.lua
+msgid "List remaining units of node for smelting"
+msgstr "Verbleibende Einheiten für Verhüttung eines Blocks auflisten"
+
+#: tools.lua
+msgid "List stats of plant or soil"
+msgstr "Zustände einer Pflanze oder von Erde auflisten"
+
+#: tools.lua
+msgid "List stats of pointed animal or player"
+msgstr "Zustände von Tieren oder Spielern auflisten"
+
+#: tools.lua
+msgid "List temperature of node"
+msgstr "Temperatur von Dingen auflisten"
+
+#: tools.lua
+msgid "NOT MEASURABLE!"
+msgstr "NICHT MESSBAR!"
+
+#: tools.lua
+msgid "NOT MEASURABLE: NEEDS A PLANT OR SOIL"
+msgstr "NICHT MESSBAR: PFLANZE ODER ERDE BENÖTIGT"
+
+#: tools.lua
+msgid "No"
+msgstr "Nein"
+
+#: tools.lua
+msgid "OBJECT TEMPERATURE MEASUREMENT:"
+msgstr "MESSUNG DER OBJEKT-TEMPERATUR:"
+
+#: tools.lua
+msgid "Oxygen: @1%"
+msgstr "Sauerstoff: @1%"
+
+#: tools.lua
+msgid "PLANT GROWTH NOT MEASURABLE!"
+msgstr "PFLANZENWACHSTUM NICHT MESSBAR!"
+
+#: tools.lua
+msgid "PLANT HEALTH NOT MEASURABLE!"
+msgstr "GESUNDHEIT DER PFLANZE NICHT MESSBAR!"
+
+#: tools.lua
+msgid "PLANT TYPE:"
+msgstr "Pflanzenart:"
+
+#: tools.lua
+msgid "Potter's Probe"
+msgstr "Töpfersonde"
+
+#: tools.lua
+msgid "Pregnant: @1"
+msgstr "Trächtig: @1"
+
+#: tools.lua
+msgid "ROOTS:"
+msgstr "WURZELN:"
+
+#: tools.lua
+msgid "SELF"
+msgstr "EIGEN"
+
+#: tools.lua
+msgid "SMELTING UNITS REMAINING:"
+msgstr "VERBLEIBENDE EINHEITEN FÜR VERHÜTTUNG:"
+
+#: tools.lua
+msgid "STATE:"
+msgstr "ZUSTAND:"
+
+#: tools.lua
+msgid "Smelter Probe"
+msgstr "Verhüttungssonde"
+
+#: tools.lua
+msgid "Spyglass"
+msgstr "Fernrohr"
+
+#: tools.lua
+msgid "TEMPERATURE = "
+msgstr "Temperatur = "
+
+#: tools.lua
+msgid "Temperature Probe"
+msgstr "Temperatursonde"
+
+#: tools.lua
+msgid "Thirst: @1%"
+msgstr "Durst: @1%"
+
+#: tools.lua
+msgid "View far distances"
+msgstr "In weite Entfernung schauen"
+
+#: tools.lua
+msgid "Wild"
+msgstr "Wild"
+
+#: tools.lua
+msgid "Yes"
+msgstr "Ja"
+
+#: tools.lua
+msgid "dry"
+msgstr "trocken"
+
+#: tools.lua
+msgid "salty"
+msgstr "salzig"
+
+#: tools.lua
+msgid "wet"
+msgstr "nass"
+
+#: transporter.lua
+msgid "Bond Transporter to Target"
+msgstr "Transporter mit Ziel verknüpfen"
+
+#: transporter.lua wayfinder.lua
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: transporter.lua
+msgid "Create Bonded Key"
+msgstr "Gebundenen Schlüssel Erzeugen"
+
+#: transporter.lua wayfinder.lua
+msgid "Destination name"
+msgstr "Zielname"
+
+#: transporter.lua
+msgid "Destination: @1"
+msgstr "Ziel: @1"
+
+#: transporter.lua
+msgid "KEY CAN ONLY SAVE FROM TRANSPORTER PAD"
+msgstr "SCHLÜSSEL KANN NUR VON EINER TRANSPORTER-PLATTFORM SPEICHERN"
+
+#: transporter.lua
+msgid "KEY CAN ONLY SET DESTINATIONS FOR TRANSPORTER PAD"
+msgstr "DER SCHLÜSSEL KANN NUR ZIELE FÜR TRANSPORTER PLATTFORMEN SETZEN"
+
+#: transporter.lua
+msgid "KEY IS BLANK!: use leftclick to save this location"
+msgstr "SCHLÜSSEL IST UNBESCHRIEBEN!: nutze Links-Click, um diesen Ort zu sichern"
+
+#: transporter.lua
+msgid "Key's target name"
+msgstr "Zielname des Schlüssels"
+
+#: transporter.lua
+msgid "Location: @1"
+msgstr "Ort: @1"
+
+#: transporter.lua
+msgid "Replace Transporter Bond with NEW Target"
+msgstr "Ersetze Transporter-Verbindung durch NEUES Ziel"
+
+#: transporter.lua
+msgid "TRANSPORTER DESTINATION SET TO: @1 at @2"
+msgstr "TRANSPORTERZIEL GESETZT AUF: @1 BEI @2"
+
+#: transporter.lua
+msgid "TRANSPORTER KEY CREATED TO: @1"
+msgstr "TRANSPORTERSCHLÜSSEL NACH: @1 ERZEUGT"
+
+#: transporter.lua
+msgid "Target name"
+msgstr "Name des Ziels"
+
+#: transporter.lua
+msgid "Transporter Focalizer"
+msgstr "Transporter-Fokussierer"
+
+#: transporter.lua
+msgid "Transporter Key"
+msgstr "Transporterschlüssel"
+
+#: transporter.lua
+msgid "Transporter Key to "
+msgstr "Transporterschlüssel nach "
+
+#: transporter.lua
+msgid "Transporter Pad"
+msgstr "Transporter-Plattform"
+
+#: transporter.lua
+msgid "Transporter Pad (Charging)"
+msgstr "Transporter-Plattform (Ladend)"
+
+#: transporter.lua
+msgid "Transporter Pad (active)"
+msgstr "Transporter-Plattform (aktiviert)"
+
+#: transporter.lua
+msgid "Transporter Power Core (charged)"
+msgstr "Transporter-Energie-Kern (geladen)"
+
+#: transporter.lua
+msgid "Transporter Power Core (depleted)"
+msgstr "Transporter-Energie-Kern (entleert)"
+
+#: transporter.lua
+msgid "Transporter Regulator"
+msgstr "Transporter-Regulator"
+
+#: transporter.lua
+msgid "Transporter Stabilizer"
+msgstr "Transporter-Stabilisierer"
+
+#: transporter.lua
+msgid "Wipe Key"
+msgstr "Schlüssel Löschen"
+
+#: wayfinder.lua
+msgid "Permanently Bond"
+msgstr "Dauerhaft Verbinden"
+
+#: wayfinder.lua
+msgid "WAYFINDER ALREADY BONDED"
+msgstr "WEGWEISER BEREITS VERBUNDEN"
+
+#: wayfinder.lua
+msgid "WAYFINDER BOND LOST"
+msgstr "WEGWEISER VERBINDUNG VERLOREN"
+
+#: wayfinder.lua
+msgid "WAYFINDER BONDED TO: @1 @2"
+msgstr "WEGWEISER VERBUNDEN MIT: @1 @2"
+
+#: wayfinder.lua
+msgid "WAYFINDER CAN ONLY BOND TO WAYSTONE"
+msgstr "WEGWEISER KANN NUR MIT WEGSTEIN VERBUNDEN WERDEN"
+
+#: wayfinder.lua
+msgid "Wayfinder"
+msgstr "Wegweiser"
+
+#: wayfinder.lua
+msgid "Wayfinder to @1"
+msgstr "Wegweiser nach @1"
+
+#: wayfinder.lua
+msgid "Waystone"
+msgstr "Wegstein"

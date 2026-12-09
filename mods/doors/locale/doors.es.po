@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Exile 0.4\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-09-24 19:48+0200\n"
+"PO-Revision-Date: 2026-09-24 21:48+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Poedit 3.2.2\n"
+
+#: init.lua
+msgid "Hidden Door Segment"
+msgstr "Segmento de Puerta Oculta"
+
+#: init.lua
+msgid "This door is barred from the inside."
+msgstr ""
+
+#: init.lua
+msgid "You bar the door."
+msgstr ""
+
+#: init.lua
+msgid "You can't open this door."
+msgstr "No puedes abrir esta puerta."
+
+#: init.lua
+msgid "You do not own this locked door."
+msgstr "Esta puerta cerrada no te pertenece."
+
+#: init.lua
+msgid "You do not own this trapdoor."
+msgstr "Esta trampilla no te pertenece."
+
+#: init.lua
+msgid "You unbar the door."
+msgstr ""
+
+#: init.lua
+msgid "a locked door"
+msgstr "una puerta cerrada"
+
+#: init.lua
+msgid "a locked trapdoor"
+msgstr "una trampilla cerrada"
