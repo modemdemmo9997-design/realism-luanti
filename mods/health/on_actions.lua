@@ -101,8 +101,15 @@ if core.settings:get_bool("enable_damage") == false then return end
 
 -- Realism v0.2 keeps balance knobs in settingtypes.txt instead of spreading
 -- difficulty constants through the survival code.
-local needs_rate = tonumber(core.settings:get("realism_needs_rate")) or 1.0
-local temperature_damage = tonumber(core.settings:get("realism_temperature_damage")) or 1.0
+local difficulty = core.settings:get("realism_difficulty") or "easy"
+local difficulty_rate = {easy = 0.65, normal = 1.0, realistic = 1.35}
+local profile_rate = difficulty_rate[difficulty] or difficulty_rate.easy
+local configured_needs = tonumber(core.settings:get("realism_needs_rate")) or 0.65
+local configured_temperature = tonumber(core.settings:get("realism_temperature_damage")) or 0.65
+-- Preset scalars remain tunable, while changing difficulty always changes the
+-- result. 0.65 is the easy-profile baseline used by the mobile default.
+local needs_rate = profile_rate * configured_needs / 0.65
+local temperature_damage = profile_rate * configured_temperature / 0.65
 
 local timer = 0   local interval = 4
 
