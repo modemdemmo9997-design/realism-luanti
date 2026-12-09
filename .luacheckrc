@@ -7,7 +7,7 @@ read_globals = { -- Read only, writing to them generates a warning
     "vector", "nodeupdate",
     "VoxelManip", "VoxelArea",
     "PseudoRandom", "ItemStack",
-    "intllib", "string.split",
+    "intllib", "events_api", "string.split",
     "math.round", "PcgRandom",
 }
 
