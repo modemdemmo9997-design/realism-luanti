@@ -1,4 +1,4 @@
-# License audit — initial pass
+# License audit — file inventory pass
 
 วันที่ตรวจ: 2026-12-09
 ฐาน: Exile commit `e723e6cd002734c5477f7d22585227213829b2d2`
@@ -12,7 +12,7 @@
 | Minetest/Luanti-derived mods | LGPL-2.1, MIT, Apache-2.0 และ license ของ media แยกกัน | ต้องคงไฟล์ notice เดิม |
 | Submodule | `events_api` MIT, `mapchunk_shepherd` GPLv3, `naturalslopeslib` source LGPL-2.1-or-later และ models CC0 ตาม README, `minetest_schemedit` MIT | คง submodule pin และ license เดิม; ตรวจ screenshot เพิ่ม |
 | Fonts | `mods/exile_game/fonts/Arimo-LICENSE.txt` ระบุ SIL OFL 1.1 | คง license และเครดิต |
-| Media ทั้ง repo | PNG 1,082, OGG 359, B3D 12, OBJ 27, GLB 1, TTF 2 ใน working tree หลัง init submodules | ยังไม่เสร็จระดับ provenance รายไฟล์ |
+| Media inventory | `docs/LICENSE_INVENTORY.csv` มี 1,518 รายการ พร้อม path, creator, source URL, license, basis และ status | ยืนยัน/partial 96 รายการ; 1,422 รายการยัง unverified และ release ถูกระงับ |
 
 ## รายการที่ยืนยันได้
 
@@ -28,13 +28,12 @@
 - `utilities/minetest_schemedit/LICENSE` ระบุ **MIT**
 - `mods/exile_game/fonts/Arimo-LICENSE.txt` ระบุ **SIL Open Font License 1.1**
 
-## สิ่งที่ยังต้องทำก่อนแจก APK หรือ package สาธารณะ
+## สถานะ release gate
 
-1. ยืนยัน provenance/license ของ `mods/naturalslopeslib/screenshot.png` และตรวจว่า attribution ของ rough slope models อยู่ใน package ที่แจกจริง
-2. ทำ inventory แบบ `path → creator → source URL → license → modification` สำหรับ texture, sound, model และ font ทุกไฟล์
-3. ตรวจว่าไฟล์สื่อที่มาจาก dependency หรือ resource pack มี attribution อยู่ใน package ที่แจกจริง
-4. ถอดไฟล์ที่ไม่มีสิทธิ์แจกต่อ หรือแทนด้วย asset ที่ทีม G_32 สร้างเอง/ได้รับอนุญาต
-5. เพิ่ม `NOTICE.md` หรือส่วนที่เทียบเท่าใน package และหน้า Legal/Credits ในเกม
-6. ตรวจ license ของ dependency ที่จะเพิ่มในอนาคตทุกครั้งก่อน merge
+`docs/LICENSE_INVENTORY.csv` เป็น inventory รายไฟล์ที่สร้างจากไฟล์ notices และ README ที่มีอยู่จริง ไม่เติม creator หรือ license ที่ไม่มีหลักฐาน. แถวที่มี `unverified` หรือ `partial` ยังไม่ใช่สิทธิ์แจกต่อที่ยืนยันแล้ว.
+
+ห้ามสร้าง release APK หรือ release tag จนกว่าจะทำอย่างใดอย่างหนึ่งกับ 1,422 แถวที่ยัง unverified: ยืนยัน creator/source/license จาก upstream พร้อมแก้ inventory หรือถอดไฟล์ออกจาก package ที่แจก. APK debug ที่สร้างเพื่อทดสอบ embedding ไม่ถือเป็น public release.
+
+รายการงานค้างคือยืนยัน `mods/naturalslopeslib/screenshot.png`, ตรวจ attribution ของ rough slope models, ตรวจ media ใน dependency ทุกชุด, เพิ่ม NOTICE ที่อ้างอิง inventory และตรวจ license ของ dependency ใหม่ทุกครั้งก่อน merge.
 
 การมี license file ในโฟลเดอร์ไม่ได้พิสูจน์ว่าไฟล์ media ทุกไฟล์ในโฟลเดอร์นั้นอยู่ภายใต้ license เดียวกัน การ audit รอบนี้จึงเป็น baseline สำหรับงานต่อ ไม่ใช่ใบรับรองทางกฎหมาย
