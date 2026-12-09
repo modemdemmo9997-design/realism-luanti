@@ -50,6 +50,17 @@ jobs:
           cd "$RUNNER_TEMP/luanti/android"
           sed -i "s/applicationId 'net.minetest.minetest'/applicationId 'com.g32.realism'/" app/build.gradle
           sed -i "s/namespace 'net.minetest.minetest'/namespace 'com.g32.realism'/" app/build.gradle
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("app/build.gradle")
+          text = p.read_text()
+          old = '\t\t\tfrom "${projRoot}/minetest.conf.example", "${projRoot}/README.md" into assetsFolder'
+          new = ('\t\t\tfrom "${projRoot}/games" into "${assetsFolder}/games"\n'
+                 '\t\t}\n\t\tcopy {\n' + old)
+          if old not in text:
+              raise SystemExit("prepareAssets marker not found")
+          p.write_text(text.replace(old, new, 1))
+          PY
           grep -rl 'net.minetest.minetest' app/src | xargs -r sed -i 's/net\.minetest\.minetest/com.g32.realism/g'
           mkdir -p app/src/main/java/com/g32/realism
           if [ -d app/src/main/java/net/minetest/minetest ]; then
@@ -64,9 +75,27 @@ jobs:
         working-directory: ${{ runner.temp }}/luanti/android
         run: ./gradlew --no-daemon app:assembleDebug
 
-      - name: Upload APK artifacts
+      - name: Verify Realism game is embedded in APK assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          APK="$RUNNER_TEMP/luanti/android/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk"
+          unzip -p "$APK" assets/assets.zip > "$RUNNER_TEMP/realism-assets.zip"
+          unzip -l "$RUNNER_TEMP/realism-assets.zip" > "$GITHUB_WORKSPACE/android-assets-proof.txt"
+          grep -q 'games/realism/game.conf' "$GITHUB_WORKSPACE/android-assets-proof.txt"
+          grep -q 'games/realism/mods/rc_core/init.lua' "$GITHUB_WORKSPACE/android-assets-proof.txt"
+          {
+            echo "APK: $APK"
+            echo "Verified markers:"
+            grep -E 'games/realism/(game.conf|mods/rc_core/init.lua)' "$GITHUB_WORKSPACE/android-assets-proof.txt"
+          } > "$GITHUB_WORKSPACE/android-assets-verification.txt"
+
+      - name: Upload APK and verification artifacts
         uses: actions/upload-artifact@v4
         with:
           name: realism-debug-apks
-          path: ${{ runner.temp }}/luanti/android/app/build/outputs/apk/debug/*.apk
+          path: |
+            ${{ runner.temp }}/luanti/android/app/build/outputs/apk/debug/*.apk
+            android-assets-proof.txt
+            android-assets-verification.txt
           if-no-files-found: error
