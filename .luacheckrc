@@ -57,6 +57,9 @@ files["mods/ncrafting"] = dofile("mods/ncrafting/.luacheckrc")
 files["mods/nodes_nature"] = dofile("mods/nodes_nature/.luacheckrc")
 files["mods/player_api"] = dofile("mods/player_api/.luacheckrc")
 files["mods/player_monoids"] = dofile("mods/player_monoids/.luacheckrc")
+files["mods/realism_mobile"] = {
+    read_globals = {"core"}
+}
 files["mods/rings"] = dofile("mods/rings/.luacheckrc")
 files["mods/ropes"] = dofile("mods/ropes/.luacheckrc")
 files["mods/sfinv"] = dofile("mods/sfinv/.luacheckrc")

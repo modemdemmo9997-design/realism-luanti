@@ -2,9 +2,9 @@
 -- Stores and sets all player-facing settings through a formspec
 
 local S = EXILE.S
-local mtshowstats = core.settings:get_bool("exile_hud_show_stats") or true
-local mtwidehud = core.settings:get_bool("exile_hud_wide_hotbar") or false
-local mtnobreak = core.settings:get_bool('exile_nobreaktaker') or false
+local mtshowstats = core.settings:get_bool("exile_hud_show_stats") == true
+local mtwidehud = core.settings:get_bool("exile_hud_wide_hotbar") == true
+local mtnobreak = core.settings:get_bool('exile_nobreaktaker') == true
 local mttempscale = core.settings:get('exile_temp_scale') or "Celsius"
 local temp_tonum = { ["Celsius"] = "1", ["Fahrenheit"] = "2", ["Kelvin"] = "3" }
 local temp_fromnum = { "Celsius", "Fahrenheit", "Kelvin" }
@@ -61,8 +61,11 @@ local function get_form(playername, meta)
 
     local spec =
         "formspec_version[6]"..
-        "size[10,8]"..
-        "button_exit[9,0.2;0.8,0.75;exit_form;X]"..
+        "size[12,8]"..
+        "style_type[button;min_width=1.2;]"..
+        "style_type[checkbox;spacing=0.2;]"..
+        "label[1,0.25;Realism / Mobile settings]"..
+        "button_exit[10.5,0.2;1.2,0.8;exit_form;Close]"..
         -- Wide HUDbar
         "checkbox[1,1;hud16;  "..
         S("Enable wide HUDbar")..";"..tostring(hud16).."]"..

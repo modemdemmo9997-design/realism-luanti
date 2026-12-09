@@ -9,6 +9,18 @@ exile_bed_clear (Fix broken beds *press edit for details*) bool false
 
 ## Gameplay settings
 
+# Realism v0.2 difficulty profile. Easy is the mobile-first default.
+realism_difficulty (Difficulty profile) enum easy easy,normal,realistic
+
+# Fast keeps the first session moving without removing the survival systems.
+realism_game_speed (Game pace) enum fast fast,normal,slow
+
+# Keep tutorial goals to one short line for the first 15 minutes.
+realism_tutorial (Show 15-minute tutorial goals) bool true
+
+# Main menu and tutorial language. English remains the fallback.
+realism_ui_language (Interface language) enum Thai Thai,English
+
 # By default, Exile uses the world seed to generate dye sources. This
 # means dye sources will normally be the same for a given seed. Disable
 # this to use a random seed, so different plants will be chosen each time
@@ -104,13 +116,19 @@ exile_av_temp_depth (Depth av_temp is reached underground) int -12 -100 0
 ## Settings for HUD
 
 [HUD Settings]
+
+# Mobile HUD profile. Minimal keeps only health, hunger, thirst and body temperature.
+realism_hud_mode (HUD mode) enum minimal minimal,normal
+
+# Keep raw percentage text off by default on small screens.
+exile_hud_show_stats (Show raw HUD stat numbers) bool false
 # Enable 16 slot hotbar
 #
 exile_hud_wide_hotbar (Enable 16 slot hotbar) bool false
 
 # Enable or disable raw stat numbers next to the status icons
 #
-exile_hud_raw_stats (Show stat numbers by their icons) bool true
+exile_hud_raw_stats (Show stat numbers by their icons) bool false
 
 # Set HUD icon transparency
 #
@@ -119,6 +137,22 @@ exile_hud_icon_transparency (HUD icon transparency [0-255]) int 127 0 255
 # How long to wait for players to close a login formspec before force closing
 # it and running the next login event anyway. Set to 0 to disable
 exile_jumpstart_queue_delay (Delay before jumpstarting login queue) int 0 20 90
+
+[Mobile controls]
+
+# Luanti touch interaction and one-handed defaults.
+realism_touch_interaction (Touch interaction style) enum touchscreen touchscreen,hybrid
+realism_autojump (Enable auto-jump) bool true
+realism_auto_pickup (Show nearby pickup hint) bool true
+realism_tap_to_craft (Allow tap-to-craft actions) bool true
+realism_touch_button_size (Touch button size in dp) int 52 48 80
+
+[Realism tuning]
+
+# Difficulty multipliers are read by health/on_actions.lua; keep tuning here.
+realism_needs_rate (Needs drain multiplier) float 0.65 0.25 2.0
+realism_temperature_damage (Temperature damage multiplier) float 0.65 0.25 2.0
+realism_crafting_speed (Crafting time multiplier) float 0.75 0.25 2.0
 
 [Natural Slopes settings]
 # 

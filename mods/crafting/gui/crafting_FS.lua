@@ -681,7 +681,9 @@ function crafting.make_crafting_formspec(player, cache)
             pInv:set_size('input_items', input_size)
         end
 
-        fs[#fs + 1] = 'style_type[list;size=.7,.7;spacing=.1]'
+        -- 0.8 slots are the mobile baseline; search and craftable-only filter
+        -- remain available in the existing recipe panel.
+        fs[#fs + 1] = 'style_type[list;size=.8,.8;spacing=.12]'
         if mode == 2 then
             fs[#fs + 1] = "list[current_player;input_items;0.2,-0.25;3,4;0]"
         else

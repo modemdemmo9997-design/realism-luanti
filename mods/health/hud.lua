@@ -13,8 +13,9 @@ if not hudupdateseconds then
 end
 
 -- global setting for whether to show stats
-local mtshowstats = core.settings:get_bool("exile_hud_show_stats") or true
+local mtshowstats = core.settings:get_bool("exile_hud_show_stats") == true
 local mthudopacity = core.settings:get("exile_hud_icon_transparency") or 127
+local mobile_hud_mode = core.settings:get("realism_hud_mode") or "minimal"
 
 local hud_type = EXILE.hud_type
 
@@ -210,6 +211,11 @@ local setup_hud = function(player)
             y = hud_vert_pos + hud_text_y + longbarpos[lb].y} )
     }
     HEALTH.show_hud_elements(player)
+    -- Mobile-first mode keeps only the four survival signals requested by the
+    -- player: health, hunger, thirst and body temperature.
+    if mobile_hud_mode == "minimal" then
+        HEALTH.hide_hud_elements(player, nil, {"oxygen", "effects", "enviro_temp"}, false)
+    end
 end
 
 core.register_on_joinplayer(function(player) setup_hud(player) end)

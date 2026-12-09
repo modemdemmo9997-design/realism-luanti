@@ -2,6 +2,9 @@
 local S = EXILE.S
 
 local themes = {
+    ["Realism Mobile"] =
+        "bgcolor[#0F172AEE;true]"..
+        "listcolors[#111827;#334155;#1E293B;#38BDF8;#F8FAFC]",
     ["Antiglass"] =
         "bgcolor[#080808BB;false]"..
         "background9[0,0;,;9slice-hollow.png;true;10]"..
@@ -36,6 +39,7 @@ themes.default = themes[core.settings:get("exile_default_gui_theme")] or
     for example to explain what "default" theme is]]
 local themes_by_id = {
     {name = "default", title = S('Default'), description = ""},
+    {name = "Realism Mobile", title = S('Realism Mobile'), description = ""},
     {name = "Antiglass" , title = S('Antiglass'), description = ""},
     {name = "Antiblue", title = S('Antiblue'), description = ""},
     {name = "Legacy Grey", title = S('Legacy Grey'), description = ""},

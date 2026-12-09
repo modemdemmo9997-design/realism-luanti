@@ -30,3 +30,21 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y lua5.1
       - name: Check Lua syntax
         run: LUA_COMPILER=luac5.1 ./scripts/check-lua.sh
+
+  luacheck-v02:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Install Lua and luacheck
+        run: sudo apt-get update && sudo apt-get install -y lua5.1 luacheck
+      - name: Check changed v0.2 Lua files
+        run: >-
+          luacheck
+          mods/realism_mobile/init.lua
+          mods/health/hud.lua
+          mods/health/on_actions.lua
+          mods/exile_game/interface/playersettings.lua
+          mods/exile_game/interface/themes.lua
+          mods/crafting/gui/crafting_FS.lua
