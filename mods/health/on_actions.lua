@@ -99,6 +99,11 @@ end
 
 if core.settings:get_bool("enable_damage") == false then return end
 
+-- Realism v0.2 keeps balance knobs in settingtypes.txt instead of spreading
+-- difficulty constants through the survival code.
+local needs_rate = tonumber(core.settings:get("realism_needs_rate")) or 1.0
+local temperature_damage = tonumber(core.settings:get("realism_temperature_damage")) or 1.0
+
 local timer = 0   local interval = 4
 
 local function fast_interval(dtime)
@@ -133,16 +138,16 @@ local function fast_interval(dtime)
                     energy = energy - 3
                     --thirsty work
                     if random()<0.07 then
-                        thirst = thirst - 1
-                        hunger = hunger - 2
+                        thirst = thirst - math.max(1, math.floor(1 * needs_rate + 0.5))
+                        hunger = hunger - math.max(1, math.floor(2 * needs_rate + 0.5))
                     end
                 elseif controls.LMB
                     or controls.jump then
                     energy = energy - 8
                     --thirsty work
                     if random()<0.07 then
-                        thirst = thirst - 2
-                        hunger = hunger - 4
+                        thirst = thirst - math.max(1, math.floor(2 * needs_rate + 0.5))
+                        hunger = hunger - math.max(1, math.floor(4 * needs_rate + 0.5))
                     end
                 end
 
@@ -183,7 +188,9 @@ local function fast_interval(dtime)
                 --burn or freeze
                 if enviro_temp < danger_low or enviro_temp > danger_high then
                     --tissue damaging freeze/burn
-                    health = health - 1
+                    if math.random() <= temperature_damage then
+                        health = health - 1
+                    end
                     energy = energy - costex
                     --exhaustion from temp
                 elseif energy > 0 then

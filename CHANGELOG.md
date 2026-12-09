@@ -1,5 +1,16 @@
 # Changelog:
 
+## Realism v0.2 mobile-first — 2026-12-09
+
+- Added minimal/normal HUD modes; minimal shows health, hunger, thirst and body temperature without raw numbers.
+- Added the Realism Mobile high-contrast theme and larger touch-oriented settings/crafting slots.
+- Added centralized difficulty, game pace, touch and tutorial settings in `settingtypes.txt` with economy/balanced/quality presets.
+- Added easy difficulty as the default, with lower needs and temperature damage multipliers.
+- Added a skippable 15-minute, one-line tutorial goal HUD with Thai text and English fallback.
+- Set the default mobile preset to faster `time_speed = 72`, touchscreen interaction and auto-jump.
+
+The v0.2 APK still needs real-device testing for formspec fit, one-handed controls, FPS, memory, LAN and multiplayer.
+
 ## Realism local baseline — 2026-12-09
 
 - Created the G_32 Realism fork baseline from Exile.
